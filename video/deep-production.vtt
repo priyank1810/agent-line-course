@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00.800 --> 00:04.886
+In the demo, everything worked. Ten friends, ten good answers.
+
+00:05.086 --> 00:09.128
+Tomorrow, ten thousand strangers come. What has to be ready?
+
+00:09.728 --> 00:15.589
+First, agents take time. Minutes, sometimes hours. A web page cannot wait so long.
+
+00:15.789 --> 00:20.108
+So make it a job. The customer gets a number, like at the bakery,
+
+00:20.308 --> 00:26.016
+and a worker does it in the background. If the customer closes the page, the work goes on.
+
+00:26.616 --> 00:30.259
+Second, the money. Where does it go? Look at one long run.
+
+00:30.459 --> 00:33.920
+Most of it is reading the same text, again and again.
+
+00:34.120 --> 00:39.407
+With a working cache, this part gets much smaller. That is the first thing to repair.
+
+00:39.607 --> 00:44.120
+Then shorter tool results, fewer steps, and less effort for easy work.
+
+00:44.720 --> 00:47.090
+Can I use the small, cheap model?
+
+00:47.290 --> 00:50.850
+Yes, let it try first. Then a check looks at the answer.
+
+00:51.050 --> 00:54.479
+Only when the check says no, the big model does it again.
+
+00:54.679 --> 01:00.437
+But everything depends on the check. If it is blind, your customers get the bad answers.
+
+01:01.037 --> 01:04.738
+Third, waiting. Ten seconds of nothing feel like a minute.
+
+01:04.938 --> 01:08.641
+Say something within one second. I am looking for your order.
+
+01:08.841 --> 01:12.513
+And do things side by side when they do not need each other.
+
+01:13.113 --> 01:17.083
+Fourth, things break. The provider says: too many requests.
+
+01:17.283 --> 01:21.836
+Wait, and try again. If a tool is dead, stop knocking for a while.
+
+01:22.036 --> 01:25.041
+Have a second way, and test it before you need it.
+
+01:25.241 --> 01:29.483
+And when all is lost, show a simple form. Better than a white page.
+
+01:30.083 --> 01:35.734
+Fifth, changes. A new prompt is a new product. Never give it to everybody at once.
+
+01:35.934 --> 01:40.883
+First the tests. Then quietly in the shadow. Then one customer in a hundred.
+
+01:41.083 --> 01:43.764
+Then everyone. And one switch to go back.
+
+01:44.364 --> 01:48.087
+What is success? The server is online. That says nothing.
+
+01:48.287 --> 01:53.258
+Better: ninety five of a hundred refund questions are finished in two minutes.
+
+01:53.858 --> 01:57.311
+And do not forget the people. Say that it is an AI.
+
+01:57.511 --> 02:01.774
+Make it easy to reach a person. And give this person the whole story,
+
+02:01.974 --> 02:05.023
+so that the customer does not have to tell it again.
+
+02:05.623 --> 02:09.050
+Know which data goes where, and delete it when it is old.
+
+02:09.250 --> 02:13.085
+For decisions about people, a person must have the last word.
+
+02:13.685 --> 02:17.221
+And last, write one name on it. Who owns this agent?
+
+02:17.421 --> 02:18.415
+Me.
+
+02:19.016 --> 02:22.509
+Remember. Repair the cache first, then the rest of the cost.
+
+02:22.709 --> 02:25.330
+Give new versions to a few people first.
+
+02:25.530 --> 02:27.263
+And always have a way back.

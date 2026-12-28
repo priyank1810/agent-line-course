@@ -1,0 +1,121 @@
+WEBVTT
+
+00:00.800 --> 00:04.706
+I paid for 1000 tokens. And the answer is empty!
+
+00:04.906 --> 00:07.996
+I was thinking. I was just going to begin with the answer.
+
+00:08.196 --> 00:13.328
+A thinking model has its own controls. If you do not know them, you pay for nothing.
+
+00:13.528 --> 00:16.423
+Today: effort, limits, and the empty answer.
+
+00:17.023 --> 00:22.614
+An answer from a thinking model has two parts. First the thinking, and then the text for you.
+
+00:22.814 --> 00:28.119
+Both are made of tokens, small pieces of words. And you pay for both as output.
+
+00:28.719 --> 00:35.498
+Let us calculate. It thinks for 1400 tokens, and writes 300 tokens for you.
+
+00:35.698 --> 00:41.199
+With a price of 15 dollars for a million, the text costs 0.45 cents.
+
+00:41.399 --> 00:46.496
+But the thinking costs 2.1 cents. So 82 percent of the bill is thinking.
+
+00:46.696 --> 00:51.737
+Often you see only a short summary of it, or nothing. You still pay for all of it.
+
+00:52.337 --> 00:58.177
+Now the empty answer. You can set a limit for the output. Here: 1000 tokens.
+
+00:58.377 --> 01:04.711
+But the thinking counts, too. It needs 1400. So it is cut in the middle of a thought.
+
+01:04.911 --> 01:10.623
+There is no room for the answer. You get empty text, and you pay for 1000 tokens.
+
+01:10.823 --> 01:16.704
+With a limit of 4000, it thinks, it writes, and it stops at 1700.
+
+01:16.904 --> 01:22.103
+You pay only for what it uses. So a high limit does not cost more by itself.
+
+01:22.703 --> 01:28.154
+How do you notice this? Each answer has a stop reason. It says why the model stopped.
+
+01:28.354 --> 01:34.376
+End of turn: it was finished. Max tokens: it was cut. Tool use: it waits for a tool.
+
+01:34.576 --> 01:37.626
+Your code must read it, before it reads the text.
+
+01:38.226 --> 01:44.268
+The most important control is the effort: low, medium or high. How much work may it do?
+
+01:44.468 --> 01:48.172
+Low for a simple question. High for a difficult plan.
+
+01:48.372 --> 01:53.794
+In an agent, more effort can also mean more tool calls. Not only longer thinking.
+
+01:54.394 --> 02:00.062
+In older code you find another control: a thinking budget, a fixed number of tokens.
+
+02:00.262 --> 02:06.182
+Some newer models do not take it any more. They decide alone, how long each question needs.
+
+02:06.382 --> 02:12.287
+This is called adaptive thinking. Tea price: no thinking. Work plan for a week: a lot.
+
+02:12.887 --> 02:18.331
+And one more word: interleaved. The model also thinks between two tool calls.
+
+02:18.531 --> 02:23.787
+The order was sent. Then it sees: the parcel came back. So it makes a new plan.
+
+02:23.987 --> 02:29.510
+In such a loop, send its thinking parts back unchanged. Do not cut, do not repair.
+
+02:30.110 --> 02:33.840
+The empty answer, repaired in code. Ask, with a limit.
+
+02:34.040 --> 02:37.716
+Look at the stop reason. Not cut? Good, take the text.
+
+02:37.916 --> 02:40.924
+It was cut? Then double the limit, and ask again.
+
+02:41.124 --> 02:45.507
+But not for ever. After 16000 tokens, tell a person.
+
+02:46.107 --> 02:51.614
+Common mistakes. One: a small limit, to save money. You pay, and get nothing.
+
+02:51.814 --> 02:55.102
+Two: high effort for everything. Even for hello.
+
+02:55.302 --> 02:59.452
+Three: you look at the text only. A cut answer can look complete.
+
+03:00.052 --> 03:04.974
+Your turn. A thinking model gives you an empty answer. What do you check first?
+
+03:05.174 --> 03:07.605
+Stop the video here, if you want to think.
+
+03:07.805 --> 03:12.520
+It is C. The stop reason. Maybe the thinking has used the whole limit.
+
+03:13.120 --> 03:16.662
+Remember. Thinking counts as output, and you pay for it.
+
+03:16.862 --> 03:19.962
+Give the limit enough room, and read the stop reason.
+
+03:20.162 --> 03:24.176
+And use effort like a dial: low for easy, high for hard.

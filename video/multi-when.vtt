@@ -1,0 +1,127 @@
+WEBVTT
+
+00:00.800 --> 00:04.050
+How many agents did you use to find my opening hours?
+
+00:04.250 --> 00:05.825
+Twelve. And they are all sure.
+
+00:06.025 --> 00:09.838
+The hours are on the door. Not every question needs a team.
+
+00:10.038 --> 00:14.783
+Today: when is a team the right choice? Four questions, and a bit of money.
+
+00:15.383 --> 00:18.321
+Ask four questions, before you build anything.
+
+00:18.521 --> 00:22.642
+One: can the parts be done alone, without knowing the other results?
+
+00:22.842 --> 00:26.697
+Two: is it mostly reading, and not changing the same things?
+
+00:26.897 --> 00:30.187
+Three: is the result worth several times the tokens?
+
+00:30.387 --> 00:33.237
+Four: can you check the joined result at the end?
+
+00:33.437 --> 00:36.535
+If two or more answers are no, use one agent.
+
+00:37.135 --> 00:41.399
+Let us test it. Job one: compare the prices of ten shops.
+
+00:41.599 --> 00:47.707
+Shop 3 does not need to know about shop 7. So yes. And it is only reading. Yes.
+
+00:47.907 --> 00:53.595
+It saves money each month, and the links can be checked. Four times yes: a team can help.
+
+00:54.195 --> 00:58.739
+Job two: write the new menu page. Text, prices, and design.
+
+00:58.939 --> 01:04.943
+The design needs the text. The text needs the prices. So no: they cannot work alone.
+
+01:05.143 --> 01:10.634
+And all of them change the same page. No again. Two times no: one agent.
+
+01:10.834 --> 01:15.377
+Most programming is like this, too. Everybody needs the same knowledge.
+
+01:15.977 --> 01:20.648
+Now the price. Anthropic has measured this for its own research system.
+
+01:20.848 --> 01:27.177
+One agent used about 4 times the tokens of a chat. A team used about 15 times.
+
+01:27.377 --> 01:34.463
+Say a chat needs 2000 tokens. Then one agent needs 8 thousand, and a team 30 thousand.
+
+01:34.663 --> 01:40.221
+With 5 dollars per million tokens, that is 1 cent, 4 cents, and 15 cents.
+
+01:40.421 --> 01:44.092
+Your numbers will be different. But the direction is the same.
+
+01:44.692 --> 01:51.253
+And what do you get for the money? Often, time. Ten shops, 2 minutes each: 20 minutes for one agent.
+
+01:51.453 --> 01:57.800
+Five workers need 4 minutes. Plus 2 for the lead, who explains and joins. Together 6.
+
+01:58.000 --> 02:02.991
+But say only half of the work can be split. Then 10 minutes stay with one agent.
+
+02:03.191 --> 02:08.799
+10, plus 2, plus 2: 14 minutes. You pay for a team, and save very little.
+
+02:09.399 --> 02:15.186
+There is a second reason for a team: space. Each worker has its own clean context.
+
+02:15.386 --> 02:21.727
+Ten long pages do not fit well on one desk. But one page on each of ten desks is easy.
+
+02:21.927 --> 02:27.763
+In that test, the team was about 90 percent better than one agent, on wide research.
+
+02:27.963 --> 02:30.934
+Only on wide research. Not on everything.
+
+02:31.534 --> 02:35.631
+The rule in code. Four answers, yes or no. Count the no.
+
+02:35.831 --> 02:39.999
+And the time: the part that stays, the part that is split, and the lead.
+
+02:40.199 --> 02:46.337
+All can be split: 6 minutes. Only half: 14. Try your own numbers, before you build.
+
+02:46.937 --> 02:51.155
+Common mistakes. One: a team, because it sounds modern.
+
+02:51.355 --> 02:55.645
+Two: splitting work that hangs together. Then they wait, or they guess.
+
+02:55.845 --> 02:59.492
+Three: thinking that 5 workers are 5 times faster.
+
+03:00.093 --> 03:06.185
+Your turn. Three agents should write one story together. Each writes one part. A good idea?
+
+03:06.385 --> 03:08.816
+Stop the video here, if you want to think.
+
+03:09.016 --> 03:13.970
+It is A. Each part needs to know the others. One agent writes it better.
+
+03:14.570 --> 03:18.722
+Remember. Four questions first. Two times no: one agent.
+
+03:18.922 --> 03:21.598
+A team costs several times more tokens.
+
+03:21.798 --> 03:24.754
+It is good for wide reading, that can be split.

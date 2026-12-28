@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00.800 --> 00:04.070
+You installed a helper for tea labels. Who made it?
+
+00:04.270 --> 00:08.115
+I do not know. But the name sounded right. I had just invented it.
+
+00:08.315 --> 00:13.396
+The agent invented a name. And somebody was already waiting there, with that name.
+
+00:13.596 --> 00:17.866
+Today: the supply chain. Everything that you did not build yourself.
+
+00:18.466 --> 00:24.945
+What does an agent get from other people? Models, packages, tool servers, skills, prompts, data.
+
+00:25.145 --> 00:30.644
+A skill is only text, you say? But the agent does what it says. So treat it like code.
+
+00:30.844 --> 00:36.257
+One bad link in this chain, and it stands inside your shop. Behind all your locks.
+
+00:36.857 --> 00:41.969
+Start with the invented names. Models suggest packages that do not exist.
+
+00:42.169 --> 00:48.693
+In one large study, it was about 5 percent with paid models, and 22 percent with open ones.
+
+00:48.893 --> 00:54.197
+A thief can guess such a name, register it, and wait. This is called slopsquatting.
+
+00:54.397 --> 01:00.298
+So a suggested package is only an idea. Who makes it? How old is it? Who uses it?
+
+01:00.498 --> 01:05.457
+Careful: it exists is not an answer. The package of the thief exists, too.
+
+01:06.057 --> 01:12.203
+Next: good things can turn bad. On Monday, you read the description of a tool. All is fine.
+
+01:12.403 --> 01:18.389
+On Thursday, the server sends another description. Now there is an order for your agent in it.
+
+01:18.589 --> 01:22.004
+The agent reads the new one. You only know the old one.
+
+01:22.604 --> 01:28.442
+The defence is a fingerprint. A calculation turns the whole text into one short number.
+
+01:28.642 --> 01:32.468
+Change a single letter, and the number is completely different.
+
+01:32.668 --> 01:38.574
+Save it on the day when you read the text. Later, compare. Different? Stop, and read again.
+
+01:38.774 --> 01:44.992
+The same for packages: write down the exact version and its fingerprint. This is called pinning.
+
+01:45.592 --> 01:52.260
+How much is it? Meera installs 3 packages. They bring 9 more. And those bring 28 more.
+
+01:52.460 --> 01:57.617
+Together 40. Meera chose 3 of them, and she never saw the other 37.
+
+01:57.817 --> 02:01.310
+So the safest package is the one that you do not need.
+
+02:01.510 --> 02:06.966
+And do not take a new version on its first day. Bad ones are often found within days.
+
+02:07.166 --> 02:09.581
+Only a security repair should not wait.
+
+02:10.181 --> 02:14.276
+And if something bad comes in anyway? Then its room must be small.
+
+02:14.476 --> 02:19.999
+A label printer needs no internet and no customer list. So give it neither of them.
+
+02:20.599 --> 02:25.688
+The fingerprint in code. Take the whole tool: name, description and inputs.
+
+02:25.888 --> 02:28.005
+And calculate the short number from it.
+
+02:28.205 --> 02:34.896
+Then compare every tool with the number that you saved. A new tool has no number yet, so it is found, too.
+
+02:35.096 --> 02:40.317
+Is the result not empty? Then the agent does not start, and a person reads.
+
+02:40.917 --> 02:47.857
+Common mistakes. One: first install, then read. Some packages run code while you install them.
+
+02:48.057 --> 02:54.517
+Two: always the newest version, automatically. Then a stranger decides what runs in your shop.
+
+02:54.717 --> 02:58.483
+Three: many stars, so it must be good. Stars can be bought.
+
+02:59.083 --> 03:04.532
+Your turn. The model suggests a package that you do not know. It exists. What now?
+
+03:04.732 --> 03:07.163
+Stop the video here, if you want to think.
+
+03:07.363 --> 03:13.095
+It is C. Look who makes it, how old it is, and who uses it. Only then install it.
+
+03:13.695 --> 03:16.718
+Remember. Skills and descriptions are code, too.
+
+03:16.918 --> 03:20.405
+Save a fingerprint, and compare it before every start.
+
+03:20.605 --> 03:22.004
+And install less.

@@ -1,0 +1,121 @@
+WEBVTT
+
+00:00.800 --> 00:04.527
+The cup fell from the table, because it was wet. What was wet?
+
+00:04.727 --> 00:07.815
+Hmm. The cup? The table? Let me look at all the words again.
+
+00:08.015 --> 00:11.602
+This looking back is the big trick in every modern model.
+
+00:11.802 --> 00:15.464
+Today: attention, and what happens inside the model.
+
+00:16.064 --> 00:19.691
+Take an easy sentence. The cup fell because it was full.
+
+00:19.891 --> 00:23.479
+The model works on the word it. Alone, it means nothing.
+
+00:23.679 --> 00:28.883
+So it looks back at all the words before, and asks each one: are you important for me?
+
+00:29.083 --> 00:32.744
+Cup says: very! Fell says: a bit. The says: not really.
+
+00:33.344 --> 00:37.098
+This gives points. Cup: 3. Fell: 1. The: 0.
+
+00:37.298 --> 00:43.165
+Now make shares from the points, that are 100 percent together. This is called softmax.
+
+00:43.365 --> 00:49.155
+Cup: 84 percent. Fell: 11. The: 4. The rest is lost by rounding.
+
+00:49.755 --> 00:54.232
+Then it takes something from each word. A lot from cup, a little from fell.
+
+00:54.432 --> 00:58.540
+And now it is not empty any more. It carries the meaning of cup.
+
+00:58.740 --> 01:02.844
+Do you remember the bank, and the river? That is exactly how it works.
+
+01:03.444 --> 01:08.909
+The model does this many times, side by side. Each time with another question.
+
+01:09.109 --> 01:14.697
+One looks: who does it? Another: when? Another one: which word belongs to this bracket?
+
+01:14.897 --> 01:19.008
+They are called heads. Nobody gives them these jobs. They learn them.
+
+01:19.608 --> 01:25.947
+After looking, each word goes through a small network, alone. Here is much of what the model knows.
+
+01:26.147 --> 01:32.991
+Looking, and thinking. This is one layer. And then again, and again. Often 30 to 100 times.
+
+01:33.191 --> 01:39.241
+Early layers see simple things. Later ones see bigger things: the topic, the tone, the plan.
+
+01:39.841 --> 01:45.066
+At the end, the model gives points to every piece in its list. Which one comes next?
+
+01:45.266 --> 01:49.293
+One token. Then everything starts again, with one more word.
+
+01:49.893 --> 01:54.141
+Looking back has a price. Each word looks at all the words before it.
+
+01:54.341 --> 02:01.452
+10 words: 55 looks. 100 words: about 5000. 1000 words: half a million.
+
+02:01.652 --> 02:07.800
+Ten times more text, a hundred times more looks. So long texts are slow and expensive.
+
+02:08.400 --> 02:14.158
+Now you can read the names of models. 70 B means: 70 billion learned numbers.
+
+02:14.358 --> 02:20.757
+Some models are a team of experts. For each word, only a few of them work. Large, but fast.
+
+02:20.957 --> 02:26.028
+And pictures? They are cut into small squares, and each square becomes a token, too.
+
+02:26.628 --> 02:29.843
+Attention in a few lines. From points to shares.
+
+02:30.043 --> 02:33.097
+Then mix: each word gives as much as its share.
+
+02:33.297 --> 02:35.379
+The result is very near to cup.
+
+02:35.979 --> 02:42.282
+Common mistakes. One: thinking that it looks things up in a database. It only has the numbers.
+
+02:42.482 --> 02:47.410
+Two: bigger is always better. For an easy task, a small model is enough.
+
+02:47.610 --> 02:50.833
+Three: long text for free. Every word costs.
+
+02:51.433 --> 02:56.076
+Your turn. You make the text ten times longer. How many more looks are there?
+
+02:56.277 --> 02:58.707
+Stop the video here, if you want to think.
+
+02:58.907 --> 03:01.629
+It is B. About a hundred times more.
+
+03:02.229 --> 03:05.660
+Remember. Each word looks back, and takes what it needs.
+
+03:05.860 --> 03:08.172
+Many layers, one after the other.
+
+03:08.372 --> 03:10.706
+And long text costs more than you think.

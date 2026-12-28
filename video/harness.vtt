@@ -1,0 +1,97 @@
+WEBVTT
+
+00:00.800 --> 00:05.091
+Two shops buy the same AI brain. Exactly the same one.
+
+00:05.291 --> 00:08.506
+In Meera's shop, it finishes its work every day.
+
+00:08.706 --> 00:11.425
+In the shop next door, it breaks everything.
+
+00:11.625 --> 00:13.428
+Same brain. So why?
+
+00:14.028 --> 00:18.868
+Think of an engine. It is strong. But put it on the floor, and it goes nowhere.
+
+00:19.068 --> 00:22.823
+It needs wheels, a steering wheel, brakes, and a fuel gauge.
+
+00:23.023 --> 00:27.720
+The AI model is the engine. Everything around it is called the harness.
+
+00:27.920 --> 00:30.655
+Model plus harness. That is your agent.
+
+00:31.255 --> 00:35.062
+So what does the harness do? First, it keeps the work going.
+
+00:35.262 --> 00:40.536
+It asks the model, runs the tool, and gives back the result. Again and again.
+
+00:40.736 --> 00:43.229
+And it stops the work when it goes on too long.
+
+00:43.829 --> 00:48.551
+Second, it keeps the desk clean. A tool returns three hundred pages.
+
+00:48.751 --> 00:52.614
+The harness keeps the few lines that matter, and puts the rest away.
+
+00:53.214 --> 00:57.596
+Third, it keeps things safe. The agent wants to delete old files.
+
+00:57.796 --> 00:59.045
+May I delete these?
+
+00:59.245 --> 01:01.916
+The harness stops, and asks Meera first.
+
+01:02.116 --> 01:03.940
+No, keep them, please.
+
+01:04.140 --> 01:10.053
+And risky work happens in a closed room, called a sandbox. Nothing outside can break.
+
+01:10.653 --> 01:14.676
+Fourth, it helps after a fall. The internet stops for a moment.
+
+01:14.876 --> 01:17.776
+No panic. It waits a little, and tries again.
+
+01:17.976 --> 01:24.178
+The computer crashes at step forty? It saved its place. It starts again at forty, not at one.
+
+01:24.778 --> 01:29.071
+And one part is very powerful. Let the agent check its own work.
+
+01:29.271 --> 01:32.093
+New price for tea: forty five dollars. Done!
+
+01:32.293 --> 01:36.081
+But a small test says: that is ten times more than yesterday.
+
+01:36.281 --> 01:38.196
+Oh! Four dollars fifty. Fixed.
+
+01:38.396 --> 01:40.976
+Nobody had to tell it. The test did.
+
+01:41.576 --> 01:46.219
+One last tip. Do not build too much. Brains get better every year.
+
+01:46.419 --> 01:51.953
+A part that helped last year may only be extra weight today. Test it, and take it off.
+
+01:52.153 --> 01:53.988
+But never take off the brakes.
+
+01:54.588 --> 01:58.472
+Remember. The model is the engine. The harness is the car.
+
+01:58.672 --> 02:01.497
+When an agent fails, look for the missing part.
+
+02:01.697 --> 02:03.823
+And give it a way to check its own work.

@@ -1,0 +1,130 @@
+WEBVTT
+
+00:00.800 --> 00:04.304
+Where is my answer? I only asked when the shop opens!
+
+00:04.504 --> 00:08.755
+Patience. I have a team of 9 agents on it. We are now making a plan.
+
+00:08.955 --> 00:14.080
+9 agents, for one line of text. That is a big machine for a small nail.
+
+00:14.280 --> 00:17.687
+Today: start simple. Which design do you really need?
+
+00:18.287 --> 00:23.560
+Two words first. In a workflow, you write the steps in code. They are always the same.
+
+00:23.760 --> 00:28.837
+In an agent, the model chooses the next step. Each time, it can be another one.
+
+00:29.037 --> 00:33.317
+Both use a model. The question is only: who decides the way?
+
+00:33.917 --> 00:39.404
+Why is this so important? Let us count. A workflow with 5 steps has one way.
+
+00:39.604 --> 00:42.014
+You can test this one way again and again.
+
+00:42.214 --> 00:47.486
+Now an agent with 4 tools. At each step it can take any of them: 4 ways.
+
+00:47.686 --> 00:53.261
+After 2 steps, 16 ways. After 5 steps, 1024 ways.
+
+00:53.461 --> 00:58.295
+You cannot test them all. So each fixed step is a step that cannot surprise you.
+
+00:58.895 --> 01:04.305
+So think of a ladder. Level one: one good question to the model, with examples.
+
+01:04.504 --> 01:07.815
+Level two: one question, and a search or a tool.
+
+01:08.015 --> 01:11.772
+Level three: a fixed workflow, with two or three questions.
+
+01:11.972 --> 01:17.857
+Level four: a workflow, with one free step inside. And level five: a full agent.
+
+01:18.057 --> 01:21.834
+Start at the bottom. And stop as soon as your tests are happy.
+
+01:22.434 --> 01:28.765
+Let us do it. Meera gets 3000 emails a month. We take 50 real ones as a test.
+
+01:28.965 --> 01:34.389
+She says: 90 percent right is good enough, because a person reads the difficult ones.
+
+01:34.589 --> 01:40.021
+Level one is right in 31 of 50. That is 62 percent. Not enough.
+
+01:40.221 --> 01:45.585
+With a search in her price list: 44 of 50, or 88 percent. Close!
+
+01:45.785 --> 01:51.864
+With a second question that checks the answer: 47, or 94 percent. Here we stop.
+
+01:52.464 --> 01:59.202
+But wait. A full agent reaches 48 of 50. That is 96 percent. Is it not better?
+
+01:59.402 --> 02:06.145
+Look at the price. The workflow costs 4 cents for each email. In a month: 120 dollars.
+
+02:06.345 --> 02:10.730
+The agent costs 20 cents. In a month: 600 dollars.
+
+02:10.930 --> 02:18.408
+2 percent more are 60 emails. And they cost 480 dollars more. That is 8 dollars for each one.
+
+02:18.608 --> 02:24.293
+For a tea shop, no. For a hospital, perhaps yes. But now you can decide with numbers.
+
+02:24.893 --> 02:28.703
+So when do you need the top? When you cannot write down the steps.
+
+02:28.903 --> 02:34.332
+Find the mistake in this program. Nobody knows before how many files you must open.
+
+02:34.532 --> 02:39.925
+But opening hours, prices, a refund: these steps are known. Write them in code.
+
+02:40.525 --> 02:45.206
+The ladder in code. All designs in a list, the simplest one first.
+
+02:45.406 --> 02:49.268
+For each design, run all tests, and count the right answers.
+
+02:49.468 --> 02:52.220
+Is it good enough? Then stop, and take this one.
+
+02:52.420 --> 02:57.496
+Nothing is good enough? Then look at your tests and your data, before you build more.
+
+02:58.096 --> 03:02.913
+Common mistakes. One: starting with the agent, because it sounds modern.
+
+03:03.113 --> 03:07.120
+Two: going up without a test. Then you only hope that it is better.
+
+03:07.320 --> 03:11.424
+Three: never going down again. A new model may need fewer steps.
+
+03:12.024 --> 03:16.776
+Your turn. One call with a search passes all your tests. What do you do?
+
+03:16.976 --> 03:19.407
+Stop the video here, if you want to think.
+
+03:19.607 --> 03:24.790
+It is A. You stop. More parts only bring more cost, and more surprises.
+
+03:25.390 --> 03:27.861
+Remember. Start at the bottom of the ladder.
+
+03:28.061 --> 03:30.042
+Go up only when a test says so.
+
+03:30.242 --> 03:32.791
+And compare the price for each better answer.

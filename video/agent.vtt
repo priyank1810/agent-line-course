@@ -1,0 +1,121 @@
+WEBVTT
+
+00:00.800 --> 00:03.638
+This is Meera. She runs a small tea shop.
+
+00:03.838 --> 00:07.220
+It is eight in the morning, and the milk is almost finished.
+
+00:07.820 --> 00:09.736
+She asks a chatbot for help.
+
+00:09.936 --> 00:11.465
+You should buy more milk.
+
+00:11.665 --> 00:14.901
+That is good advice. But the fridge is still empty.
+
+00:15.101 --> 00:18.745
+A chatbot can only talk. It cannot go and get the milk.
+
+00:19.345 --> 00:21.761
+So she gives the same job to an agent.
+
+00:21.961 --> 00:25.077
+Please get ten litres of milk, before nine o'clock.
+
+00:25.277 --> 00:29.234
+An agent does not only talk. It does the work. Watch how.
+
+00:29.834 --> 00:31.080
+First, it thinks.
+
+00:31.280 --> 00:33.528
+How much milk do we have? I will check.
+
+00:33.728 --> 00:36.059
+Then it acts. It opens the fridge.
+
+00:36.259 --> 00:39.296
+And it sees the result. There is only one litre.
+
+00:39.896 --> 00:42.335
+That is not enough. I will call a milk seller.
+
+00:42.535 --> 00:44.600
+Hello! Do you have ten litres of milk?
+
+00:44.800 --> 00:47.112
+Sorry, we are sold out today.
+
+00:47.312 --> 00:50.823
+A simple program would stop here. The agent does not.
+
+00:51.423 --> 00:54.216
+It uses what it just learned, and thinks again.
+
+00:54.416 --> 00:56.680
+No milk there. I will try another shop.
+
+00:56.880 --> 00:58.945
+Hello! Do you have ten litres of milk?
+
+00:59.145 --> 01:02.096
+Yes, we do! We can bring it at half past eight.
+
+01:02.696 --> 01:05.175
+The milk arrives. The job is done.
+
+01:05.375 --> 01:07.024
+Wonderful! Thank you.
+
+01:07.624 --> 01:09.552
+Now look at what the agent did.
+
+01:09.752 --> 01:10.756
+It thinks.
+
+01:10.956 --> 01:12.025
+It acts.
+
+01:12.225 --> 01:13.685
+It sees what happened.
+
+01:13.885 --> 01:17.466
+Then it thinks again. This circle is called the agent loop.
+
+01:17.666 --> 01:20.522
+It is the most important idea in this course.
+
+01:21.122 --> 01:24.955
+In a real agent, the thinking is done by an AI model.
+
+01:25.155 --> 01:30.152
+The fridge and the phone are its tools. A tool is anything the agent can use.
+
+01:30.352 --> 01:34.179
+On a computer, that could be a web search, a calendar, or email.
+
+01:34.779 --> 01:37.124
+Do you always need an agent? No.
+
+01:37.324 --> 01:44.399
+Making tea has the same steps every day. Boil, pour, serve. A simple program can follow that list.
+
+01:44.599 --> 01:50.738
+Finding milk is different. The next step depends on what happens. That is a job for an agent.
+
+01:51.338 --> 01:55.587
+But what if nobody has milk? The agent could keep calling all day.
+
+01:55.787 --> 01:59.795
+So we give it a limit. Try five shops, then come back and ask.
+
+01:59.995 --> 02:02.611
+I tried five shops. What should I do next?
+
+02:03.211 --> 02:06.119
+So, remember. A chatbot gives you words.
+
+02:06.319 --> 02:11.266
+An agent keeps working until the job is done, or until it reaches its limit.

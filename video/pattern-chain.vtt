@@ -1,0 +1,130 @@
+WEBVTT
+
+00:00.800 --> 00:05.985
+This offer is for 80 guests. But on which date? Here it only says: date, unknown.
+
+00:06.185 --> 00:10.303
+I noticed that. But the translation into German is really beautiful!
+
+00:10.503 --> 00:14.691
+The mistake was made in the first step. And then it travelled to the end.
+
+00:14.891 --> 00:19.055
+Today: the chain. Several small steps, and a gate between them.
+
+00:19.655 --> 00:25.482
+A customer writes a long email about a wedding. Meera wants to send an offer in German.
+
+00:25.682 --> 00:30.019
+Step one takes the facts out of the email. How many guests? Which date?
+
+00:30.219 --> 00:34.565
+Step two writes the offer with these facts. Step three translates it.
+
+00:34.765 --> 00:40.428
+Three calls to the model. The result of one step goes into the next. That is a chain.
+
+00:41.028 --> 00:46.325
+Why not all in one big question? Because then the model must do three jobs at once.
+
+00:46.525 --> 00:50.793
+In a chain, each step has one job, and one short text to read.
+
+00:50.993 --> 00:55.357
+And you can look between the steps. When something is wrong, you see where.
+
+00:55.957 --> 01:00.385
+But a chain has a weak point. Let us send 100 emails through it.
+
+01:00.585 --> 01:05.722
+Step one is right in 90 of them. The other 10 have a wrong or missing fact.
+
+01:05.922 --> 01:10.559
+Steps two and three are very good. Each one is right in 98 percent.
+
+01:10.759 --> 01:21.377
+At the end: 0.9 times 0.98 times 0.98. Only 86 offers are right. 14 go out with a mistake.
+
+01:21.577 --> 01:26.326
+And step two cannot see it. It writes a very nice offer, for the wrong date.
+
+01:26.926 --> 01:31.895
+So we build a gate. That is a small check between two steps, in normal code.
+
+01:32.095 --> 01:37.261
+Is there a date? Is there a number of guests? If not: stop, and ask the customer.
+
+01:37.461 --> 01:42.022
+Say the gate finds 8 of the 10 bad ones. Then only 2 slip through.
+
+01:42.222 --> 01:48.493
+Now 6 wrong offers go out, not 14. And 8 customers get a short, friendly question.
+
+01:49.093 --> 01:54.461
+Where do you put the gate? After the step with the most mistakes. Here, that is step one.
+
+01:54.661 --> 02:01.052
+Early is also cheap. Without a gate, a bad email still uses all three calls: 10 seconds.
+
+02:01.252 --> 02:05.965
+With the gate, it stops after 3 seconds. The other two calls never happen.
+
+02:06.565 --> 02:12.118
+What can the gate check? Is it there? Does it look like a date? Is the number bigger than zero?
+
+02:12.318 --> 02:16.024
+And a very good trick: is this value really in the email?
+
+02:16.224 --> 02:23.203
+The model says 800 guests. But in the email there is no 800. So it is invented. Stop!
+
+02:23.403 --> 02:29.453
+But a gate is not a wizard. If the email itself has the wrong date, no code can see that.
+
+02:30.053 --> 02:36.504
+What does a chain cost? Time. The steps wait for each other. 3 and 4 and 3 seconds make 10.
+
+02:36.704 --> 02:41.664
+So do not cut the work into 12 tiny steps. Two to four are often enough.
+
+02:41.864 --> 02:46.216
+And if the steps are different each time, a chain is the wrong pattern.
+
+02:46.816 --> 02:50.355
+The chain in code. The first call takes out the facts.
+
+02:50.555 --> 02:53.988
+Gate one: is something missing? Then ask the customer.
+
+02:54.188 --> 02:58.274
+Gate two: is a value not in the email? Then a person must look.
+
+02:58.474 --> 03:00.595
+Only now come the two other calls.
+
+03:01.195 --> 03:06.515
+Common mistakes. One: no gate. The error is only seen by the customer.
+
+03:06.715 --> 03:11.117
+Two: the gate is at the end. Then all the work is already done and paid.
+
+03:11.317 --> 03:17.273
+Three: asking a model what simple code can check. Code is faster, and always the same.
+
+03:17.873 --> 03:23.847
+Your turn. A chain has 4 steps. Step 2 makes the most mistakes. Where is the gate?
+
+03:24.047 --> 03:26.478
+Stop the video here, if you want to think.
+
+03:26.678 --> 03:31.187
+It is B. Directly after step 2. So the mistake cannot travel.
+
+03:31.787 --> 03:34.198
+Remember. One job for each step.
+
+03:34.398 --> 03:37.172
+A gate in code, after the riskiest step.
+
+03:37.373 --> 03:40.446
+And a bad case stops early, with a clear question.

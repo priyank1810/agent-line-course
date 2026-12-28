@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00.800 --> 00:05.576
+Your course for this plug is from 2025. Does it still fit?
+
+00:05.776 --> 00:09.937
+It says: first shake hands, then talk. Now nobody shakes my hand.
+
+00:10.137 --> 00:18.204
+The rules for MCP changed a lot in the summer of 2026. Old lessons can lead you the wrong way.
+
+00:18.404 --> 00:23.411
+Today: what is new in the version of July 2026. And why.
+
+00:24.012 --> 00:30.887
+The versions of MCP have dates as names. This one is 2026-07-28.
+
+00:31.087 --> 00:35.221
+Six changes are important for you. The biggest one comes first.
+
+00:35.821 --> 00:41.194
+The old way was like a phone call. You say hello, you agree on the rules, then you talk.
+
+00:41.394 --> 00:46.457
+Often, the server had to remember who is on the line. This was called a session.
+
+00:46.657 --> 00:53.913
+Now there are 3 computers behind the same address, and 300 chats. Each computer remembers 100.
+
+00:54.113 --> 00:59.503
+One of them stops. Then 100 chats are broken, because only this one knew them.
+
+01:00.103 --> 01:03.443
+The new way is like letters. Each letter stands alone.
+
+01:03.643 --> 01:08.942
+On each one is written: this is my version of the rules, and this is what I can do.
+
+01:09.142 --> 01:16.344
+So any of the 3 computers can read it. One stops? The others take the next letters. 0 chats lost.
+
+01:16.944 --> 01:21.737
+But what if the server must remember something? For example, a basket with tea?
+
+01:21.937 --> 01:27.385
+Then it gives you a number: basket B 71. It is like a ticket for your coat.
+
+01:27.585 --> 01:31.981
+You bring this number back with every next call. This is called a handle.
+
+01:32.181 --> 01:37.527
+And the server must check: is this really your basket? A number alone is not a key.
+
+01:38.127 --> 01:43.951
+Change three. The server needs something from you. Before, it could ask in the middle of the call.
+
+01:44.151 --> 01:49.794
+Now it answers: input required. I need the name of the shop. And the call is over.
+
+01:49.994 --> 01:54.358
+The client asks you, and sends the same call again, with the missing piece.
+
+01:54.958 --> 02:01.007
+Change four: long work. A big report takes 10 minutes. The server gives you a task number.
+
+02:01.207 --> 02:06.468
+And the client asks from time to time: finished? Finished? This is called polling.
+
+02:06.668 --> 02:11.669
+These tasks are now an extension. That means: not every server has them.
+
+02:12.269 --> 02:18.428
+Change five: lists can be kept. The server says: my list of tools is good for 5 minutes.
+
+02:18.628 --> 02:22.966
+So a client asks at most 12 times an hour, not before every call.
+
+02:23.166 --> 02:28.779
+And the tools should always come in the same order. Then the prompt cache of the model works, too.
+
+02:28.979 --> 02:35.264
+Change six: a common name for the trace number. So you can follow one request through all parts.
+
+02:35.864 --> 02:41.129
+But the world does not change in one night. Many servers still speak an older version.
+
+02:41.329 --> 02:46.950
+Good libraries can speak both. So look first: which versions does my library know?
+
+02:47.550 --> 02:53.573
+The most important change for you is the handle. The server makes a number that nobody can guess.
+
+02:53.773 --> 02:57.910
+With each call, the number comes back. Is it there, and is it yours?
+
+02:58.110 --> 02:59.804
+Only then the tea goes in.
+
+03:00.404 --> 03:07.302
+Common mistakes. One: following a lesson from 2025, and looking for the session number.
+
+03:07.502 --> 03:12.532
+Two: believing the number without a check. Then Ben can open the basket of Anna.
+
+03:12.732 --> 03:18.183
+Three: keeping baskets in the memory of one computer. Put them into a shared database.
+
+03:18.783 --> 03:23.912
+Your turn. In the new version, how does a server remember something between two calls?
+
+03:24.112 --> 03:26.543
+Stop the video here, if you want to think.
+
+03:26.743 --> 03:29.891
+It is A. It gives you a handle, and you bring it back.
+
+03:30.491 --> 03:33.473
+Remember. No phone calls any more, but letters.
+
+03:33.673 --> 03:36.936
+The server gives you a number, and checks that it is yours.
+
+03:37.136 --> 03:39.551
+And look which version your library speaks.

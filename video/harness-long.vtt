@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00.800 --> 00:05.164
+Can you build my whole new website? With a shop, and a page for each tea?
+
+00:05.364 --> 00:09.381
+Finished! Only the shop does not work, and the tea pages are empty.
+
+00:09.581 --> 00:15.074
+The job was too big for one context. So it hurried, and then it said: finished.
+
+00:15.274 --> 00:18.412
+Today: work that lasts for hours, or for days.
+
+00:19.012 --> 00:25.407
+No context is big enough for days. So the agent works in shifts, like nurses in a hospital.
+
+00:25.607 --> 00:31.491
+But these nurses never meet. Each one comes in, and knows nothing about the day before.
+
+00:31.691 --> 00:34.843
+Everything depends on what the last one wrote down.
+
+00:35.443 --> 00:40.859
+Without good notes, two things go wrong. Anthropic saw both of them in its own tests.
+
+00:41.059 --> 00:46.451
+One: the agent wants to do everything at once. In the middle, the context is full.
+
+00:46.651 --> 00:51.193
+Two: a later shift sees a half website, and thinks: oh, it is finished.
+
+00:51.793 --> 00:57.221
+So the first shift does something special. It does not build anything big. It prepares.
+
+00:57.421 --> 01:04.372
+It writes a list of all jobs. The cart. The tea pages. The contact form. Maybe 40 jobs.
+
+01:04.572 --> 01:09.918
+And each job starts with: not done. So nobody can think that the work is finished.
+
+01:10.118 --> 01:15.393
+It writes a small start script, so that everybody can open the website in the same way.
+
+01:15.593 --> 01:17.542
+And it saves the first version.
+
+01:18.142 --> 01:21.334
+From now on, each shift does the same five steps.
+
+01:21.534 --> 01:23.342
+Read the notes, and the list.
+
+01:23.542 --> 01:28.419
+Start the website. Does the old part still work? If not, repair that first.
+
+01:28.619 --> 01:30.811
+Take one job. Only one.
+
+01:31.011 --> 01:34.682
+Test it like a customer. Open the page, click, and look.
+
+01:34.882 --> 01:38.302
+Save, mark the job, and write down what comes next.
+
+01:38.902 --> 01:44.913
+Look at the list after three shifts. The menu, done. The tea pages, done. The cart, done.
+
+01:45.113 --> 01:48.927
+The next shift takes the contact form. It does not need to guess.
+
+01:49.127 --> 01:54.775
+One rule is important. A shift can change done to yes, but it cannot delete a job.
+
+01:54.975 --> 01:58.829
+Or a tired agent makes the list shorter, and says: finished.
+
+01:59.429 --> 02:03.597
+For bigger work, use three roles. A planner writes what should be built.
+
+02:03.797 --> 02:05.318
+A maker builds it.
+
+02:05.518 --> 02:10.395
+And a judge tests it. Not the maker, because everybody likes their own cake.
+
+02:10.995 --> 02:14.704
+One shift in code. Read the list, and check the basics.
+
+02:14.904 --> 02:20.160
+Find the first job that is not done. No job left? Then it is really finished.
+
+02:20.360 --> 02:23.565
+Work on it. And only a passed test makes it done.
+
+02:23.765 --> 02:26.677
+Save the list, and leave a note for the next shift.
+
+02:27.277 --> 02:33.623
+Common mistakes. One: the notes say: worked on the shop. That helps nobody. Say what is next.
+
+02:33.824 --> 02:38.859
+Two: a job is done, because the agent says so. Only a test can say so.
+
+02:39.059 --> 02:44.807
+Three: building on something broken. After five shifts, nobody finds the first mistake.
+
+02:45.407 --> 02:48.883
+Your turn. A new shift starts. What does it do first?
+
+02:49.083 --> 02:51.514
+Stop the video here, if you want to think.
+
+02:51.714 --> 02:57.107
+It is C. First read the notes, and see if the old part works. Then one new job.
+
+02:57.707 --> 03:02.324
+Remember. The first shift prepares: a list, a script, a first version.
+
+03:02.524 --> 03:04.462
+Then one job for each shift.
+
+03:04.662 --> 03:07.724
+And good notes, because the next one remembers nothing.

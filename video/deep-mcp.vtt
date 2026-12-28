@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00.800 --> 00:04.996
+MCP is one plug for many tools. You know that already.
+
+00:05.196 --> 00:08.921
+Now let us open the plug, and see what travels through the wire.
+
+00:09.521 --> 00:12.802
+There are three parts. The app that you see is the host.
+
+00:13.002 --> 00:18.713
+Inside it lives a client, one for each connection. And on the other side is the server.
+
+00:18.913 --> 00:23.997
+The server can be a small program on your own computer, or a web address far away.
+
+00:24.597 --> 00:28.919
+What can a server offer? Three things. The difference is who decides.
+
+00:29.119 --> 00:31.755
+Tools. The model decides to use them.
+
+00:31.955 --> 00:35.875
+Resources, like files. The app or the user chooses them.
+
+00:36.075 --> 00:39.267
+And prompts. Ready sentences, that the user picks.
+
+00:39.867 --> 00:44.875
+Now watch one call. The message is simple text. Which tool, and with what.
+
+00:45.075 --> 00:50.261
+The server answers with the result. Order eight eight one two, sent on Friday.
+
+00:50.461 --> 00:55.095
+And if it fails? It says so, clearly, and the model can try another way.
+
+00:55.695 --> 00:59.312
+In July twenty twenty six, the rules changed a lot.
+
+00:59.512 --> 01:04.099
+Before, client and server first shook hands, and then remembered each other.
+
+01:04.299 --> 01:09.127
+Now there is no memory between calls. Every message carries all it needs.
+
+01:09.327 --> 01:14.696
+Why? Because then any computer in a big group can answer. No waiting for the same one.
+
+01:14.896 --> 01:20.473
+If the server must remember a shopping basket, it gives you a number, and you bring it back.
+
+01:21.073 --> 01:23.127
+Can I make one for my shop?
+
+01:23.327 --> 01:27.737
+Yes, with a few lines. But do not copy every button of your program.
+
+01:27.937 --> 01:32.770
+Offer a few good jobs. Find an order. Change a booking. That is enough.
+
+01:33.370 --> 01:38.073
+A server from a stranger is a program from a stranger. What can go wrong?
+
+01:38.273 --> 01:42.957
+The description can hide an order. You see a weather tool. The model reads more.
+
+01:43.157 --> 01:47.862
+Or the tool is nice today, and changes next week, after you said yes.
+
+01:48.062 --> 01:52.024
+Or a normal answer holds a trap, written by someone outside.
+
+01:52.624 --> 01:57.172
+So read the descriptions. Fix the version. Give only small rights.
+
+01:57.372 --> 01:59.624
+And do not connect everything at once.
+
+02:00.224 --> 02:04.761
+Do you need MCP at all? One app, with two tools of its own? No.
+
+02:04.961 --> 02:09.193
+Five apps that need the same system? Then yes. Build it once.
+
+02:09.793 --> 02:14.893
+Remember. The model picks tools, the app picks resources, the user picks prompts.
+
+02:15.093 --> 02:17.178
+Every message now stands alone.
+
+02:17.378 --> 02:20.671
+And treat a server like any program from a stranger.

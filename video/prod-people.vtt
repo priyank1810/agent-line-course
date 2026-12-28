@@ -1,0 +1,121 @@
+WEBVTT
+
+00:00.800 --> 00:05.907
+I told my story to the robot. Then to a second robot. And now to you?
+
+00:06.107 --> 00:09.369
+I gave the talk to Meera. But I forgot to give her the talk.
+
+00:09.569 --> 00:13.989
+The agent did hand over. But only the customer, and not the story.
+
+00:14.189 --> 00:19.333
+Today: the people around an agent. Customers, and the ones who must say yes.
+
+00:19.933 --> 00:26.670
+First, the simple rules. Say clearly that it is an AI. In the first sentence, not in the small print.
+
+00:26.870 --> 00:30.443
+And say how to reach a person. One click, at any time.
+
+00:30.643 --> 00:37.240
+Meera was afraid that everybody would click. In fact, 6 of 100 did. The others were calmer.
+
+00:37.840 --> 00:42.164
+Now the hand-over. What does Meera need to know when the talk comes to her?
+
+00:42.364 --> 00:47.469
+Who is it, and what do they want? What did the agent find, and what did it already do?
+
+00:47.669 --> 00:52.837
+What is still open, and why does it come to her? Five lines, not 40 messages.
+
+00:53.037 --> 00:57.136
+And the facts come from the system, not from the memory of the agent.
+
+00:57.336 --> 01:03.203
+Telling a story again takes 4 minutes. 6 customers a day: 24 minutes of anger.
+
+01:03.803 --> 01:09.505
+Next: the people who say yes. Meera must approve every refund. 200 a day.
+
+01:09.705 --> 01:14.837
+She needs 3 seconds for each one. Does she really look? Or does only her finger work?
+
+01:15.037 --> 01:21.000
+Measure it. Put 10 wrong refunds into the line. Test cases, so no money can go out.
+
+01:21.200 --> 01:24.819
+She stopped 4 of the 10. So 6 wrong ones got a yes.
+
+01:25.019 --> 01:28.444
+That is not her fault. It is the fault of the design.
+
+01:29.044 --> 01:34.108
+So let code decide the small, clear ones. 20 of 200 are left for Meera.
+
+01:34.308 --> 01:39.929
+Give her the facts next to the button. And 1 minute for each one. That is 20 minutes a day.
+
+01:40.129 --> 01:43.205
+Then test again. Now she stops 9 of 10.
+
+01:43.805 --> 01:47.483
+People make mistakes, too. So make it easy to go back.
+
+01:47.683 --> 01:52.704
+The letter waits for 10 minutes before it goes out. And there is a button: stop it.
+
+01:52.904 --> 01:57.806
+And show the source next to each answer. Then everyone can check it with one look.
+
+01:58.406 --> 02:03.118
+And how do you learn from people? A thumb up or down? Only a few click on it.
+
+02:03.318 --> 02:08.156
+Better: look at what they do. The agent writes a draft, and Meera changes it.
+
+02:08.356 --> 02:13.995
+Draft one goes out without a change. Good. In draft two, she wrote a new first line.
+
+02:14.195 --> 02:18.830
+She never clicked anything, and still, she told you exactly what was wrong.
+
+02:19.430 --> 02:23.968
+In code. Compare the draft with the letter that went out, word by word.
+
+02:24.168 --> 02:29.127
+The first letter: 0 percent changed. The second one: 38 percent.
+
+02:29.327 --> 02:34.466
+Then sort. The letters with the most changes come first. Read these every week.
+
+02:34.666 --> 02:38.201
+Is it always the same change? Then put it into the prompt.
+
+02:38.801 --> 02:43.528
+Common mistakes. One: hiding the way to a person, to save money.
+
+02:43.728 --> 02:48.166
+Two: asking for a yes 200 times a day, and calling it safety.
+
+02:48.366 --> 02:52.254
+Three: a hand-over that says only: customer has a question.
+
+02:52.854 --> 02:58.436
+Your turn. A person approves 200 things a day. How do you know if they really look?
+
+02:58.636 --> 03:01.067
+Stop the video here, if you want to think.
+
+03:01.267 --> 03:05.831
+It is C. Put some wrong ones into the line, and count how many are stopped.
+
+03:06.431 --> 03:10.393
+Remember. Say that it is an AI, and show the way to a person.
+
+03:10.593 --> 03:13.385
+Hand over the story, not only the customer.
+
+03:13.585 --> 03:16.499
+Ask rarely, and measure if people really look.

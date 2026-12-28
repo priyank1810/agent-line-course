@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00.800 --> 00:02.287
+May I delete this folder?
+
+00:02.487 --> 00:05.082
+Yes, yes. You ask me all day! Yes!
+
+00:05.282 --> 00:10.068
+That was the folder with all her photos. She did not read the question any more.
+
+00:10.268 --> 00:13.982
+Today: permissions that people really use, and really read.
+
+00:14.582 --> 00:18.517
+Not every action is equal. Sort them by what they can break.
+
+00:18.717 --> 00:20.758
+Reading. Nothing changes.
+
+00:20.958 --> 00:24.360
+Changing something in the work folder. You can go back.
+
+00:24.560 --> 00:30.016
+Changing something outside. An email, an order, a web page. Other people see it.
+
+00:30.216 --> 00:33.954
+And things that you can never undo. Deleting, or paying.
+
+00:34.554 --> 00:38.161
+Now give each group a rule. Reading: always allowed.
+
+00:38.361 --> 00:42.311
+The work folder: allowed too, because every version is saved.
+
+00:42.511 --> 00:44.235
+Outside: ask first.
+
+00:44.435 --> 00:49.053
+Never undo: ask very clearly. And some things are simply forbidden.
+
+00:49.653 --> 00:55.186
+But careful. One tool can do both, good and bad. The command line, for example.
+
+00:55.386 --> 01:00.267
+Git status only looks. R M deletes. Both go through the same tool.
+
+01:00.467 --> 01:04.432
+So do not give a permission for the tool. Look at the full command.
+
+01:05.032 --> 01:10.990
+And here is a famous trap. Your rule says: everything that starts with git status is allowed.
+
+01:11.190 --> 01:18.095
+Now the agent sends this. It starts with git status. Then comes a semicolon, and a second command.
+
+01:18.295 --> 01:21.210
+Your rule says yes. And the folder is gone.
+
+01:21.410 --> 01:26.848
+So compare the whole command, not only the start. Everything you do not know: ask.
+
+01:27.448 --> 01:32.749
+Now the question itself. This is what Meera sees: run command, yes or no?
+
+01:32.949 --> 01:38.195
+She cannot decide that. Better: say what will happen, to what, and if she can go back.
+
+01:38.395 --> 01:43.491
+Delete 214 photos in the folder summer. You cannot undo this.
+
+01:43.691 --> 01:46.057
+Now she reads it. And she says no.
+
+01:46.657 --> 01:52.634
+And do not ask too often. Think of 100 questions a day. 98 of them are harmless.
+
+01:52.834 --> 01:56.455
+After a week, the finger says yes before the eye has read.
+
+01:56.655 --> 02:02.363
+So let safe work happen in a closed room, without questions. Part 6 shows that room.
+
+02:02.563 --> 02:07.055
+Then maybe 5 questions a day are left. And those 5 are read.
+
+02:07.655 --> 02:11.984
+In code, it is short. First, clean up the spaces in the command.
+
+02:12.184 --> 02:15.109
+Is the whole command on our list? Then allow it.
+
+02:15.309 --> 02:18.621
+Is there something forbidden inside? Then refuse.
+
+02:18.821 --> 02:23.056
+Everything else: ask a person. That is the most important line.
+
+02:23.656 --> 02:30.131
+Common mistakes. One: only a list of bad commands. There is always one more that you forgot.
+
+02:30.331 --> 02:35.409
+Two: always allow, with one click, for a whole tool. That is a very big yes.
+
+02:35.609 --> 02:41.054
+Three: the agent can change the file with the rules. Then it gives itself the permission.
+
+02:41.654 --> 02:46.144
+Your turn. A new command comes. It is not on any list. What happens?
+
+02:46.344 --> 02:48.774
+Stop the video here, if you want to think.
+
+02:48.974 --> 02:53.417
+It is C. Unknown means ask. Only things that you know are free.
+
+02:54.017 --> 02:56.929
+Remember. Sort actions by what they can break.
+
+02:57.129 --> 02:59.665
+Look at the whole command, not at the tool.
+
+02:59.865 --> 03:02.007
+And ask rarely, but ask well.

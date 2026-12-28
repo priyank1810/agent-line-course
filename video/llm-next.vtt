@@ -1,0 +1,121 @@
+WEBVTT
+
+00:00.800 --> 00:05.022
+I asked you the same question two times. Why two different answers?
+
+00:05.222 --> 00:08.103
+I throw a dice for each word. A clever dice.
+
+00:08.303 --> 00:12.743
+That is not a joke. It is really like this. And you can change the dice.
+
+00:12.943 --> 00:15.277
+Today: how the next word is chosen.
+
+00:15.877 --> 00:20.863
+I would like a cup of ... What comes next? The model gives a number to every piece.
+
+00:21.063 --> 00:27.055
+Green tea: 50 percent. Black tea: 30. Mint tea: 15. And sand: 5.
+
+00:27.255 --> 00:30.522
+These are only chances. Now somebody must choose.
+
+00:31.122 --> 00:35.541
+The easy way: always take the first one. Green, green, green.
+
+00:35.741 --> 00:42.059
+It is steady. Good for facts. But for a story it is boring, and sometimes it runs in a circle.
+
+00:42.659 --> 00:47.595
+The second way: throw the dice, but change it before. This is the temperature.
+
+00:47.795 --> 00:55.072
+Cold, 0.5: the strong get stronger. Green goes up to 68. Sand goes down to 1.
+
+00:55.272 --> 01:00.401
+Hot, 2: all get more equal. Green only 38. And sand has 12!
+
+01:00.601 --> 01:05.068
+So hot means wild. Not clever, not creative. Only wild.
+
+01:05.668 --> 01:09.208
+The third way: cut the end off. Who wants tea with sand?
+
+01:09.408 --> 01:13.781
+Top k: keep only the best 2, for example. Easy, but blind.
+
+01:13.981 --> 01:21.794
+Top p: keep the best ones until they have 90 percent together. 50, 80, 95. Stop! Sand is out.
+
+01:21.994 --> 01:27.718
+This is smart. If the model is sure, only one stays. If it is not sure, many stay.
+
+01:28.318 --> 01:32.183
+Why is a small chance dangerous? Because there are many words.
+
+01:32.383 --> 01:39.821
+1 percent for a silly word, at each step. After 100 words: 63 percent that it happened once.
+
+01:40.021 --> 01:45.315
+And one silly word is enough. The model continues from there, as if it was right.
+
+01:45.915 --> 01:51.179
+So temperature zero gives always the same answer? Almost, but not a promise.
+
+01:51.379 --> 01:57.603
+Many computers calculate together, and a tiny difference can change one word. Then all the rest.
+
+01:57.803 --> 02:01.593
+And some new models do not let you change these numbers at all.
+
+02:02.193 --> 02:05.716
+What should you take? For facts, code, and tools: low.
+
+02:05.916 --> 02:11.235
+For ideas and names for a new tea: higher. And ask for ten, not for one.
+
+02:11.435 --> 02:15.991
+Change only one of them, temperature or top p. Not both together.
+
+02:16.591 --> 02:21.435
+But first, look at your question. Unclear question, many possible answers.
+
+02:21.635 --> 02:26.848
+Say exactly what you want. Then the model is sure, and the dice does not matter.
+
+02:27.448 --> 02:33.239
+Here is the whole machine. Temperature: each chance to the power of 1 divided by T.
+
+02:33.439 --> 02:36.383
+Top p: keep the best, until it is enough.
+
+02:36.583 --> 02:38.175
+And then throw the dice.
+
+02:38.775 --> 02:45.740
+Common mistakes. One: temperature zero makes it right. No. It makes the same mistake each time.
+
+02:45.940 --> 02:49.400
+Two: testing one time, and thinking you know the answer.
+
+02:49.600 --> 02:53.803
+Three: high temperature for tools. Then it invents tool names.
+
+02:54.403 --> 03:00.816
+Your turn. The model has a wrong fact in its head. You set the temperature to zero. What happens?
+
+03:01.016 --> 03:03.446
+Stop the video here, if you want to think.
+
+03:03.646 --> 03:06.781
+It is B. You get the wrong fact, every time.
+
+03:07.381 --> 03:11.173
+Remember. The model gives chances. A dice decides.
+
+03:11.373 --> 03:13.818
+Low for facts, higher for ideas.
+
+03:14.018 --> 03:16.905
+And a clear question is better than any number.

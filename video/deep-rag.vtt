@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00.800 --> 00:04.928
+Meera's agent can already look things up in her notes. That is RAG.
+
+00:05.128 --> 00:07.713
+But it still gives me wrong answers sometimes!
+
+00:07.913 --> 00:12.283
+So today we go deeper. Where can RAG go wrong, and which type helps?
+
+00:12.883 --> 00:17.055
+The simplest type is called naive RAG. A question comes in.
+
+00:17.255 --> 00:21.508
+The computer searches, takes the top passages, and the model answers.
+
+00:21.708 --> 00:26.208
+One search, one chance. If the search misses, the answer is wrong.
+
+00:26.808 --> 00:32.350
+The first problem starts early. We cut long documents into pieces, called chunks.
+
+00:32.550 --> 00:37.207
+Cut in the wrong place, and a piece loses its meaning. Three days for what?
+
+00:37.407 --> 00:40.886
+Better: cut by topic, and keep the heading with the text.
+
+00:41.086 --> 00:47.062
+Or search small pieces, but give the model the bigger part around them. That is small to big.
+
+00:47.662 --> 00:51.786
+Second problem, the search itself. There are two ways to search.
+
+00:51.986 --> 00:56.062
+Searching by words is good with exact names, like a part number.
+
+00:56.262 --> 01:01.996
+Searching by meaning is good when people use other words. Limescale, or white spots.
+
+01:02.196 --> 01:06.872
+Hybrid RAG uses both, and joins the two lists. Start with this one.
+
+01:07.472 --> 01:11.688
+Third problem. The right page is found, but it sits at place thirty.
+
+01:11.888 --> 01:16.623
+A reranker reads the question and each page together, slowly and carefully.
+
+01:16.823 --> 01:19.180
+Then it moves the best page to the top.
+
+01:19.780 --> 01:25.053
+Sometimes the question is the problem. It is short, or it uses strange words.
+
+01:25.253 --> 01:28.672
+Multi query asks the same thing in several ways.
+
+01:28.872 --> 01:33.798
+HyDE writes an invented answer first, and searches for text that looks like it.
+
+01:33.998 --> 01:39.522
+Multi hop asks step by step. Who wrote the policy? And who is their manager?
+
+01:40.122 --> 01:44.356
+What if the pages are simply bad? Corrective RAG checks them first.
+
+01:44.556 --> 01:49.124
+Good pages are used. Bad ones are thrown away, and it looks somewhere else.
+
+01:49.324 --> 01:53.065
+Self RAG also checks its own answer against the pages.
+
+01:53.665 --> 01:56.576
+What do all my five hundred reviews complain about?
+
+01:56.776 --> 02:00.990
+No single page has that answer. Here, normal RAG fails.
+
+02:01.190 --> 02:07.164
+GraphRAG draws a map of people, places and things, and writes summaries of each group.
+
+02:07.364 --> 02:11.277
+For counting, do not search text at all. Ask the database.
+
+02:11.877 --> 02:17.002
+And the most free type is agentic RAG. Here the model decides what to search.
+
+02:17.202 --> 02:20.888
+It reads, thinks, and searches again, until it has enough.
+
+02:21.088 --> 02:25.068
+It is strong, but slower and more expensive. Give it a limit.
+
+02:25.668 --> 02:29.888
+One rule for every type. Check who is asking, before you search.
+
+02:30.088 --> 02:34.319
+If a secret page reaches the model, it can come out in an answer.
+
+02:34.919 --> 02:38.331
+How do you know which part to repair? Measure two things.
+
+02:38.531 --> 02:42.291
+Did we find the right page? And did the answer stay true to it?
+
+02:42.491 --> 02:46.358
+If the page was never found, a better prompt will not help you.
+
+02:46.958 --> 02:51.414
+Remember. Clean pieces, hybrid search and a reranker come first.
+
+02:51.614 --> 02:55.241
+Choose a special type only for a problem that you can see.
+
+02:55.441 --> 02:58.169
+And measure the search and the answer separately.

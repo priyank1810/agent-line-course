@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00.800 --> 00:03.928
+There are so many frameworks. Which one is the best?
+
+00:04.128 --> 00:07.289
+Wrong question. The better one is: what do you need?
+
+00:07.889 --> 00:12.582
+Take a piece of paper. Do you need to pause for days, until someone says yes?
+
+00:12.782 --> 00:16.417
+Do you need to see each step? Do you change between different models?
+
+00:16.617 --> 00:19.907
+Many people find out that they need only a small loop.
+
+00:20.507 --> 00:25.701
+So here is the loop, in plain code. Ask, run the tools, give back, repeat.
+
+00:25.901 --> 00:29.159
+You can see everything. If this is enough, stop here.
+
+00:29.759 --> 00:34.729
+If not, there are different families. Graph tools. You draw steps and roads.
+
+00:34.929 --> 00:39.287
+They save the state, so work can wait for three days, and then go on.
+
+00:39.487 --> 00:44.165
+High level kits. A finished loop with tools and checks, in a few lines.
+
+00:44.365 --> 00:49.327
+Ready harnesses. They already work with files and commands, like a programmer.
+
+00:49.527 --> 00:54.263
+And durable workflows. Made for long jobs that must never get lost.
+
+00:54.863 --> 00:58.587
+How do you compare them? Build the same small thing two times.
+
+00:58.787 --> 01:03.609
+Once in plain code, once with the framework. Then hide a mistake in both.
+
+01:03.809 --> 01:08.079
+How long until you find it? That tells you more than any list of features.
+
+01:08.679 --> 01:13.625
+And one test you must always do. Print the exact text that goes to the model.
+
+01:13.825 --> 01:16.441
+If you cannot see it, you cannot repair it.
+
+01:17.041 --> 01:20.801
+Also think about the end. Can you leave this framework in a year?
+
+01:21.001 --> 01:26.225
+Keep your prompts, your tools and your tests in your own files. Then moving is easy.
+
+01:26.825 --> 01:31.126
+Now skills. A skill is a folder that teaches a way of working.
+
+01:31.326 --> 01:36.248
+The agent sees only the name and one sentence. That costs almost nothing.
+
+01:36.448 --> 01:41.100
+When it fits, it opens the page. And only if needed, the extra files.
+
+01:41.700 --> 01:46.504
+So that one sentence decides everything. Helps with refunds. Too weak.
+
+01:46.704 --> 01:50.676
+Better: use it when someone wants money back, or returns something.
+
+01:51.276 --> 01:53.832
+Skill, tool, hook, helper. I am lost!
+
+01:54.032 --> 01:58.227
+To teach a way of working, a skill. To do something new, a tool.
+
+01:58.427 --> 02:04.137
+To share with many apps, MCP. To keep a big job away from the desk, a helper.
+
+02:04.337 --> 02:06.928
+And if it must happen every time, a hook.
+
+02:07.528 --> 02:10.314
+Remember. First your needs, then the framework.
+
+02:10.514 --> 02:12.962
+You must be able to see the exact prompt.
+
+02:13.162 --> 02:15.779
+And in a skill, the description decides.

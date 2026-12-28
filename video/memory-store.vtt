@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00.800 --> 00:03.729
+Where are the notes about our 40 best customers?
+
+00:03.929 --> 00:08.337
+In a vector database, with a graph, in three data centres. Very modern!
+
+00:08.537 --> 00:12.793
+40 notes fit on two pages. The shelf is now bigger than the book.
+
+00:12.993 --> 00:17.819
+Today: files, vectors, a database, or a graph. Which shelf do you need?
+
+00:18.419 --> 00:23.363
+Start with the simplest one: text files. One file for each customer.
+
+00:23.563 --> 00:29.247
+Everybody can read them. Everybody can correct them. And you see who changed what, and when.
+
+00:29.447 --> 00:34.696
+Let us count. 40 notes with 50 tokens each. That is 2000 tokens.
+
+00:34.896 --> 00:38.455
+So you do not even need a search. Put all of them on the desk.
+
+00:38.655 --> 00:41.425
+Many good agents never need more than this.
+
+00:42.025 --> 00:49.170
+But the shop grows. 40 thousand notes. Now it is 2 million tokens. Hardly any desk is that big.
+
+00:49.370 --> 00:52.925
+You must search. The first idea is a search for words.
+
+00:53.125 --> 00:58.723
+Somebody asks: who hates early visits? But the note says: deliver after 17.
+
+00:58.923 --> 01:02.762
+Not one word is the same. So the word search finds nothing.
+
+01:03.362 --> 01:08.227
+Here vectors help. A vector is a list of numbers for the meaning of a text.
+
+01:08.427 --> 01:14.560
+Texts with a similar meaning have similar numbers. They lie close together, like shops on a map.
+
+01:14.760 --> 01:20.482
+Early visits, and after 17: both are about the time of day. So the note is found.
+
+01:21.082 --> 01:27.057
+But vectors have a weak side: exact things. Find order 8812.
+
+01:27.257 --> 01:36.956
+8812 and 8821 look very similar. And the search always gives you something, even if it is wrong.
+
+01:37.156 --> 01:46.555
+So use a normal database for numbers, prices, points, and dates. There, 8812 is 8812.
+
+01:47.155 --> 01:52.306
+The fourth shelf is a graph. A graph is a net of things, with lines between them.
+
+01:52.506 --> 01:56.990
+Ben manages shop 2. Shop 2 buys from a farm in Assam.
+
+01:57.190 --> 02:02.490
+And each line has a time. Ben: from January to April. Carla: from May.
+
+02:02.690 --> 02:06.646
+Now ask: who was the manager in March? The graph says: Ben.
+
+02:06.846 --> 02:12.210
+A simple note says only: the manager is Carla. True today, but wrong for March.
+
+02:12.810 --> 02:17.491
+But a graph is work. Somebody must build all the lines, and keep them right.
+
+02:17.691 --> 02:22.459
+So take it only when your questions are really about connections and time.
+
+02:23.059 --> 02:26.706
+How do you choose? Look at your questions, not at the products.
+
+02:26.906 --> 02:35.392
+Few notes: files. Many notes in free words: vectors. Exact numbers: a database. Who with whom, and when: a graph.
+
+02:35.592 --> 02:41.762
+And you may mix. Exact facts in the database, free notes in files, with a search on top.
+
+02:42.362 --> 02:47.142
+The time trick needs no big system. Each fact has a start and an end.
+
+02:47.342 --> 02:52.209
+Ask for a relation, a thing, and a month. Take the facts that were true then.
+
+02:52.409 --> 02:56.543
+March gives Ben. June gives Carla. And nothing was deleted.
+
+02:57.143 --> 03:01.271
+Common mistakes. One: a big system for 40 notes.
+
+03:01.471 --> 03:04.087
+Two: a vector search for order numbers.
+
+03:04.287 --> 03:08.878
+Three: writing over the old manager, when somebody will ask about March.
+
+03:09.478 --> 03:15.874
+Your turn. How many points does customer 4411 have? Where do you keep this?
+
+03:16.074 --> 03:18.504
+Stop the video here, if you want to think.
+
+03:18.704 --> 03:21.963
+It is A. In a database. It must be exact.
+
+03:22.563 --> 03:24.556
+Remember. Start with files.
+
+03:24.756 --> 03:28.232
+Vectors for meaning. A database for exact things.
+
+03:28.432 --> 03:30.680
+And a graph for connections and time.

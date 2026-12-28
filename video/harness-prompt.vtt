@@ -1,0 +1,130 @@
+WEBVTT
+
+00:00.800 --> 00:05.639
+Our agent does the same work as last week. But the bill is five times higher!
+
+00:05.839 --> 00:08.576
+I only added the time to the top of my notes.
+
+00:08.776 --> 00:12.032
+One small clock, in the wrong place. That was enough.
+
+00:12.232 --> 00:17.274
+Today: building the prompt. The order decides quality, and it decides the price.
+
+00:17.874 --> 00:22.818
+Before each call, the harness puts one long text together. These are the parts.
+
+00:23.018 --> 00:25.623
+First, the tools, and what each one does.
+
+00:25.823 --> 00:29.245
+Then the main rules. Who are you, and what is your job?
+
+00:29.445 --> 00:31.438
+Then notes about this project.
+
+00:31.638 --> 00:34.790
+Then the history: everything that happened so far.
+
+00:34.990 --> 00:37.041
+And last, the newest message.
+
+00:37.641 --> 00:43.341
+Why this order? Because the computer that runs the model can save work. This is the cache.
+
+00:43.541 --> 00:48.175
+It compares the new text with the last one, from the start, letter by letter.
+
+00:48.375 --> 00:53.452
+As long as they are the same, the old work is used again. That is cheap and fast.
+
+00:53.652 --> 00:58.506
+At the first difference, it stops. Everything after that costs the full price.
+
+00:59.106 --> 01:03.689
+Now you see the problem with the clock. It stands in the very first line.
+
+01:03.889 --> 01:07.972
+It changes each minute. So nothing after it can be used again.
+
+01:08.172 --> 01:11.268
+Move it to the end, and all the rest is cheap again.
+
+01:11.868 --> 01:18.012
+Let us count. The stable part is 20 thousand tokens long. And the agent makes 10 calls.
+
+01:18.212 --> 01:24.549
+Without a cache: 200 thousand tokens, at 4 dollars for a million. That is 80 cents.
+
+01:24.749 --> 01:27.484
+With a cache: the first call is 8 cents.
+
+01:27.684 --> 01:33.063
+The other nine read from the cache, for a tenth of the price. Together, 7 cents.
+
+01:33.263 --> 01:38.080
+So 15 cents instead of 80. Five times less, for the same work.
+
+01:38.680 --> 01:43.723
+What if something really changes in the middle of the work? A new price, for example.
+
+01:43.923 --> 01:47.959
+Do not edit the old rule at the top. Add a short note at the end.
+
+01:48.159 --> 01:53.542
+The start stays the same. And the model takes the newest information more seriously.
+
+01:54.142 --> 01:59.900
+Now the project notes. Many agents read a file for this, like AGENTS.md.
+
+02:00.100 --> 02:04.825
+Good lines are things that the agent cannot guess. How do I run the tests?
+
+02:05.025 --> 02:09.493
+Never touch the old orders. The prices are in cents, not in dollars.
+
+02:09.693 --> 02:14.140
+Bad lines say what everybody knows. Write good code. Be careful.
+
+02:14.340 --> 02:17.399
+Keep it short. It is read in every single call.
+
+02:17.999 --> 02:22.342
+In code: the stable parts come first, always in the same order.
+
+02:22.542 --> 02:25.096
+Then the history, and the news at the end.
+
+02:25.296 --> 02:29.407
+This small function finds out how much is the same as last time.
+
+02:29.607 --> 02:34.318
+Print this number while you test. If it is suddenly zero, you broke the cache.
+
+02:34.918 --> 02:39.537
+Common mistakes. One: the date, or a random number, at the top.
+
+02:39.737 --> 02:45.009
+Two: the tools come in a different order each time. For the cache, that is a new text.
+
+02:45.209 --> 02:49.992
+Three: the notes file grows for ever. After a year, nobody follows it.
+
+02:50.592 --> 02:55.895
+Your turn. The price of green tea changes in the middle of the work. Where do you write it?
+
+02:56.095 --> 02:58.526
+Stop the video here, if you want to think.
+
+02:58.726 --> 03:04.017
+It is B. A note at the end. The start stays the same, so the cache still works.
+
+03:04.617 --> 03:07.763
+Remember. Stable things first, new things last.
+
+03:07.963 --> 03:10.381
+Do not edit the past. Add a note.
+
+03:10.581 --> 03:13.158
+And keep the project file short and special.

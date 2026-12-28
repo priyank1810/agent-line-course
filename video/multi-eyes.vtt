@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00.800 --> 00:04.269
+This plan for the wedding looks perfect. Who has checked it?
+
+00:04.469 --> 00:07.200
+I have. I also wrote it. I found it wonderful.
+
+00:07.400 --> 00:10.975
+The maker reads what should be there. Not what is really there.
+
+00:11.175 --> 00:14.869
+Today: fresh eyes. A second agent, that only checks.
+
+00:15.469 --> 00:22.588
+Look at this plan. 300 cups, 40 dollars, and delivery on Sunday. But the wedding is on Saturday!
+
+00:22.788 --> 00:28.385
+The maker has its whole story in mind: I asked two shops, I was careful, so it is good.
+
+00:28.585 --> 00:34.717
+The checker did not see this story. It only compares: plan and goal. And there is the mistake.
+
+00:35.317 --> 00:40.587
+So what does a checker get? Three things. The result, the goal, and the criteria.
+
+00:40.787 --> 00:45.865
+Criteria are the points to look at. Here: the day, the number, and the price.
+
+00:46.065 --> 00:49.493
+And what does it not get? The explanations of the maker.
+
+00:49.693 --> 00:55.250
+They sound good. We chose Sunday, because it is cheaper. And then the checker believes it, too.
+
+00:55.850 --> 01:00.101
+Ask for findings that you can use. Not: the plan could be better.
+
+01:00.301 --> 01:05.266
+But: line 3 says Sunday, the goal says Saturday. A place, and the evidence.
+
+01:05.466 --> 01:10.629
+Evidence means: the words that show it. Then you can check the checker, in one second.
+
+01:11.229 --> 01:16.318
+Now a trap. You write: find five problems. But the plan has only two.
+
+01:16.518 --> 01:20.763
+The checker is polite. It finds five. Three of them are invented.
+
+01:20.963 --> 01:24.421
+Then the maker repairs good things, until they are broken.
+
+01:24.621 --> 01:28.131
+So say clearly: no problems is a good answer, too.
+
+01:28.731 --> 01:33.718
+Is your checker good? Test it. Take old plans, and hide 10 mistakes in them.
+
+01:33.918 --> 01:37.893
+Say the maker finds 3 of the 10. The fresh eyes find 7.
+
+01:38.093 --> 01:45.321
+But they also report 2 things that are fine. So 7 of 9 alarms are right. That is 78 percent.
+
+01:45.521 --> 01:48.418
+These are example numbers. Measure your own.
+
+01:49.018 --> 01:54.061
+Fresh eyes have limits. The same model can have the same gap in its knowledge.
+
+01:54.261 --> 01:58.764
+Another model as a checker can help. But it does not know everything, either.
+
+01:58.964 --> 02:04.439
+So let code check what code can check. Is Sunday before Saturday? That is one line.
+
+02:04.639 --> 02:10.051
+And no endless game: check, repair, check, repair. Two rounds. Then a person looks.
+
+02:10.651 --> 02:16.013
+A checker in code. It gets the goal, the criteria, and the result. Nothing else.
+
+02:16.213 --> 02:19.772
+It must quote the words. And it may return an empty list.
+
+02:19.972 --> 02:26.169
+Then the trick: is this quote really in the text? If not, the finding is invented, and it is out.
+
+02:26.769 --> 02:32.325
+Common mistakes. One: the maker checks its own work, in the same conversation.
+
+02:32.525 --> 02:35.222
+Two: the checker gets the excuses, too.
+
+02:35.422 --> 02:38.801
+Three: you ask for five problems, and you get five.
+
+02:39.401 --> 02:41.870
+Your turn. What does a good checker get?
+
+02:42.070 --> 02:44.501
+Stop the video here, if you want to think.
+
+02:44.701 --> 02:50.759
+It is A. The result, the goal, and the criteria. The story of the maker would pull it along.
+
+02:51.359 --> 02:54.582
+Remember. The checker did not see how the work was made.
+
+02:54.782 --> 02:56.693
+It gives a place and evidence.
+
+02:56.893 --> 02:59.127
+And it may say: no problems.

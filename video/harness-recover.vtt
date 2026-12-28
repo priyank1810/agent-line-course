@@ -1,0 +1,127 @@
+WEBVTT
+
+00:00.800 --> 00:04.327
+You worked for five hours. Where are my 50 tea pages?
+
+00:04.527 --> 00:09.133
+The internet was away for two seconds. So I stopped. And I lost everything.
+
+00:09.333 --> 00:15.275
+Two seconds of trouble, five hours of work. A good harness falls down, and stands up again.
+
+00:15.475 --> 00:20.026
+Today: recovery. How to try again, and how to go on after a crash.
+
+00:20.626 --> 00:23.886
+Not every error is the same. There are two families.
+
+00:24.086 --> 00:30.861
+Errors that pass. The network is away. The server is busy. Too many requests. Wait, and try again.
+
+00:31.061 --> 00:37.201
+And errors that stay. A wrong key. A bad request. It fails today, and it fails tomorrow.
+
+00:37.401 --> 00:40.522
+So look at the number of the error, and then decide.
+
+00:41.122 --> 00:47.031
+How long should you wait? Not zero. Then you knock 1000 times a second at a busy door.
+
+00:47.231 --> 00:51.153
+Double it each time. 1 second, 2, 4, 8, 16.
+
+00:51.353 --> 00:56.946
+After five tries, you waited 31 seconds. Most small troubles are over by then.
+
+00:57.146 --> 01:03.336
+Set a maximum too, for example 60 seconds. And a last try. Then give up, and say so.
+
+01:03.936 --> 01:06.623
+There is one more trick, and it needs a dice.
+
+01:06.823 --> 01:13.124
+A thousand agents lose the network at the same moment. All of them wait exactly 4 seconds.
+
+01:13.324 --> 01:18.047
+Then all thousand knock at the same time. And the server falls down again.
+
+01:18.247 --> 01:24.739
+So each one waits a random time, between 2 and 4 seconds. Now they come one after the other.
+
+01:24.939 --> 01:29.230
+And if the server says: come back in 20 seconds? Then listen to it.
+
+01:29.830 --> 01:33.743
+Now the crash. The computer is off at page 40 of 50.
+
+01:33.943 --> 01:39.325
+Without notes, the agent starts at page 1. 40 pages again, and paid again.
+
+01:39.525 --> 01:45.093
+With notes, it starts at page 41. So save after every step, not at the end.
+
+01:45.693 --> 01:52.241
+But there is a small gap. The agent orders the tea. Then the computer crashes, before the note is written.
+
+01:52.441 --> 01:57.107
+After the start, it looks at the notes. No order there. So it orders again.
+
+01:57.307 --> 02:01.358
+Now 100 boxes of tea are at the door, instead of 50.
+
+02:01.558 --> 02:09.306
+So send a key with each action, like: order, 26 December. The shop sees the same key, and says: done already.
+
+02:09.906 --> 02:14.880
+And if the company with the model is down for hours? Have a second model ready.
+
+02:15.080 --> 02:19.283
+But test it before. Another model reads your prompt in another way.
+
+02:19.883 --> 02:23.057
+First, waiting in code. At most six tries.
+
+02:23.257 --> 02:25.601
+It works? Then give the result back.
+
+02:25.801 --> 02:31.372
+An error that passes: take the time from the server, or double the wait, with a bit of chance.
+
+02:31.572 --> 02:36.780
+An error that stays is not in this list. So it goes up at once, and the work stops.
+
+02:37.380 --> 02:40.102
+Then the notes. Read what is done already.
+
+02:40.302 --> 02:44.055
+Skip the finished pages. Do the next one, with its own key.
+
+02:44.255 --> 02:46.091
+And save after each page.
+
+02:46.691 --> 02:52.188
+Common mistakes. One: trying everything again. A wrong key does not get better.
+
+02:52.388 --> 02:59.336
+Two: three layers, and each one tries 5 times. That makes 125 tries for one error.
+
+02:59.536 --> 03:05.307
+Three: the notes are only in the memory of the program. After the crash, they are gone, too.
+
+03:05.907 --> 03:10.069
+Your turn. The server says: wrong key. What does the harness do?
+
+03:10.269 --> 03:12.700
+Stop the video here, if you want to think.
+
+03:12.900 --> 03:17.312
+It is A. This error stays. Tell a person, and do not waste time.
+
+03:17.912 --> 03:22.761
+Remember. Try again only for errors that pass. Wait longer each time.
+
+03:22.961 --> 03:24.680
+Save after every step.
+
+03:24.880 --> 03:28.540
+And give each action a key, so that twice is not twice.

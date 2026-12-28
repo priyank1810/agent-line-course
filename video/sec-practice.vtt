@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00.800 --> 00:03.793
+We have a big red stop button. Does it work?
+
+00:03.993 --> 00:06.266
+I hope so. Nobody has ever pressed it.
+
+00:06.466 --> 00:10.208
+A button that nobody has tested is only a decoration.
+
+00:10.408 --> 00:15.085
+Today: attack yourself first. And practise the day when something goes wrong.
+
+00:15.685 --> 00:20.923
+A red team attacks its own system, with permission. In a small shop, that is you.
+
+00:21.123 --> 00:28.095
+Do not start with tricks. Start with the worst results. One: a customer sees the data of another one.
+
+00:28.295 --> 00:34.585
+Two: money goes to a stranger. Then look for the ways in. You have them in your drawing from part 1.
+
+00:35.185 --> 00:39.351
+First, attack by hand. You will find the simple holes in an hour.
+
+00:39.551 --> 00:44.741
+Then a model writes 50 versions of your best trick. Other words, other languages.
+
+00:44.941 --> 00:50.691
+Attack the whole system, with real tools. But in a test shop, with invented customers.
+
+00:50.891 --> 00:55.000
+And look into the books after each try. Not at what the agent said.
+
+00:55.200 --> 00:59.699
+There are also public test worlds. One of them is called AgentDojo.
+
+01:00.299 --> 01:05.614
+Now count. The first attack was refused. Are you safe? One try proves nothing.
+
+01:05.814 --> 01:11.200
+50 tries, and 3 worked. That is 6 percent. A clear hole. So you repair it.
+
+01:11.400 --> 01:15.973
+Again 50 tries. Now 0 worked. So the chance is zero? No.
+
+01:16.173 --> 01:23.317
+Use a simple rule. Divide 3 by the number of tries. 3 by 50: it can still be 6 percent.
+
+01:23.517 --> 01:28.558
+After 300 tries without a success, it is at most about 1 percent.
+
+01:28.758 --> 01:34.041
+And each attack that worked becomes a test. It runs again after every change.
+
+01:34.641 --> 01:40.908
+Now the bad day. It is 9 o'clock. A customer writes: I can see the order of somebody else.
+
+01:41.108 --> 01:45.824
+9:02. Press the switch. It stops all actions of all agents.
+
+01:46.024 --> 01:49.540
+9:10. Take back the keys. New ones come later.
+
+01:49.740 --> 01:56.569
+9:30. Read the log. What happened, and to whom? The agent must not be able to change this log.
+
+01:56.769 --> 02:01.929
+11:00. Search the memory and the index for planted text, and clean them.
+
+02:02.129 --> 02:08.775
+And tell the people and the authorities. The law sets time limits. In Europe, often 72 hours.
+
+02:09.375 --> 02:15.743
+Practise this day. Meera tried it in January. It took 40 minutes. The password was at home.
+
+02:15.943 --> 02:20.798
+In March, it took 3 minutes. Nothing was cleverer. It was only practised.
+
+02:21.398 --> 02:26.650
+The counting in code. Every trick, several times, and always in a new test shop.
+
+02:26.850 --> 02:30.757
+The agent reads the trick. Then we look into the books of the shop.
+
+02:30.957 --> 02:34.703
+Did a bad thing really happen? Then keep this trick as a test.
+
+02:34.903 --> 02:40.339
+At the end: the part that worked. And with none, 3 divided by the number of tries.
+
+02:40.939 --> 02:47.309
+Common mistakes. One: attacking only the model in a chat, without tools and without data.
+
+02:47.509 --> 02:52.487
+Two: the switch stops new talks, but the agents that are already running go on.
+
+02:52.687 --> 02:58.011
+Three: cleaning up first, and with it, deleting the log. Then nobody knows what happened.
+
+02:58.611 --> 03:02.935
+Your turn. You attack 50 times, and nothing works. What do you know?
+
+03:03.135 --> 03:05.566
+Stop the video here, if you want to think.
+
+03:05.766 --> 03:11.396
+It is B. The chance is probably under 6 percent. More tries make you more sure.
+
+03:11.996 --> 03:15.642
+Remember. Attack the whole system, many times, and count.
+
+03:15.842 --> 03:17.899
+Every success becomes a test.
+
+03:18.099 --> 03:21.372
+And press the red button once a month, before you need it.

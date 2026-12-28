@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00.800 --> 00:04.337
+You know the agent loop. Think, act, look, and again.
+
+00:04.537 --> 00:09.889
+But there is more than one way to build an agent. And each way fails in its own style.
+
+00:10.489 --> 00:15.637
+The normal design is called ReAct. One small step, then look at the result.
+
+00:15.837 --> 00:20.249
+Simple, and good for most jobs. But it sees only one step ahead.
+
+00:20.849 --> 00:24.955
+The second design makes a plan first. Then it works through the list.
+
+00:25.155 --> 00:29.980
+Good for long jobs. And a person can read the plan before anything happens.
+
+00:30.180 --> 00:34.406
+But plans get old. When the shop is closed, the plan must change.
+
+00:35.006 --> 00:40.575
+The third design learns from its own mistake. Try. Test. Write down what went wrong.
+
+00:40.775 --> 00:44.061
+Note to myself. The oven needs ten minutes to get hot.
+
+00:44.261 --> 00:48.795
+Then it tries again, with the note. This works only with an honest test.
+
+00:49.395 --> 00:55.182
+The fourth design is a map. You draw the roads. The agent may choose, but only on the roads.
+
+00:55.382 --> 00:59.287
+Good for work that must be the same every time, like refunds.
+
+00:59.887 --> 01:02.372
+How much may my agent decide alone?
+
+01:02.572 --> 01:07.754
+Think of a new worker. First it only suggests. Then it acts, but asks each time.
+
+01:07.954 --> 01:13.558
+Then it asks only for risky things. And at the end, it works alone, inside limits.
+
+01:13.758 --> 01:18.466
+Move up slowly. And ask: how bad is a mistake, and can I undo it?
+
+01:19.066 --> 01:21.523
+What if the computer switches off in the middle?
+
+01:21.723 --> 01:24.875
+If everything was only in its head, all is lost.
+
+01:25.075 --> 01:29.840
+So write the state outside. What is done, what is next, how much was spent.
+
+01:30.040 --> 01:32.980
+Then a new one can go on from the same place.
+
+01:33.580 --> 01:38.031
+Now, how do agents fail? They repeat the same step again and again.
+
+01:38.231 --> 01:40.388
+They stop too early, and say done.
+
+01:40.588 --> 01:43.826
+They forget the goal, because so much has happened since.
+
+01:44.026 --> 01:46.663
+Or they tell you about work that never happened.
+
+01:47.263 --> 01:52.159
+The medicine: stop after three equal steps. Give a clear list for done.
+
+01:52.359 --> 01:56.187
+Show the goal again. And compare the words with the real log.
+
+01:56.787 --> 01:59.599
+And sometimes, do not use an agent at all.
+
+01:59.799 --> 02:05.591
+If the steps never change, write a normal program. It is cheaper, and always the same.
+
+02:06.191 --> 02:11.076
+Remember. Start with the simple loop, and change it only when a test shows why.
+
+02:11.276 --> 02:12.886
+Keep the state outside.
+
+02:13.086 --> 02:14.712
+And give freedom slowly.

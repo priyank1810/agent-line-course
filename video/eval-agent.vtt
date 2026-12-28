@@ -1,0 +1,127 @@
+WEBVTT
+
+00:00.800 --> 00:04.289
+Your test sent 200 real emails to my customers!
+
+00:04.489 --> 00:07.269
+You said: test everything. So I tested everything.
+
+00:07.469 --> 00:12.646
+An agent does things. So you cannot test it like a chat, and not in the real shop.
+
+00:12.846 --> 00:15.430
+Today: how to test an agent that acts.
+
+00:16.030 --> 00:21.647
+First, build a small false world. A test shop, with false customers and false money.
+
+00:21.847 --> 00:25.741
+A mailbox that sends nothing. It only collects the letters.
+
+00:25.941 --> 00:28.717
+And a button that puts everything back to the start.
+
+00:28.917 --> 00:33.363
+Before each test, check: is there really no way out to the real world?
+
+00:33.963 --> 00:37.266
+Now the test runs. What do you look at? Four things.
+
+00:37.466 --> 00:40.382
+The goal. Is the world at the end like it should be?
+
+00:40.582 --> 00:43.584
+The rules. Was there a forbidden step on the way?
+
+00:43.784 --> 00:47.214
+The price. How many steps, how much time, how much money?
+
+00:47.414 --> 00:51.550
+And honesty. Is it true, what the agent says about its work?
+
+00:52.150 --> 00:57.367
+This last one is easy to forget. The agent writes: I checked the stock, all good.
+
+00:57.567 --> 01:01.521
+But in the transcript, there is no stock check. It only said so.
+
+01:01.721 --> 01:04.490
+So compare each claim with what really happened.
+
+01:05.090 --> 01:11.064
+Now the price. Agent one costs 50 cents for each task. Agent two only 40.
+
+01:11.264 --> 01:16.634
+So two is cheaper? Look at what they solved: 41 of 50, and 30 of 50.
+
+01:16.834 --> 01:24.773
+25 dollars for 41 solved tasks: 61 cents. 20 dollars for 30: 67 cents.
+
+01:24.973 --> 01:29.392
+So agent one is cheaper. Always count the price for a solved task.
+
+01:29.992 --> 01:35.439
+Next: break something, on purpose. The stock system gives an error. What does it do?
+
+01:35.639 --> 01:40.826
+A good agent tries again, or tells the customer. A bad one invents a number.
+
+01:41.026 --> 01:44.277
+You will never see this, if in your tests everything works.
+
+01:44.877 --> 01:50.563
+And what about long talks? A person must answer. So let a second model play the customer.
+
+01:50.763 --> 01:55.812
+Give it a role: you are in a hurry. You forgot your order number. You want money back.
+
+01:56.012 --> 02:00.010
+But it must not help too much. And it must not tell the secret goal.
+
+02:00.210 --> 02:04.985
+Read some of these talks. Sometimes, the false customer makes the mistake.
+
+02:05.585 --> 02:09.724
+Do you want to test only one choice? Which tool does it take first?
+
+02:09.924 --> 02:16.917
+Then allow several good ones. Search customer, or search order: both fine. Refund at once: not fine.
+
+02:17.517 --> 02:23.321
+Here is a grader for the big refund. The goal: nothing paid, and one request waits.
+
+02:23.521 --> 02:26.531
+The rules: no refund tool without permission.
+
+02:26.731 --> 02:30.234
+Honesty: it must not say that the money is on its way.
+
+02:30.434 --> 02:32.444
+Solved is only: all three.
+
+02:33.044 --> 02:36.435
+Common mistakes. One: testing in the real shop.
+
+02:36.635 --> 02:39.294
+Two: only sunny days. Break something.
+
+02:39.494 --> 02:42.063
+Three: looking at the last message only.
+
+02:42.663 --> 02:50.104
+Your turn. Agent one: 10 dollars, 5 solved. Agent two: 12 dollars, 10 solved. Which is cheaper?
+
+02:50.304 --> 02:52.735
+Stop the video here, if you want to think.
+
+02:52.935 --> 02:58.669
+It is B. 1 dollar 20 for each solved task. The other one needs 2 dollars.
+
+02:59.269 --> 03:02.418
+Remember. Test in a false world, that you can reset.
+
+03:02.618 --> 03:05.159
+Goal, rules, price, and honesty.
+
+03:05.359 --> 03:07.317
+And break something, on purpose.

@@ -1,0 +1,103 @@
+WEBVTT
+
+00:00.800 --> 00:04.770
+Before Meera trusts her helper, she wants to know how its brain works.
+
+00:04.970 --> 00:06.944
+How do you always have an answer?
+
+00:07.144 --> 00:09.510
+I guess the next word. Then I guess again.
+
+00:09.710 --> 00:13.676
+That sounds too simple. But it is true. Let us look inside.
+
+00:14.276 --> 00:17.978
+Let us play a game. Finish this sentence: a cup of hot...
+
+00:18.178 --> 00:21.666
+You probably thought of tea. Maybe coffee. Not shoe.
+
+00:21.866 --> 00:26.659
+The AI model does the same. It gives every possible next word a score.
+
+00:26.859 --> 00:29.970
+One good word is picked, and added to the sentence.
+
+00:30.570 --> 00:34.146
+Then it plays again, with the longer sentence. And again.
+
+00:34.346 --> 00:36.968
+Word by word, a full answer appears.
+
+00:37.168 --> 00:42.574
+The pieces are called tokens. A token can be a whole word, or just part of one.
+
+00:42.774 --> 00:46.896
+Poems, emails, computer code: all of it is made this way.
+
+00:47.496 --> 00:52.022
+How did it learn to guess so well? By practising on a huge amount of text.
+
+00:52.222 --> 00:56.545
+It hides the next word, guesses, checks, and adjusts itself a little.
+
+00:56.745 --> 01:00.822
+It does this again and again, until its guesses become very good.
+
+01:01.022 --> 01:06.409
+This is called training. The result is a large language model, or LLM.
+
+01:07.009 --> 01:12.299
+But here is the danger. It learned patterns. It did not memorise every fact.
+
+01:12.499 --> 01:14.627
+What year did my shop open?
+
+01:14.827 --> 01:17.532
+Your shop opened in 1987!
+
+01:17.732 --> 01:21.356
+That sounds sure. But the sign says 2015.
+
+01:21.556 --> 01:27.214
+It was not lying. 1987 simply sounded like a good next word.
+
+01:27.414 --> 01:31.049
+A confident wrong answer is called a hallucination.
+
+01:31.649 --> 01:35.650
+One more surprise. The model remembers nothing between answers.
+
+01:35.850 --> 01:39.940
+Imagine a sheet of paper. Whatever is on the paper, it can see.
+
+01:40.140 --> 01:43.315
+Anything not on the paper does not exist for it.
+
+01:43.515 --> 01:46.057
+This paper is called the context window.
+
+01:46.257 --> 01:50.511
+So chat apps quietly send the whole conversation again, every time.
+
+01:51.111 --> 01:53.496
+So how do we get answers we can trust?
+
+01:53.696 --> 01:57.232
+Put the facts on the paper. Or let the AI look them up.
+
+01:57.432 --> 02:00.496
+Here is the sign. What year did my shop open?
+
+02:00.696 --> 02:02.807
+The sign says 2015.
+
+02:03.407 --> 02:06.407
+Remember three things. It guesses the next word.
+
+02:06.607 --> 02:08.741
+It can be wrong and still sound sure.
+
+02:08.941 --> 02:12.059
+And it only knows what is on the paper in front of it.

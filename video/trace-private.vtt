@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00.800 --> 00:04.826
+Why is the phone number of Mrs Novak on the big screen in the office?
+
+00:05.026 --> 00:08.859
+It is in my trace. I write down everything. You said that is good!
+
+00:09.059 --> 00:13.928
+It is good. But a trace forgets nothing. No name, no number, no secret.
+
+00:14.128 --> 00:17.818
+Today: how to keep traces private, and how to pay for them.
+
+00:18.418 --> 00:25.224
+Rule one: hide private data before you save it. Not later. Later, it is in every copy already.
+
+00:25.424 --> 00:32.151
+The text says: call me, 020 555 0134. We save: call me, phone 1.
+
+00:32.351 --> 00:37.129
+The same number always gets the same label. So you can still follow the story.
+
+00:37.329 --> 00:43.014
+Names are more difficult than numbers. For them, you need a special tool that knows names.
+
+00:43.214 --> 00:48.444
+And keys and passwords? Never write them down. Not in a trace, and not in a log.
+
+00:49.044 --> 00:55.357
+Rule two: only a few people may read traces. A trace often knows more than the database.
+
+00:55.557 --> 01:00.129
+The database says: order 8812, ginger tea.
+
+01:00.329 --> 01:05.097
+The trace says: ginger tea, because my mother is ill, and I cannot sleep.
+
+01:05.297 --> 01:11.680
+So who really needs this? Two programmers. Not the whole company. And write down who opened what.
+
+01:12.280 --> 01:17.316
+Rule three: delete them after a fixed time. For example, after 30 days.
+
+01:17.516 --> 01:21.576
+A program does this every night. Not a person with a good plan.
+
+01:22.176 --> 01:27.585
+And now the money. One trace with the full text has about 200 kilobytes.
+
+01:27.785 --> 01:34.747
+A big shop has 50 thousand runs a day. That is 10 gigabytes each day, and 300 in 30 days.
+
+01:34.947 --> 01:39.541
+Do you need all of them? No. Most runs are simple, and they look the same.
+
+01:40.141 --> 01:46.310
+Keep all failures. Keep all runs where a user said something. And keep the very expensive ones.
+
+01:46.510 --> 01:53.087
+In our example: 2000, and 1000, and 500. That makes 3500.
+
+01:53.287 --> 02:01.493
+From the other 46 thousand 500, keep a sample. 5 in 100: 2325.
+
+02:01.693 --> 02:09.565
+Together 5825 of 50 thousand. That is 12 percent, but with all the interesting ones.
+
+02:10.165 --> 02:14.804
+But when do you decide this? At the start of a run, you do not know how it will end.
+
+02:15.004 --> 02:22.575
+Say you keep 5 in 100, and decide at the start. Then from 2000 failures, you keep only 100.
+
+02:22.775 --> 02:28.112
+So wait until the run is finished. Then decide. This is called tail sampling.
+
+02:28.312 --> 02:34.360
+And count the numbers, like cost and success, for all runs. Not only for the ones that you keep.
+
+02:34.960 --> 02:40.094
+In code. First, hide: each phone number and each mail address gets a label.
+
+02:40.294 --> 02:43.038
+The same thing gets the same label again.
+
+02:43.238 --> 02:47.753
+Then, at the end of the run: failed, feedback, or expensive? Keep it.
+
+02:47.953 --> 02:50.724
+All others: 5 in 100, by chance.
+
+02:51.324 --> 02:56.266
+Common mistakes. One: save all of it now, and hide the names some day.
+
+02:56.466 --> 02:59.475
+Two: you decide at the start of the run what to keep.
+
+02:59.675 --> 03:04.181
+Three: traces that are kept for ever, because maybe someone needs them.
+
+03:04.781 --> 03:10.079
+Your turn. You decide at the start: keep every hundredth run. What is the problem?
+
+03:10.279 --> 03:12.710
+Stop the video here, if you want to think.
+
+03:12.910 --> 03:17.493
+It is B. You throw away most of the failures. And you need just these.
+
+03:18.093 --> 03:21.262
+Remember. Hide private data before you save it.
+
+03:21.462 --> 03:24.384
+Few readers, and delete after a fixed time.
+
+03:24.584 --> 03:27.659
+Keep all failures, and a small part of the rest.

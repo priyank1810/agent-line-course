@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00.800 --> 00:04.176
+I asked for paper cups. Why do I get a golden one?
+
+00:04.376 --> 00:07.555
+My worker only heard the word cup. It was very fast.
+
+00:07.755 --> 00:12.857
+The worker did not hear the first conversation. It knows only what the message says.
+
+00:13.057 --> 00:17.453
+Today: a good hand-off. That is the message that passes on a job.
+
+00:18.053 --> 00:21.807
+Here is the first message. Look for cups. Three words.
+
+00:22.007 --> 00:28.005
+Now the worker must guess. Tea cups, or sports cups? 3, or 300? By when?
+
+00:28.205 --> 00:33.412
+A person asks again. An agent often does not. It guesses, and goes on.
+
+00:34.012 --> 00:39.533
+So we write eight things. First the goal: list the price of paper cups at three shops.
+
+00:39.733 --> 00:44.768
+Why: we must order 300 for Saturday. Now the worker can think with us.
+
+00:44.968 --> 00:49.746
+Already known: Cup World asks 40 dollars. So nobody looks there again.
+
+00:49.946 --> 00:54.848
+The limits: only shops that deliver by Friday. And at most 10 searches.
+
+00:55.448 --> 00:59.610
+Not your job: do not order. And another helper looks for milk.
+
+00:59.810 --> 01:03.679
+Tools and sources: web search, and our list of suppliers.
+
+01:03.879 --> 01:09.017
+What to return: a table with shop, price, day and link. At most 10 lines.
+
+01:09.217 --> 01:13.176
+And if you get stuck: return what you have, and say what is missing.
+
+01:13.776 --> 01:20.293
+Two of these lines are often forgotten. Not your job: this stops double work, and dangerous work.
+
+01:20.493 --> 01:25.844
+If you get stuck: this stops invented answers. An empty box may stay empty.
+
+01:26.444 --> 01:32.209
+Now the answer comes back. Two prices with a link. And shop 3 does not show its price.
+
+01:32.409 --> 01:36.873
+That is a good answer. The lead sees what is sure, and what is still open.
+
+01:37.073 --> 01:42.189
+All eight fields are about 100 words. One wrong run costs you much more.
+
+01:42.789 --> 01:49.278
+And a large result? Say each worker writes 40 pages. That is about 20 thousand tokens.
+
+01:49.478 --> 01:55.496
+Three reports: 60 thousand tokens on the desk of the lead. And it needs ten sentences.
+
+01:55.696 --> 02:01.314
+So the lead asks for a short version. But each time you retell it, something gets lost.
+
+02:01.914 --> 02:07.861
+Better: the worker saves the full report as a file. It returns the path, and five lines.
+
+02:08.061 --> 02:14.043
+That is about 200 tokens. Three times: 600, and not 60 thousand.
+
+02:14.243 --> 02:19.610
+Does the lead need page 12? Then it opens page 12. Nothing is lost.
+
+02:20.210 --> 02:23.849
+In code, a hand-off is a form. These are the eight fields.
+
+02:24.049 --> 02:27.427
+Is one of them empty? Then the job does not start.
+
+02:27.627 --> 02:31.688
+The worker gets the form. And its full report goes into a file.
+
+02:31.888 --> 02:35.599
+Only the path and the first five lines go back to the lead.
+
+02:36.199 --> 02:41.329
+Common mistakes. One: "as we said before". The worker was not there before.
+
+02:41.529 --> 02:46.175
+Two: no words about the answer. Then you get three different kinds of answer.
+
+02:46.375 --> 02:49.699
+Three: the lead gets every page of every report.
+
+02:50.299 --> 02:55.775
+Your turn. A worker has written a report with 40 pages. What should it return?
+
+02:55.975 --> 02:58.405
+Stop the video here, if you want to think.
+
+02:58.605 --> 03:04.212
+It is C. The path and a short summary. The lead stays small, and nothing is lost.
+
+03:04.812 --> 03:07.643
+Remember. The worker knows only what you write.
+
+03:07.843 --> 03:12.526
+Eight fields. Also: what is not your job, and what to do when you get stuck.
+
+03:12.726 --> 03:14.927
+Large results travel as a file.

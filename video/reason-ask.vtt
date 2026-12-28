@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00.800 --> 00:05.600
+I gave it a list of 12 exact steps. And the work plan is worse than before!
+
+00:05.800 --> 00:09.637
+I followed all 12. Step two was wrong. But nobody asked me.
+
+00:09.837 --> 00:15.036
+A thinking model is like a good worker. Tell it the goal, not every hand movement.
+
+00:15.236 --> 00:17.650
+Today: how to talk to a thinking model.
+
+00:18.250 --> 00:23.262
+The job: a work plan for Saturday. The shop is open from 8 to 18.
+
+00:23.462 --> 00:30.457
+One person must always be there. From 11 to 15, two. And nobody works longer than 6 hours.
+
+00:30.657 --> 00:36.602
+That makes 10 hours, plus 4 more hours. Together 14 hours of work, for 3 people.
+
+00:37.202 --> 00:42.262
+Meera's prompt was a list of steps. Step two: give each person 4 hours.
+
+00:42.462 --> 00:48.165
+3 times 4 is 12. But the plan needs 14. So this way can never work.
+
+00:48.365 --> 00:53.727
+The model followed it anyway. With exact steps, your mistake becomes its mistake.
+
+00:54.327 --> 01:01.217
+Now the better prompt. It has three parts. The goal: a plan for Saturday, for Ana, Ben and Cleo.
+
+01:01.417 --> 01:06.353
+The limits: two people from 11 to 15, and at most 6 hours for each.
+
+01:06.553 --> 01:10.024
+And the check: I will test each hour with a small program.
+
+01:10.224 --> 01:13.983
+The way from here to there? Not one word. That is its job.
+
+01:14.583 --> 01:21.253
+And look. Ana from 8 to 14. Ben from 11 to 15. Cleo from 14 to 18.
+
+01:21.453 --> 01:28.605
+6, 4 and 4 hours: 14. Every hour is covered. And not everybody works the same time.
+
+01:29.205 --> 01:34.151
+And the famous sentence: think step by step? A thinking model does this anyway.
+
+01:34.351 --> 01:39.139
+The sentence is mostly not needed. For a normal model, it still helps.
+
+01:39.739 --> 01:45.372
+More useful: give it the check as a tool. Then it can test its own plan, and repair it.
+
+01:45.572 --> 01:52.893
+First plan: 14 o'clock, one person is missing. Second plan: all good. You see only the second one.
+
+01:53.493 --> 01:57.741
+And say everything at the start. Not one new wish in each message.
+
+01:57.941 --> 02:04.387
+Each new wish can start the thinking again. 3 messages, 2000 tokens each: 6000.
+
+02:04.587 --> 02:10.430
+One complete message: maybe 2500. And the plan fits together better.
+
+02:11.030 --> 02:16.202
+It thinks too long about easy things? Do not write: please think less, please, please.
+
+02:16.402 --> 02:21.765
+First, turn the effort down. Then test again. Only after that, change the prompt.
+
+02:22.365 --> 02:27.340
+Here is the check for the work plan. First: nobody longer than 6 hours.
+
+02:27.540 --> 02:31.472
+Then hour by hour: how many are here, and how many do we need?
+
+02:31.672 --> 02:36.736
+Too few? Write down the hour, and both numbers. That helps the model to repair it.
+
+02:36.936 --> 02:40.959
+No problems? Then the list is empty, and the plan is good.
+
+02:41.559 --> 02:47.861
+Common mistakes. One: you prescribe every step. Then its own better plan has no chance.
+
+02:48.061 --> 02:52.441
+Two: you hide a limit, and get angry later. It cannot know your rules.
+
+02:52.641 --> 02:56.703
+Three: do it well. This is not a check. Say how you will test it.
+
+02:57.303 --> 03:00.095
+Your turn. What helps a thinking model most?
+
+03:00.295 --> 03:02.725
+Stop the video here, if you want to think.
+
+03:02.925 --> 03:07.790
+It is B. The goal, the limits, and a way to check. The plan is its job.
+
+03:08.390 --> 03:10.722
+Remember. Give the goal and the limits.
+
+03:10.922 --> 03:13.048
+Give it the check, best as a tool.
+
+03:13.248 --> 03:15.639
+And say everything in the first message.

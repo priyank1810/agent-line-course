@@ -1,0 +1,121 @@
+WEBVTT
+
+00:00.800 --> 00:05.111
+You asked the stock system 200 times! Always the same question!
+
+00:05.311 --> 00:08.696
+Maybe this time, the answer is different. Let me try again.
+
+00:08.896 --> 00:13.840
+Agents fail in typical ways. If you know them, you find the reason in minutes.
+
+00:14.040 --> 00:16.728
+Today: six ways to fail, and what helps.
+
+00:17.328 --> 00:20.613
+One: the circle. The same call, again and again.
+
+00:20.813 --> 00:25.417
+Why? The answer says only: error. So the agent learns nothing new.
+
+00:25.617 --> 00:31.393
+Better: error, product number must have five digits, you sent four. Now it can repair it.
+
+00:31.593 --> 00:37.131
+And your code counts. The same call three times? Stop, and say: try another way.
+
+00:37.731 --> 00:42.707
+Two: finished too early. Everything is done! But it did only one of three things.
+
+00:42.907 --> 00:48.716
+The reason: nobody said what done means. You know this from part four. A list, and a check.
+
+00:49.316 --> 00:52.858
+Three: it wanders away. It should find a late parcel.
+
+00:53.058 --> 00:58.718
+Then it reads about the delivery company, then about ships, then about the history of ships.
+
+00:58.918 --> 01:05.133
+The goal is under a high pile of paper. So say the goal again, with the plan, every few rounds.
+
+01:05.733 --> 01:12.473
+Four: it does too much. You say: tidy up the customer list. And it deletes 300 customers.
+
+01:12.673 --> 01:15.871
+The order was not clear, and the tool was too strong.
+
+01:16.071 --> 01:21.720
+So give small tools. Mark as old, instead of delete. And say what it must not touch.
+
+01:22.320 --> 01:29.163
+Five: it invents a result. The tool did not answer. And the agent writes: 12 boxes in stock.
+
+01:29.363 --> 01:34.822
+Compare each claim with the real log. No call in the log? Then it is invented.
+
+01:35.022 --> 01:40.299
+And an empty result must say it clearly: nothing found. Not just an empty line.
+
+01:40.899 --> 01:46.068
+Six: it works only in the show. With your three nice examples, it is perfect.
+
+01:46.268 --> 01:50.708
+Then a real customer writes: hi, where stuff?? No name, no number.
+
+01:50.908 --> 01:54.514
+So test with real, ugly letters. From the first day.
+
+01:55.114 --> 02:00.389
+How do you find the reason? Read the log from the start. Look for the first wrong step.
+
+02:00.589 --> 02:04.711
+Not the last one! The last one is only the result of the first.
+
+02:04.911 --> 02:10.347
+Step 3 took the wrong customer. All after that was right, but for the wrong person.
+
+02:10.547 --> 02:15.811
+Then ask: what did it see at this moment? Often you say: with this, I would do the same.
+
+02:16.411 --> 02:22.983
+Was the information missing? Repair the search, or the tool. Was it there, but not clear? Repair the text.
+
+02:23.183 --> 02:28.879
+Was everything clear, and it was still wrong? Then try a better model, or a rule in code.
+
+02:29.479 --> 02:33.488
+Here is the guard against circles. It makes a name from each call.
+
+02:33.688 --> 02:37.355
+It counts how often it has seen this name, with the same answer.
+
+02:37.555 --> 02:41.753
+The third time, the agent gets a hint, instead of the same answer.
+
+02:42.353 --> 02:47.296
+Common mistakes. One: adding a new line to the prompt for each problem.
+
+02:47.496 --> 02:50.551
+Two: repairing the last step, not the first one.
+
+02:50.751 --> 02:53.739
+Three: changing the model before reading the log.
+
+02:54.339 --> 03:02.032
+Your turn. The agent calls the same tool again and again. The answer is always: error. What do you repair first?
+
+03:02.232 --> 03:04.663
+Stop the video here, if you want to think.
+
+03:04.863 --> 03:09.293
+It is A. The error text. It must say what is wrong, and what to do.
+
+03:09.893 --> 03:12.406
+Remember. Look for the first wrong step.
+
+03:12.606 --> 03:15.006
+Good error texts repair many circles.
+
+03:15.206 --> 03:17.535
+And test with real, ugly letters.

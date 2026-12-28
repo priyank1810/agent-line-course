@@ -1,0 +1,67 @@
+WEBVTT
+
+00:00.800 --> 00:05.843
+Imagine that a trick letter has fooled the agent. It now wants to do something bad.
+
+00:06.043 --> 00:07.705
+I will delete all the orders!
+
+00:07.905 --> 00:10.960
+In this project, you build the gate that stops it.
+
+00:11.560 --> 00:14.426
+The gate stands between the agent and its tools.
+
+00:14.626 --> 00:19.230
+The agent asks. The gate decides. Only then does the tool run.
+
+00:19.830 --> 00:22.562
+Every tool has a rule. There are three kinds.
+
+00:22.762 --> 00:25.989
+Allow. Reading the stock is safe, so just run it.
+
+00:26.189 --> 00:29.624
+Ask. Sending an email? Check with a person first.
+
+00:29.824 --> 00:32.307
+Deny. Deleting orders? Never.
+
+00:32.907 --> 00:36.609
+Now a tricky one. A tool arrives that is not on the list.
+
+00:36.809 --> 00:40.148
+A weak gate says: nobody told me no, so come in.
+
+00:40.348 --> 00:44.004
+A strong gate says: nobody told me yes, so stay out.
+
+00:44.204 --> 00:48.003
+Build the strong one. If there is no rule, the answer is no.
+
+00:48.603 --> 00:50.536
+Next, be strict about yes.
+
+00:50.736 --> 00:52.052
+Hmm. Maybe?
+
+00:52.252 --> 00:56.495
+Is maybe a yes? In JavaScript, a careless check would let it through.
+
+00:56.695 --> 01:01.319
+So check that the answer is exactly true. Everything else means no.
+
+01:01.919 --> 01:06.617
+Last, write down every decision. What was asked, and what the gate said.
+
+01:06.817 --> 01:10.848
+When the gate says no, the tool must never run. Not even a little.
+
+01:11.448 --> 01:13.521
+Remember. No rule means no.
+
+01:13.721 --> 01:15.907
+Only an exact yes is a yes.
+
+01:16.107 --> 01:20.221
+And write everything down. Seven tests, and your gate is ready.

@@ -1,0 +1,130 @@
+WEBVTT
+
+00:00.800 --> 00:05.234
+The big model costs 20 times more. Why do we use it for good morning?
+
+00:05.434 --> 00:07.768
+I wanted it to be an excellent good morning.
+
+00:07.968 --> 00:12.948
+Many tasks are easy, and some are hard. You pay the high price for all of them.
+
+00:13.148 --> 00:18.230
+Today: let the small model try first. When is this a good idea, and when not?
+
+00:18.830 --> 00:23.008
+The idea is called a cascade. The small model tries it first.
+
+00:23.208 --> 00:26.925
+Then a check looks at the result. Good? Then we are finished.
+
+00:27.125 --> 00:29.838
+Not good? Then the big model does it again.
+
+00:30.438 --> 00:37.131
+Let us calculate with 100 tasks. The small model costs 1 cent, the big one 20 cents.
+
+00:37.331 --> 00:43.097
+The small one solves 80. The big one alone would solve 95. For 20 dollars.
+
+00:43.297 --> 00:50.184
+Now the cascade. All 100 go to the small model. 1 dollar. 80 are good, 20 are bad.
+
+00:50.384 --> 00:57.130
+The check notices 18 of the 20 bad ones. They go to the big model. That is 3 dollars 60.
+
+00:57.330 --> 01:03.684
+It solves 17 of the 18. So we have 97 good results, for 4 dollars 60.
+
+01:04.284 --> 01:10.609
+Wonderful! But look at the check. What if it is almost blind, and notices only 4 of the 20?
+
+01:10.809 --> 01:17.554
+Then it is even cheaper: 1 dollar 80. But 16 bad answers go directly to your customers.
+
+01:17.754 --> 01:22.901
+The money looks good, and nobody sees the problem. So the check decides everything.
+
+01:23.501 --> 01:28.789
+Where can you get a good check? The best one is code. Do the tests pass? Is the sum right?
+
+01:28.989 --> 01:34.504
+Does the order number exist? Such a check notices nearly everything, and costs nothing.
+
+01:34.704 --> 01:41.093
+A second model can judge, too. But test this judge first. Evals, part 5, shows how.
+
+01:41.293 --> 01:46.922
+The weakest check: ask the small model, are you sure? It often says yes when it is wrong.
+
+01:47.522 --> 01:53.299
+When is the cascade a bad idea? When the big model is only 2 times more expensive.
+
+01:53.499 --> 01:59.820
+Say 2 cents. The small one solves 50, and the check finds 45 of the 50 bad ones.
+
+02:00.020 --> 02:06.270
+1 dollar, plus 90 cents. The big model alone costs 2 dollars. You save 10 cents.
+
+02:06.470 --> 02:11.489
+And 45 people wait two times. So here, take the big one directly.
+
+02:11.689 --> 02:18.665
+And be careful with our 17 of 18. What is hard for the small one is often hard for the big one, too.
+
+02:19.265 --> 02:23.581
+There is another way: a router. It chooses the model before the work.
+
+02:23.781 --> 02:29.965
+It pays only once, and it is faster. But it must guess. The cascade sees a real result.
+
+02:30.565 --> 02:34.488
+One trap. Do not change the model in the middle of a long talk.
+
+02:34.688 --> 02:39.646
+50 thousand tokens are in the cache. There, they cost like 5 thousand.
+
+02:39.846 --> 02:44.893
+But a cache belongs to one model. The new one must read everything, and pay for it.
+
+02:45.093 --> 02:50.370
+So change at the start of a task. Or give the other model a small, separate job.
+
+02:50.970 --> 02:56.739
+The cascade in code is short. Small first, check, and the big one only if necessary.
+
+02:56.939 --> 03:00.400
+And here you can calculate it. How many bad ones are found?
+
+03:00.600 --> 03:03.414
+How many are good at the end, and what does it cost?
+
+03:03.614 --> 03:09.893
+A good check: 97 good. A blind check: only 84. Try it with your own numbers.
+
+03:10.493 --> 03:15.492
+Common mistakes. One: counting only the money, and not the bad answers.
+
+03:15.692 --> 03:18.064
+Two: the small model checks itself.
+
+03:18.264 --> 03:22.346
+Three: forgetting the time. The hard tasks now need two rounds.
+
+03:22.946 --> 03:27.011
+Your turn. What decides if small model first is a good idea?
+
+03:27.212 --> 03:29.642
+Stop the video here, if you want to think.
+
+03:29.842 --> 03:35.154
+It is B. How many mistakes the check notices. The others go to your customers.
+
+03:35.754 --> 03:39.153
+Remember. Small first, then a check, then the big one.
+
+03:39.353 --> 03:41.994
+The check decides. The best check is code.
+
+03:42.194 --> 03:45.102
+And do not change models in the middle of a talk.

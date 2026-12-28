@@ -1,0 +1,127 @@
+WEBVTT
+
+00:00.800 --> 00:03.454
+You say your desk is full. What is on it?
+
+00:03.654 --> 00:08.075
+Your instructions! I have already made them two lines shorter. It did not help.
+
+00:08.275 --> 00:12.999
+The instructions are 2 percent of the desk. The agent cleaned the wrong corner.
+
+00:13.199 --> 00:16.524
+Today: measure first. Where do all the tokens go?
+
+00:17.124 --> 00:23.241
+There are five kinds of paper on the desk. One: your instructions, the rules for the agent.
+
+00:23.441 --> 00:28.763
+Two: the descriptions of the tools. Each tool needs a text that says how to use it.
+
+00:28.963 --> 00:34.163
+Three: the results of the tools. Four: the history, with everything that was said.
+
+00:34.363 --> 00:38.149
+Five: texts from a search, for example from your documents.
+
+00:38.749 --> 00:43.521
+Now we count. This is an agent in Meera's shop, after 30 rounds.
+
+00:43.721 --> 00:51.837
+Instructions: 3 thousand tokens. Tool descriptions: 40 tools with 300 each. That is 12 thousand.
+
+00:52.037 --> 00:58.726
+History: 14 thousand. Search texts: 20 pieces with 500 each, so 10 thousand.
+
+00:58.926 --> 01:04.445
+And tool results: 24 results with 4 thousand each. 96 thousand!
+
+01:04.645 --> 01:09.998
+Together 135 thousand. And 71 percent are tool results.
+
+01:10.598 --> 01:16.031
+Why are they so big? Look at one. The agent only wants to know: was the order sent?
+
+01:16.231 --> 01:22.202
+But the tool gives back everything. The address, all prices, a long text about each tea.
+
+01:22.402 --> 01:26.380
+That is 4 thousand tokens. The answer needs 20 of them.
+
+01:26.980 --> 01:32.965
+So filter at the source. The tool itself gives back only the number, the state, and the date.
+
+01:33.165 --> 01:40.067
+That is 200 tokens, with some room. 24 results: not 96 thousand, but about 5.
+
+01:40.267 --> 01:46.267
+The whole desk falls from 135 to 44 thousand. With one small change.
+
+01:46.467 --> 01:51.391
+And if the agent needs more? Give the tool a second button: show me everything.
+
+01:51.991 --> 01:57.226
+Now the other parts. 40 tools, but only 8 are used? Take the others away.
+
+01:57.426 --> 02:02.203
+Or use tool search. Then the agent looks for a tool only when it needs one.
+
+02:02.403 --> 02:07.802
+20 search texts, to be safe? Sort them again by quality, and keep the best 5.
+
+02:08.002 --> 02:12.614
+The history holds old tries that failed. Clear them, or make a summary.
+
+02:12.814 --> 02:19.579
+And the instructions grew for a year. Take a line out, and run your tests. Still green? Then leave it out.
+
+02:20.179 --> 02:26.033
+After all this, the desk has 18 thousand tokens. Before, 135.
+
+02:26.233 --> 02:30.789
+And the biggest step was the first one. So always start with the longest bar.
+
+02:31.389 --> 02:36.469
+How do you count? As a rough guess for English: 4 letters are about one token.
+
+02:36.669 --> 02:41.720
+The exact number comes back with every answer from the model. It is called usage.
+
+02:41.920 --> 02:47.856
+Measure in the middle of a long job, not at the start. At the start, every desk is clean.
+
+02:48.456 --> 02:52.289
+In code. A rough counter: letters, divided by four.
+
+02:52.489 --> 02:56.214
+Count each part, and sort them. The biggest one comes first.
+
+02:56.414 --> 03:02.186
+And here is the better tool. It opens the full order, but gives back only three fields.
+
+03:02.786 --> 03:07.921
+Common mistakes. One: cleaning without counting. You work in the wrong corner.
+
+03:08.121 --> 03:12.578
+Two: a tool that gives back a whole page, because it is easy to write.
+
+03:12.778 --> 03:18.265
+Three: taking lines out of the instructions without a test. One of them was important.
+
+03:18.866 --> 03:23.834
+Your turn. Tool results are 70 percent of the desk. What do you do first?
+
+03:24.034 --> 03:26.464
+Stop the video here, if you want to think.
+
+03:26.664 --> 03:31.318
+It is A. Let the tools give back less. The longest bar comes first.
+
+03:31.918 --> 03:34.196
+Remember. Count first, then clean.
+
+03:34.396 --> 03:36.923
+Tool results are often the biggest part.
+
+03:37.123 --> 03:39.858
+And filter at the source, inside the tool.

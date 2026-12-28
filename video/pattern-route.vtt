@@ -1,0 +1,133 @@
+WEBVTT
+
+00:00.800 --> 00:05.493
+This customer was angry about a broken pot. And you sold them a second one?
+
+00:05.693 --> 00:09.581
+The message had the word pot in it. So I sent it to the sales desk.
+
+00:09.781 --> 00:14.462
+The sales desk did very good work. But the message was at the wrong desk.
+
+00:14.662 --> 00:19.061
+Today: the router. It reads a message, and sends it to the right place.
+
+00:19.661 --> 00:26.335
+Look at Meera's messages. Orders, refunds, questions about tea. Each kind needs different rules.
+
+00:26.535 --> 00:31.415
+One big prompt with all the rules gets long, and the rules disturb each other.
+
+00:31.615 --> 00:35.963
+So first, one small step asks only: what kind of message is this?
+
+00:36.163 --> 00:42.032
+Then the message goes to a desk with its own short prompt, its own tools, or its own model.
+
+00:42.632 --> 00:48.394
+Now the most important number. Say the router is right in 90 of 100 messages.
+
+00:48.594 --> 00:53.050
+The desks are very good: 95 percent right. What is the total?
+
+00:53.250 --> 00:58.495
+0.9 times 0.95. That makes 86 percent.
+
+00:58.695 --> 01:02.825
+And if all desks were perfect? Then it is 90. Never more.
+
+01:03.025 --> 01:07.745
+So the router is the ceiling of the house. Nobody can stand higher than that.
+
+01:08.345 --> 01:13.748
+Where do you work first? Make the router better: 97 percent, with the same desks.
+
+01:13.948 --> 01:19.285
+Now the total is 92 percent. That is more than perfect desks could give you.
+
+01:19.885 --> 01:24.474
+Which doors does a router need? One for each kind of work. And two more.
+
+01:24.674 --> 01:31.309
+One is called: something else. A person asks for a job in the shop. That is no order, and no refund.
+
+01:31.509 --> 01:35.328
+Without this door, the router must guess. And it guesses wrong.
+
+01:35.528 --> 01:41.385
+The other door goes to a person. For angry people, for danger, and when nobody is sure.
+
+01:41.985 --> 01:46.386
+Not every message is clear. So the router also says how sure it is.
+
+01:46.586 --> 01:55.244
+1000 messages come in. For 800 of them, the small, cheap model is sure. 784 of these are right.
+
+01:55.444 --> 02:02.873
+For 200 it is not sure. There, it would be right in only 120. Together, 90 percent.
+
+02:03.073 --> 02:10.857
+So send the 200 to a stronger model. It gets 180 of them right. Together, 96 percent.
+
+02:11.057 --> 02:16.658
+And the price? The strong model for all: 20 dollars. The two together: only 5.
+
+02:17.258 --> 02:22.401
+How does the router decide? Three ways. The first one is a simple rule in code.
+
+02:22.601 --> 02:27.972
+The message says stop? Or it comes from the refund form? Then you know the way. No model.
+
+02:28.172 --> 02:34.546
+The second: a small classifier. That is a little model, trained only to sort. It needs examples.
+
+02:34.746 --> 02:41.051
+The third: ask a language model. It understands new sentences, but it is slower and costs more.
+
+02:41.251 --> 02:42.791
+Try the rules first.
+
+02:43.391 --> 02:46.988
+And test the router alone. You do not need the desks for this.
+
+02:47.188 --> 02:53.037
+Take 200 old messages, with the right kind written by a person. Then compare.
+
+02:53.637 --> 02:57.516
+Here it is. First the rule: does the customer want a person?
+
+02:57.716 --> 03:01.444
+Then the small model. It gives a name, and how sure it is.
+
+03:01.644 --> 03:04.668
+Not sure? Then the stronger model has a look.
+
+03:04.868 --> 03:09.212
+Still not sure, or a name that we do not know? Then a person gets it.
+
+03:09.812 --> 03:13.467
+Common mistakes. One: no door for something else.
+
+03:13.667 --> 03:17.276
+Two: making the desks better, when the router is the problem.
+
+03:17.476 --> 03:22.104
+Three: believing the number for sure. Check it with real messages first.
+
+03:22.704 --> 03:29.476
+Your turn. A router is right in 85 percent. The desks get better and better. What is possible?
+
+03:29.676 --> 03:32.107
+Stop the video here, if you want to think.
+
+03:32.307 --> 03:36.532
+It is C. About 85 percent. The router is the ceiling.
+
+03:37.132 --> 03:40.626
+Remember. The router is the ceiling, so test it alone.
+
+03:40.826 --> 03:44.474
+Always have a door for something else, and one for a person.
+
+03:44.674 --> 03:47.607
+And only the unsure ones go to the strong model.

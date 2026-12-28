@@ -1,0 +1,121 @@
+WEBVTT
+
+00:00.800 --> 00:03.475
+Why did you try to order the tea six times?
+
+00:03.675 --> 00:08.594
+The tool said: error 400. So I tried again. And again. I was very patient.
+
+00:08.794 --> 00:13.103
+Error 400 helps nobody. A good error is a small lesson.
+
+00:13.303 --> 00:16.402
+Today: how to write errors that repair the problem.
+
+00:17.002 --> 00:22.210
+The agent orders tea for next Friday. The tool answers: error 400.
+
+00:22.410 --> 00:27.198
+What is wrong? The number of boxes? The day? The name? It can only guess.
+
+00:27.398 --> 00:30.741
+5 more tries, and each one costs money and time.
+
+00:31.341 --> 00:36.269
+Now a good error. It says three things. What was wrong: you sent, next Friday.
+
+00:36.469 --> 00:39.901
+How it should look: first the year, then the month, then the day.
+
+00:40.101 --> 00:42.543
+And what happened: nothing was ordered.
+
+00:42.743 --> 00:46.374
+One more try, and it works. 2 tries, not 6.
+
+00:46.974 --> 00:51.049
+Another one. The tool says: not found. Hm. Then what?
+
+00:51.249 --> 01:01.475
+Better: this customer has no order 8812. Their orders are 8811 and 8821.
+
+01:01.675 --> 01:06.152
+Now it sees: a small typing mistake. The error shows the next step.
+
+01:06.352 --> 01:11.830
+But only show orders of this customer. An error must not tell secrets of other people.
+
+01:12.430 --> 01:17.380
+Now the most important sentence. Was something changed? There are three answers.
+
+01:17.580 --> 01:20.391
+No. Then it can try again, without danger.
+
+01:20.591 --> 01:23.217
+Yes. Then trying again would do it twice.
+
+01:23.417 --> 01:28.486
+And the difficult one: we do not know. The order was sent, but no answer came back.
+
+01:28.686 --> 01:32.971
+Then never just try again. First look: is there already an order?
+
+01:33.571 --> 01:36.568
+Who can repair the problem? Three kinds of errors.
+
+01:36.768 --> 01:39.825
+Wrong values: the model can repair this alone.
+
+01:40.025 --> 01:45.090
+The service is slow: wait a little, and try once more. Your code can do this, too.
+
+01:45.290 --> 01:50.197
+No permission: more tries never help. Tell the user, or ask a person.
+
+01:50.797 --> 01:55.771
+And what does not belong in an error? 200 lines from inside your program.
+
+01:55.971 --> 01:59.724
+The model does not need them. And there can be passwords in them.
+
+01:59.924 --> 02:04.355
+Write the long text in your own log. And give the model a short sentence.
+
+02:04.955 --> 02:09.746
+In code. A wrong day: say what you want, what you got, and that nothing happened.
+
+02:09.946 --> 02:12.080
+The same for the number of boxes.
+
+02:12.280 --> 02:16.604
+And no answer from the shop: be honest. We do not know. Look first.
+
+02:16.804 --> 02:20.888
+All good? Then also say this clearly, with the number of the order.
+
+02:21.488 --> 02:27.511
+Common mistakes. One: something went wrong. This is not an error message, it is a sigh.
+
+02:27.711 --> 02:33.222
+Two: the tool says okay, but nothing happened. The worst error is the one that you hide.
+
+02:33.422 --> 02:37.942
+Three: try again, after no answer from a payment. Maybe it was paid.
+
+02:38.542 --> 02:43.694
+Your turn. A payment got no answer after 10 seconds. What should the error say?
+
+02:43.894 --> 02:46.325
+Stop the video here, if you want to think.
+
+02:46.525 --> 02:50.139
+It is C. We do not know. Look first, if it was paid.
+
+02:50.739 --> 02:53.392
+Remember. What was wrong, and how it should be.
+
+02:53.592 --> 02:56.684
+Was something changed? Yes, no, or not sure.
+
+02:56.884 --> 02:58.397
+And who can repair it.

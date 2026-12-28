@@ -1,0 +1,121 @@
+WEBVTT
+
+00:00.800 --> 00:02.856
+Did you find the invoice from May?
+
+00:03.056 --> 00:07.049
+I made my desk clean first. Now it is empty. Who are you, please?
+
+00:07.249 --> 00:10.743
+Too clean is also a problem. You must know what to keep.
+
+00:10.943 --> 00:15.246
+Today: five ways to keep the desk small. From easy to difficult.
+
+00:15.846 --> 00:20.473
+Way one: do not put it on the desk at all. Keep only the place where it is.
+
+00:20.673 --> 00:27.489
+Not the whole price list, but the name of the file: prices.txt. A few tokens, not 6 thousand.
+
+00:27.689 --> 00:32.909
+When the agent needs a price, it opens the file. This is called just in time.
+
+00:33.509 --> 00:39.420
+Way two: clear old tool results. The order from round 3 was read, used, and finished.
+
+00:39.620 --> 00:44.955
+Take the text out, and leave a small note: removed, call the tool again if you need it.
+
+00:45.155 --> 00:52.738
+15 old results with 4 thousand tokens: 60 thousand tokens are free. And nothing is lost for good.
+
+00:52.938 --> 00:55.723
+This is simple and safe. Try it first.
+
+00:56.323 --> 01:01.578
+Way three: compact. The model writes a summary of the history, and goes on with it.
+
+01:01.778 --> 01:07.199
+What must be in it? The goal. And important wishes, in the exact words of the user.
+
+01:07.399 --> 01:12.910
+Decisions, with the reason. Problems that are still open. And the names of the files.
+
+01:13.110 --> 01:17.888
+How do you test a summary? Give it to a new colleague. Can they go on with the work?
+
+01:18.488 --> 01:24.861
+Way four: a full reset. The agent writes a good letter for the next one. Then the desk is empty.
+
+01:25.061 --> 01:29.064
+The next agent starts with this letter only. That is very clean.
+
+01:29.264 --> 01:33.080
+But what is not in the letter is gone. Everything depends on it.
+
+01:33.680 --> 01:39.660
+Way five: a helper. It reads 50 pages on its own desk, and brings back ten lines.
+
+01:39.860 --> 01:45.429
+50 pages are about 25 thousand tokens. The ten lines are 200.
+
+01:46.029 --> 01:51.613
+When do you do this? Not at 100 percent. Then it is too late to write a good summary.
+
+01:51.813 --> 01:57.670
+Better between 60 and 80 percent. And at a natural break, when one job is finished.
+
+01:58.270 --> 02:02.128
+But do not clean all the time. Here is the reason: the cache.
+
+02:02.328 --> 02:08.408
+The model provider remembers the start of your text. Reading it again often costs only a tenth.
+
+02:08.608 --> 02:14.054
+Change one old message, and everything after it must be read again for the full price.
+
+02:14.254 --> 02:20.791
+Say 80 thousand tokens, and 10 calls. You change something before each call: 2.40 dollars.
+
+02:20.991 --> 02:26.365
+You change it once: the first call is full price, 9 are cheap. 46 cents.
+
+02:26.565 --> 02:28.865
+So clean seldom, and then a lot.
+
+02:29.465 --> 02:34.185
+In code. All old tool results get the short note. The last three stay.
+
+02:34.385 --> 02:37.823
+And we do it only when the desk is 70 percent full.
+
+02:38.023 --> 02:41.358
+Is it still too full after that? Only then a summary.
+
+02:41.958 --> 02:46.829
+Common mistakes. One: a summary without the exact wish of the user.
+
+02:47.029 --> 02:50.102
+Two: waiting until the desk is completely full.
+
+02:50.302 --> 02:54.332
+Three: a small change before every call. The cache never works.
+
+02:54.932 --> 02:59.322
+Your turn. The desk is 70 percent full. What do you try first?
+
+02:59.522 --> 03:01.953
+Stop the video here, if you want to think.
+
+03:02.153 --> 03:07.126
+It is C. Clear old tool results. They are big, and you can get them again.
+
+03:07.726 --> 03:10.501
+Remember. Keep the place, not the whole text.
+
+03:10.701 --> 03:13.810
+Clear first. Then, if you must, write a summary.
+
+03:14.010 --> 03:16.030
+And clean seldom, but a lot.

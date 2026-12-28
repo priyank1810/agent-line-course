@@ -1,0 +1,121 @@
+WEBVTT
+
+00:00.800 --> 00:05.568
+I changed only one sentence in the prompt. Friendly, I wrote. Be more friendly!
+
+00:05.768 --> 00:08.559
+Yes! So I gave a friendly refund to everybody.
+
+00:08.759 --> 00:13.575
+One small word, and a new behaviour. But nobody had written down the change.
+
+00:13.775 --> 00:17.043
+Today: how to change an agent, and how to go back.
+
+00:17.643 --> 00:23.490
+What is a release? Not only new code. An agent has five parts that change its behaviour.
+
+00:23.690 --> 00:28.110
+The prompt. The model. The tools. The search index. And the rules.
+
+00:28.310 --> 00:33.847
+A change in one of them is a new version. So put them together, and give it one number.
+
+00:34.047 --> 00:38.892
+And keep all of it in version control, and let a second person read each change.
+
+00:39.492 --> 00:43.457
+Now the best trick of this part. Write the number into every run.
+
+00:43.657 --> 00:48.551
+On Tuesday, Meera sees too many refunds. So she counts, for each version.
+
+00:48.751 --> 00:53.825
+Version 12: 200 talks, 4 wrong refunds. That is 2 percent.
+
+00:54.025 --> 01:01.981
+Version 13: 200 talks, 22 wrong ones. 11 percent. Now you know it: it is version 13.
+
+01:02.181 --> 01:08.047
+And what is different in 13? One sentence. Found in five minutes, not in five days.
+
+01:08.647 --> 01:14.340
+So go back. This must be one switch: 12 is live again. Not a new installation.
+
+01:14.540 --> 01:20.128
+And try this switch on a quiet day. A way back that nobody has tried is only a hope.
+
+01:20.728 --> 01:26.568
+Of course, it is better to find this before. First the tests, then a few customers, then all.
+
+01:26.768 --> 01:32.347
+Evals, part 9, shows these stairs. The number of the version is what makes them work.
+
+01:32.947 --> 01:38.539
+And now a problem that many forget. Some talks are already running, for hours or days.
+
+01:38.739 --> 01:44.058
+Ben's talk began with version 12. There, the address was one line of text.
+
+01:44.258 --> 01:50.516
+The tools of version 13 want street and city, separately. So the old state does not fit.
+
+01:50.716 --> 01:56.558
+The simple answer: a talk stays with its version until the end. New talks get the new one.
+
+01:56.758 --> 02:02.983
+The other answer: a small program changes the old state. Then you must test this program, too.
+
+02:03.183 --> 02:07.559
+But a dangerous version must stop at once. For the running talks, too.
+
+02:08.159 --> 02:12.760
+The biggest change is a new model. Your prompt was written for the old one.
+
+02:12.961 --> 02:18.681
+Read the guide of the provider. Run all your tests. Look at the price and the speed, too.
+
+02:18.881 --> 02:25.355
+Then try to remove old sentences. Many of them repaired a mistake that the new model does not make.
+
+02:25.555 --> 02:30.263
+And old models are switched off one day. Write this date in your calendar today.
+
+02:30.863 --> 02:34.636
+In code. Each number stands for a complete set of parts.
+
+02:34.836 --> 02:38.731
+A new talk gets the version that is live now. And it keeps it.
+
+02:38.931 --> 02:43.020
+Is this version blocked? Then the talk must change to the live one.
+
+02:43.220 --> 02:47.718
+So going back is one line: live is 12, and 13 is blocked.
+
+02:48.318 --> 02:54.785
+Common mistakes. One: changing the prompt directly in the live system. Only this one time.
+
+02:54.985 --> 03:00.105
+Two: changing the model and the prompt together. Then you do not know which one it was.
+
+03:00.305 --> 03:06.383
+Three: a model name that always means the newest one. It changes, and nobody tells you.
+
+03:06.983 --> 03:11.671
+Your turn. Since Tuesday, there are more wrong answers. What helps you most?
+
+03:11.871 --> 03:14.301
+Stop the video here, if you want to think.
+
+03:14.501 --> 03:20.002
+It is B. The number of the version in every run. Then you see at once where it began.
+
+03:20.602 --> 03:26.036
+Remember. Prompt, model, tools, index, rules: each change is a new version.
+
+03:26.236 --> 03:28.128
+Write the number into every run.
+
+03:28.328 --> 03:30.520
+And try the way back before you need it.

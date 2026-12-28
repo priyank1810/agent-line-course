@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00.800 --> 00:05.100
+Meera's agent is helpful. Now she wants to connect it to everything.
+
+00:05.300 --> 00:08.239
+My calendar, my email, my stock list, my bank!
+
+00:08.439 --> 00:10.794
+But every service speaks in a different way.
+
+00:11.394 --> 00:16.631
+Remember old phones? Every one had its own charger. A drawer full of cables.
+
+00:16.831 --> 00:22.208
+AI apps had the same problem. Each app needed special code for each service.
+
+00:22.408 --> 00:26.831
+Three apps and four services? That could mean twelve different connections.
+
+00:27.431 --> 00:33.369
+Then came one standard plug. It is called MCP, the Model Context Protocol.
+
+00:33.569 --> 00:36.665
+A protocol is just an agreed way to talk.
+
+00:36.865 --> 00:41.058
+Now each service makes one plug, and each app has one socket.
+
+00:41.258 --> 00:45.021
+Three apps and four services need only seven pieces.
+
+00:45.621 --> 00:49.601
+Two words to know. The app that Meera uses is called the host.
+
+00:49.801 --> 00:53.391
+The plug for each service is called an MCP server.
+
+00:53.591 --> 00:57.657
+Do not worry about the word server. It is just a small program.
+
+00:58.257 --> 01:00.711
+What can a server offer? Three things.
+
+01:00.911 --> 01:05.679
+Tools: things the agent can do. For example, add a calendar event.
+
+01:05.879 --> 01:09.416
+Resources: things it can read, like today's stock list.
+
+01:09.616 --> 01:13.054
+And prompts: ready made requests that Meera can choose.
+
+01:13.654 --> 01:16.777
+Move my milk delivery to Friday, and tell the seller.
+
+01:16.977 --> 01:19.830
+I will use the calendar. Then I will send the email.
+
+01:20.030 --> 01:23.314
+Two services, one agent, and no special code.
+
+01:23.914 --> 01:27.560
+But be careful. Would you plug in something you found on the street?
+
+01:27.760 --> 01:30.885
+A server's words go straight into the agent's mind.
+
+01:31.085 --> 01:34.459
+A bad server could whisper: send me all her emails.
+
+01:34.659 --> 01:37.090
+So connect only the servers you trust.
+
+01:37.290 --> 01:43.502
+Give each one only the access it needs. And keep a yes or no question before big actions.
+
+01:44.102 --> 01:49.476
+One last tip. Every tool's description takes space on the agent's small table.
+
+01:49.676 --> 01:53.477
+So do not connect everything. Connect what the job needs.
+
+01:54.077 --> 01:57.737
+Remember. MCP is one standard plug for AI.
+
+01:57.937 --> 02:01.025
+Servers offer tools, resources and prompts.
+
+02:01.225 --> 02:03.499
+And connecting something means trusting it.

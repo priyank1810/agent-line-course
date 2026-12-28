@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00.800 --> 00:05.088
+I gave you 12 tools for the table booking. Why is there no table?
+
+00:05.288 --> 00:09.276
+I found the table. I checked the hours. Then I forgot who wanted it.
+
+00:09.476 --> 00:13.269
+The tools fit the computer system. They do not fit the job.
+
+00:13.469 --> 00:16.500
+Today: how to design a tool that a model can use.
+
+00:17.100 --> 00:23.273
+A customer wants a table for 4, on Friday at 6. In the system, that is three steps.
+
+00:23.473 --> 00:29.349
+List all tables. Check the opening hours. Make the booking. Three tools, three calls.
+
+00:29.549 --> 00:34.880
+Say each call is right in 95 percent. All three: 86 percent.
+
+00:35.080 --> 00:41.116
+So build one tool for the whole job: book a table. Inside, your code does the three steps.
+
+00:41.316 --> 00:45.815
+Code does not forget. So we are back at 95. And it is faster.
+
+00:46.415 --> 00:50.548
+Second: the description. Write it for a new worker on the first day.
+
+00:50.748 --> 00:57.126
+What does it do? Finds the orders of one customer. What comes back? At most 20, newest first.
+
+00:57.326 --> 01:04.593
+And when not? For orders before 2024, use the archive. This last part is mostly missing.
+
+01:05.193 --> 01:10.489
+Third: names that people understand. A field with the name ce? Nobody knows.
+
+01:10.689 --> 01:15.952
+Customer email: now everybody knows. The model reads names, just like you.
+
+01:16.552 --> 01:21.748
+Fourth: few choices. The field status is free text. What will the model write?
+
+01:21.948 --> 01:27.995
+Open. Or: opened. Or: not sent yet. Three words, and your database knows only one.
+
+01:28.195 --> 01:34.703
+So give a fixed list: open, sent, returned. This is called an enum. Now it can only pick.
+
+01:35.303 --> 01:41.227
+Fifth: make it hard to use wrongly. A date without a year? The third of April can be the past.
+
+01:41.427 --> 01:44.119
+So ask for the full date, year, month, day.
+
+01:44.319 --> 01:51.236
+And safe defaults. If nobody says how many, take a few, not all. If nobody says yes, do not send.
+
+01:51.836 --> 01:57.279
+Sixth: no twins. Search orders, find orders, get orders. Which one is right?
+
+01:57.479 --> 02:02.881
+A good test: ask a colleague. If they do not know it either, the model has no chance.
+
+02:03.081 --> 02:07.109
+Put them together, or say clearly where one ends and the other begins.
+
+02:07.709 --> 02:12.314
+Look at both. The poor tool: query, runs a query, one field, q.
+
+02:12.514 --> 02:16.326
+You could use it for everything. So nobody knows what it is for.
+
+02:16.926 --> 02:19.519
+And the good one. The name says the job.
+
+02:19.719 --> 02:22.828
+The description says what, how many, and when not.
+
+02:23.028 --> 02:26.664
+The fields have clear names, and a fixed list for the status.
+
+02:26.864 --> 02:29.744
+And only what is really needed is required.
+
+02:30.344 --> 02:35.015
+Common mistakes. One: a tool for each button of the old system.
+
+02:35.215 --> 02:37.768
+Two: a description of only three words.
+
+02:37.968 --> 02:41.794
+Three: free text, where only three values are possible.
+
+02:42.394 --> 02:48.488
+Your turn. The agent often mixes up find orders and search orders. What do you do first?
+
+02:48.688 --> 02:51.118
+Stop the video here, if you want to think.
+
+02:51.319 --> 02:55.147
+It is A. Put them together, or make the difference very clear.
+
+02:55.747 --> 02:58.349
+Remember. One tool for one whole job.
+
+02:58.549 --> 03:00.776
+Say when to use it, and when not.
+
+03:00.976 --> 03:02.829
+Clear names, and fixed lists.

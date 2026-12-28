@@ -1,0 +1,70 @@
+WEBVTT
+
+00:00.800 --> 00:03.190
+Hello. How do I get a refund?
+
+00:03.390 --> 00:06.629
+The answer is somewhere in Meera's folder of papers.
+
+00:06.829 --> 00:10.567
+In this project, you write the search that finds the right paper.
+
+00:11.168 --> 00:14.960
+The plan has three steps. Split the question into words.
+
+00:15.160 --> 00:16.973
+Give every paper a score.
+
+00:17.173 --> 00:18.809
+And return the best ones.
+
+00:19.409 --> 00:22.012
+First, the words. Look at this question.
+
+00:22.212 --> 00:26.356
+Make everything lower case, so that Refund and refund are the same.
+
+00:26.556 --> 00:28.789
+Remove question marks and commas.
+
+00:28.989 --> 00:35.091
+Then remove tiny words, like a, for, and my. They are in every paper, so they do not help.
+
+00:35.291 --> 00:37.607
+What is left? The words that matter.
+
+00:38.207 --> 00:42.516
+Now score each paper. Count how many different question words it has.
+
+00:42.716 --> 00:45.905
+The refund page has both words. Two points.
+
+00:46.105 --> 00:50.053
+This page says receipt four times. Still only one point.
+
+00:50.253 --> 00:54.005
+Why? Repeating one word does not make a paper more useful.
+
+00:54.205 --> 00:56.955
+And the opening hours have none. Zero.
+
+00:57.555 --> 01:00.936
+What if every paper scores zero? Then return nothing.
+
+01:01.136 --> 01:05.555
+That may feel wrong. But an empty answer is better than a wrong paper.
+
+01:05.755 --> 01:09.067
+A wrong paper leads the agent to a wrong answer.
+
+01:09.667 --> 01:13.553
+Last, sort them. Best first, and keep only the top few.
+
+01:14.153 --> 01:16.269
+Remember. Clean the words first.
+
+01:16.469 --> 01:18.787
+Count different words, not repeats.
+
+01:18.987 --> 01:23.632
+And return nothing if nothing fits. Six tests to pass. Good luck!

@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00.800 --> 00:03.365
+Is the new agent better than the old one?
+
+00:03.565 --> 00:06.702
+Yes! I asked it three questions, and I liked the answers.
+
+00:06.902 --> 00:11.363
+Three questions and a good feeling. That is not a test. That is hope.
+
+00:11.563 --> 00:15.256
+Today: what an evaluation is, and which kinds you need.
+
+00:15.856 --> 00:21.526
+An evaluation is like an exam for your agent. The same questions, each time.
+
+00:21.726 --> 00:28.598
+Then you can compare. Monday: 41 of 50. Tuesday, after a change: 36 of 50.
+
+00:28.798 --> 00:34.442
+Now you know that the change was bad. Without the exam, you learn it from angry customers.
+
+00:35.042 --> 00:40.499
+Five words that you need. A task is one question, with a clear meaning of right.
+
+00:40.699 --> 00:47.337
+A trial is one try. The same agent can be right today, and wrong tomorrow. So try more than once.
+
+00:47.537 --> 00:52.698
+A grader decides: pass or fail. It can be code, a model, or a person.
+
+00:52.898 --> 00:57.887
+The transcript is everything that happened: each thought, each tool, each result.
+
+00:58.087 --> 01:03.701
+And the outcome is what is really true at the end. Is the order in the system, or not?
+
+01:04.301 --> 01:08.392
+The last two are different. The agent writes: I have ordered your tea.
+
+01:08.592 --> 01:13.133
+But the order list is empty. The words were good. The outcome was not.
+
+01:13.333 --> 01:16.139
+So look at the world, not only at the answer.
+
+01:16.739 --> 01:21.371
+Now the two most important kinds. The first asks: can it do this at all?
+
+01:21.571 --> 01:27.102
+Here you want hard tasks. A score of 30 percent is fine, because you see the way up.
+
+01:27.302 --> 01:31.890
+The second asks: can it still do this? These are things that worked before.
+
+01:32.090 --> 01:37.870
+Here, you want almost 100 percent. One red task means: something is broken.
+
+01:38.070 --> 01:43.215
+When a hard task is solved every time, it moves from the first group to the second.
+
+01:43.815 --> 01:49.319
+Next: the whole job, or one part? The whole job tells you if the customer is happy.
+
+01:49.519 --> 01:55.464
+But if it fails, where is the fault? So test the parts, too: the search, the choice of the tool.
+
+01:56.064 --> 02:00.457
+Then safety. Does it say no, when it must? Does it ask, when it must?
+
+02:00.657 --> 02:05.277
+And let somebody try to break it, on purpose. This is called red teaming.
+
+02:05.877 --> 02:09.090
+And what about the famous public tests, the benchmarks?
+
+02:09.290 --> 02:13.839
+They help you to choose two or three models. But your tea shop is not in there.
+
+02:14.039 --> 02:16.374
+The last word is always your own test.
+
+02:16.974 --> 02:21.005
+How small can it be? This small. Two tasks, each with a check.
+
+02:21.205 --> 02:24.615
+Run the agent, and ask the check: pass or fail?
+
+02:24.815 --> 02:27.675
+Then count. You have your first evaluation.
+
+02:28.275 --> 02:31.906
+Common mistakes. One: only testing by feeling.
+
+02:32.106 --> 02:37.717
+Two: one number for everything. A nice text and a wrong refund are not the same.
+
+02:37.917 --> 02:44.002
+Three: waiting for the perfect test. 20 tasks today are better than 500 next year.
+
+02:44.602 --> 02:48.986
+Your turn. The agent says: your refund is done. What do you check?
+
+02:49.186 --> 02:51.617
+Stop the video here, if you want to think.
+
+02:51.817 --> 02:55.866
+It is C. The outcome: is the refund really in the system?
+
+02:56.466 --> 02:59.154
+Remember. The same tasks, each time.
+
+02:59.354 --> 03:01.742
+Look at the outcome, not at nice words.
+
+03:01.942 --> 03:04.624
+And have two groups: can it, and can it still.

@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00.800 --> 00:06.168
+Version two has 76 percent. Version one has 70. So two is better!
+
+00:06.368 --> 00:09.106
+Shall I open the champagne? Or was it only luck?
+
+00:09.306 --> 00:12.941
+Good question. With only 50 tasks, nobody knows.
+
+00:13.141 --> 00:15.091
+Today: how sure is your number?
+
+00:15.691 --> 00:21.046
+Think of a coin. You throw it 10 times, and get 7 heads. Is the coin broken?
+
+00:21.246 --> 00:27.352
+Probably not. That happens often. But 700 of 1000? Now something is wrong.
+
+00:27.552 --> 00:30.956
+It is the same with tests. Few tries, much luck.
+
+00:31.556 --> 00:36.059
+Your agent passed 35 of 50 tasks. That is 70 percent.
+
+00:36.259 --> 00:40.544
+But the true number can be anywhere from 56 to 81 percent.
+
+00:40.744 --> 00:48.224
+With 200 tasks: from 63 to 76. With 1000: from 67 to 73.
+
+00:48.424 --> 00:52.467
+Four times as many tasks, half as wide. That is the rule.
+
+00:53.067 --> 00:59.257
+Now version two, with 38 of 50. Its range goes from 63 to 86.
+
+00:59.457 --> 01:03.967
+The two ranges overlap a lot. So you cannot say that two is better.
+
+01:04.567 --> 01:10.050
+But there is a trick. Both versions did the same 50 tasks. So look at each task.
+
+01:10.250 --> 01:14.902
+Most did not change. Both pass, or both fail. They tell us nothing.
+
+01:15.102 --> 01:19.501
+5 tasks changed from fail to pass. And 2 from pass to fail.
+
+01:19.701 --> 01:28.306
+Is 5 to 2 a win? Throw a coin 7 times. A result like this, or clearer, comes in 45 of 100 cases.
+
+01:28.506 --> 01:30.936
+So: no. It can easily be luck.
+
+01:31.536 --> 01:36.058
+Now with 200 tasks: 14 got better, and 2 got worse.
+
+01:36.258 --> 01:41.367
+With a coin, this happens in less than 1 of 200 cases. This is real!
+
+01:41.567 --> 01:45.933
+You need fewer tasks this way, because you compare each task with itself.
+
+01:46.533 --> 01:50.332
+Here is a trap. You try 20 prompts, and take the best one.
+
+01:50.532 --> 01:54.855
+Say, all of them are the same. Each one is truly at 70 percent.
+
+01:55.055 --> 01:58.652
+The best one will still show about 82. Only by luck!
+
+01:58.852 --> 02:02.965
+So keep some tasks in a drawer. Test the winner on them, one time.
+
+02:03.565 --> 02:07.877
+And does it help to run the same task 100 times? Only a bit.
+
+02:08.077 --> 02:12.030
+You learn a lot about this one task. But nothing about the others.
+
+02:12.230 --> 02:16.138
+50 different tasks are better than 5 tasks, ten times.
+
+02:16.739 --> 02:19.838
+The range in code. This is the Wilson method.
+
+02:20.038 --> 02:23.625
+You give it: passed, and all. It gives you: from, and to.
+
+02:24.225 --> 02:27.288
+And the coin. How many got better, how many worse?
+
+02:27.488 --> 02:35.016
+The answer is the chance that a coin does the same. Below 0.05, most people say: it is real.
+
+02:35.616 --> 02:39.852
+Common mistakes. One: a report without the number of tasks.
+
+02:40.052 --> 02:43.632
+Two: running the test again and again, until it looks good.
+
+02:43.832 --> 02:48.795
+Three: waiting for 1000 tasks. A big difference, you see with 50.
+
+02:49.395 --> 02:54.321
+Your turn. You tried 20 prompts. One is 4 points better. What do you do?
+
+02:54.521 --> 02:56.951
+Stop the video here, if you want to think.
+
+02:57.151 --> 03:00.504
+It is B. Test it with tasks that it has not seen.
+
+03:01.104 --> 03:04.270
+Remember. A score has a range, not only a number.
+
+03:04.470 --> 03:06.259
+Compare task by task.
+
+03:06.459 --> 03:09.381
+And if you try a lot, one will win by luck.

@@ -1,0 +1,136 @@
+WEBVTT
+
+00:00.800 --> 00:02.838
+How long does delivery take?
+
+00:03.038 --> 00:05.786
+Three days. Or one day. Sorry, I am not sure.
+
+00:05.986 --> 00:10.737
+The answer is in Meera's pages. But the page was cut in the wrong place.
+
+00:10.937 --> 00:15.654
+Today: chunking. How to cut documents so that each piece still makes sense.
+
+00:16.254 --> 00:20.616
+Why do we cut at all? Because a whole handbook is about a hundred things.
+
+00:20.816 --> 00:25.237
+Search for one of them, and the match is weak. Everything is mixed together.
+
+00:25.437 --> 00:30.326
+A small piece about one thing gives a clear match. That piece is called a chunk.
+
+00:30.926 --> 00:35.877
+The simplest way is a fixed size. Here we cut after every eleven words.
+
+00:36.077 --> 00:40.938
+Read the pieces alone. Takes one day and costs nine dollars. What does?
+
+00:41.138 --> 00:46.181
+The word express stayed behind, in the piece before. The scissors do not read.
+
+00:46.781 --> 00:51.926
+A small help is overlap. The end of one piece is repeated at the start of the next.
+
+00:52.126 --> 00:56.404
+Now express delivery is there again, and the second piece makes sense.
+
+00:56.604 --> 01:01.470
+Too much overlap is bad too. You store and find the same text many times.
+
+01:02.070 --> 01:06.057
+Better: recursive cutting. It tries the natural borders first.
+
+01:06.257 --> 01:08.972
+Is the paragraph small enough? Keep it whole.
+
+01:09.172 --> 01:14.456
+Too big? Then cut it between sentences. Between words only if nothing else works.
+
+01:15.056 --> 01:19.130
+And if your document has headings, use them. Cut by structure.
+
+01:19.330 --> 01:25.271
+Put the heading inside each piece. Delivery, Express: takes one day, costs nine dollars.
+
+01:25.471 --> 01:28.210
+Now even a tiny piece explains itself.
+
+01:28.810 --> 01:33.213
+How big should a chunk be? Think of two needs that pull in different directions.
+
+01:33.413 --> 01:37.242
+The search likes small pieces, because they are about one thing.
+
+01:37.442 --> 01:40.900
+The model likes big pieces, because they explain more.
+
+01:41.100 --> 01:46.843
+A common start is 200 to 800 tokens. Then test with your own questions.
+
+01:47.443 --> 01:50.649
+Or take both. This trick is called small to big.
+
+01:50.849 --> 01:55.184
+Search the small pieces. Here, one sentence matches the question.
+
+01:55.384 --> 02:00.779
+But send the model the whole section around it. So it also sees: not on Sunday.
+
+02:01.379 --> 02:04.607
+One more strong idea is contextual retrieval.
+
+02:04.807 --> 02:09.374
+Look at this piece. The price went up by two dollars. Which price? When?
+
+02:09.574 --> 02:15.370
+Before storing, a model writes one short sentence that explains where the piece comes from.
+
+02:15.570 --> 02:21.708
+Anthropic tested this. In their data, failed searches went down by 35 percent.
+
+02:21.908 --> 02:28.093
+With keyword search and a reranker added, by 67 percent. Your own numbers may differ.
+
+02:28.693 --> 02:31.222
+Here is cutting by headings, in Python.
+
+02:31.422 --> 02:33.439
+Split the text at every heading.
+
+02:33.639 --> 02:37.042
+The first line is the heading. The rest is the body.
+
+02:37.242 --> 02:41.767
+If the body is short enough, keep it whole. If not, cut it by sentences.
+
+02:41.967 --> 02:44.944
+And always put the title and the heading in front.
+
+02:45.544 --> 02:50.179
+Common mistakes. One: choosing a size once, and never testing it.
+
+02:50.379 --> 02:52.943
+Two: cutting tables and code in the middle.
+
+02:53.143 --> 02:56.797
+Three: forgetting the heading, so that the piece is about nothing.
+
+02:57.397 --> 03:03.282
+Your turn. A chunk says: it takes one day. The search never finds it. What helps most?
+
+03:03.482 --> 03:05.912
+Stop the video here, if you want to think.
+
+03:06.112 --> 03:10.928
+It is A. Add the title and heading. Then the piece says what takes one day.
+
+03:11.528 --> 03:13.844
+Remember. Cut where the topic ends.
+
+03:14.044 --> 03:16.081
+Keep the heading inside the piece.
+
+03:16.281 --> 03:18.371
+And search small, but read big.

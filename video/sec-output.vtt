@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00.800 --> 00:04.928
+Customer O'Neil orders tea. And my whole order list is broken!
+
+00:05.128 --> 00:08.847
+I only wrote the name into the command. With the little mark in it.
+
+00:09.047 --> 00:13.699
+One small mark in a name. And suddenly, a text became a command.
+
+00:13.899 --> 00:18.490
+Today: what the agent writes goes into other programs. So check it there.
+
+00:19.090 --> 00:24.393
+The agent writes text. But who reads this text next? Often it is not a person.
+
+00:24.593 --> 00:31.193
+A database. A web page. A command line. A tool that opens addresses. And sometimes, you.
+
+00:31.393 --> 00:36.704
+Every one of them can take the text for an order. So treat it like a letter from a stranger.
+
+00:37.304 --> 00:43.869
+Reader one: the database. The command is built from pieces, and the name stands between two marks.
+
+00:44.069 --> 00:48.234
+With Anna, all is fine. But O'Neil has a mark inside the name.
+
+00:48.434 --> 00:53.713
+So the database thinks: the name is only O. And the rest is part of the command!
+
+00:53.913 --> 01:00.467
+Here, it is only an error. A thief chooses the rest on purpose. This is SQL injection.
+
+01:00.667 --> 01:05.753
+The repair: send the command and the name separately. The name is then a parameter.
+
+01:06.353 --> 01:11.468
+Reader two: the web page. A review has small signs in it, for bold letters.
+
+01:11.668 --> 01:18.029
+The page does not show these signs. It obeys them. And such signs can also start a program.
+
+01:18.229 --> 01:24.790
+So change them into harmless signs. This is called escaping. Now you see them, and nothing starts.
+
+01:25.390 --> 01:31.852
+Reader three: the command line. A file has a strange name: tea, semicolon, echo hello.
+
+01:32.052 --> 01:36.263
+If you build one long line, the semicolon starts a second command.
+
+01:36.463 --> 01:42.369
+So give a list, and use no shell. First the program, then the file. The name stays a name.
+
+01:42.969 --> 01:48.668
+Reader four: a tool that opens addresses. A letter says: please look at this page.
+
+01:48.868 --> 01:53.950
+But the address leads into Meera's own network. To the cash desk, for example.
+
+01:54.150 --> 02:01.541
+A stranger cannot go there from outside. But the tool is inside. This attack is called SSRF.
+
+02:01.741 --> 02:06.005
+So look where the address really leads, and close all private networks.
+
+02:06.605 --> 02:12.206
+Reader five: you. The agent writes: urgent! Pay today, or the seller is angry!
+
+02:12.406 --> 02:17.815
+No program can check this. So show the facts next to it. Take them from your own books.
+
+02:18.015 --> 02:24.424
+Bill 77. 40 dollars. 12 days left. Now Meera is calm, and decides well.
+
+02:25.024 --> 02:30.503
+Four repairs in code. The question mark holds the place. The name comes separately.
+
+02:30.703 --> 02:32.786
+The page gets the harmless form.
+
+02:32.987 --> 02:38.243
+The command is a list. The two lines say: from here on, only names of files.
+
+02:38.443 --> 02:41.734
+And an address must be public, or we do not go there.
+
+02:42.334 --> 02:49.158
+Common mistakes. One: cleaning the text once at the start. But every reader needs its own repair.
+
+02:49.358 --> 02:53.699
+Two: forbidding the little mark. Then O'Neil can never buy tea again.
+
+02:53.899 --> 02:59.495
+Three: the database account may write and delete, but the agent only needs to read.
+
+03:00.095 --> 03:05.053
+Your turn. How does a customer's name come safely into a database command?
+
+03:05.253 --> 03:07.684
+Stop the video here, if you want to think.
+
+03:07.884 --> 03:13.147
+It is B. As a parameter. Then a name is always a name, with every sign in it.
+
+03:13.747 --> 03:17.698
+Remember. The output of the agent is the input of someone else.
+
+03:17.898 --> 03:20.332
+Every reader needs its own protection.
+
+03:20.532 --> 03:23.777
+And for people: show facts, not only nice words.

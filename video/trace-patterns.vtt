@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00.800 --> 00:04.827
+We have 800 bad answers from this month. Where do I begin?
+
+00:05.027 --> 00:07.320
+With the funniest one? It is about a cat.
+
+00:07.520 --> 00:09.934
+With a pencil. And with 60 of them.
+
+00:10.134 --> 00:14.426
+Today: error analysis. It shows which repair helps the most.
+
+00:15.026 --> 00:21.684
+Take 50 to 100 bad traces. Not the newest, and not the loudest. Take them by chance.
+
+00:21.884 --> 00:26.871
+Why? One angry customer writes ten mails. Ten quiet ones just go away.
+
+00:27.071 --> 00:33.723
+60 traces, 2 minutes for each one: that is two hours. A cheap answer to an expensive question.
+
+00:34.323 --> 00:39.957
+Now read each trace from the start. And write one short note: what was the first problem?
+
+00:40.157 --> 00:46.884
+Only the first. Here, the agent used an old price. So the sum was wrong. So the refund was wrong.
+
+00:47.084 --> 00:51.950
+Three problems, but one cause. If you repair the price, the other two are gone.
+
+00:52.150 --> 00:57.828
+And write what you see. Not: the model is stupid. But: it took the price of last year.
+
+00:58.028 --> 01:03.332
+Who should read them? Somebody who knows the shop. Meera sees a wrong price at once.
+
+01:03.932 --> 01:09.132
+Then put the notes into groups. The groups come from the notes. Do not make them before.
+
+01:09.332 --> 01:16.705
+Our 60 notes. Old price: 24. Did not ask for the order number: 15. Wrong language: 9.
+
+01:16.905 --> 01:24.746
+Too long: 5. And 7 different ones. Now look: the first three groups are 48 of 60. That is 80 percent.
+
+01:25.346 --> 01:30.278
+Which one do you repair first? Mostly the largest. But look at the damage, too.
+
+01:30.478 --> 01:35.533
+An old price costs you 2 dollars. 24 times: 48 dollars.
+
+01:35.733 --> 01:42.190
+And in the small rest, there are 3 wrong refunds, for 40 dollars each. That is 120.
+
+01:42.390 --> 01:46.204
+So number times damage. Then the small group comes first.
+
+01:46.804 --> 01:50.377
+When have you read enough? When new traces bring no new groups.
+
+01:50.577 --> 01:55.444
+Here, after 45 traces, nothing new came. So 60 were enough.
+
+01:55.644 --> 02:02.026
+Can a model sort the notes for you? Yes, but read the first 50 yourself. You learn what good means.
+
+02:02.626 --> 02:08.040
+You have repaired the old price. Now build a small check for it, that looks at every answer.
+
+02:08.240 --> 02:13.180
+Code can compare a price. For a rude tone, you need a model as a judge.
+
+02:13.380 --> 02:20.976
+One month later, take 60 new bad traces. Old price: only 3. And now, another group is the largest.
+
+02:21.176 --> 02:26.472
+So you begin again. This is not a project with an end. It is like cleaning the shop.
+
+02:27.072 --> 02:31.317
+In code. Each note has a trace number and a group. Count the groups.
+
+02:31.517 --> 02:34.487
+Go through them, the largest first, and add them up.
+
+02:34.687 --> 02:39.293
+And multiply by the damage of one case. Now you see both lists in one.
+
+02:39.893 --> 02:45.798
+Common mistakes. One: you make the groups first. Then you only find what you know already.
+
+02:45.998 --> 02:49.974
+Two: you repair the funniest case, and not the most frequent one.
+
+02:50.174 --> 02:54.387
+Three: no check for the group. Then it comes back, and nobody sees it.
+
+02:54.987 --> 02:59.481
+Your turn. A bad trace has four problems. Which one do you write down?
+
+02:59.681 --> 03:02.111
+Stop the video here, if you want to think.
+
+03:02.311 --> 03:05.970
+It is C. The first one. The others often come from it.
+
+03:06.570 --> 03:11.251
+Remember. Read 50 to 100 bad traces, taken by chance.
+
+03:11.451 --> 03:14.028
+One note for each: the first problem.
+
+03:14.228 --> 03:17.068
+Count the groups, look at the damage, and repair.

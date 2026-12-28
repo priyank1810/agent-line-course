@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00.800 --> 00:06.735
+Who is Mister Example? 40 cups, and the phone number is 12345?
+
+00:06.935 --> 00:11.279
+The form said: phone, required. The customer gave none. So I helped a little.
+
+00:11.479 --> 00:14.734
+The form was perfect. The content was invented.
+
+00:14.934 --> 00:18.260
+Today: output in a fixed form, without surprises.
+
+00:18.860 --> 00:24.291
+Why a form? Because a program reads the answer. It needs fields, not a nice letter.
+
+00:24.491 --> 00:30.671
+You describe the form in a schema. Which fields, and what kind: text, number, or a fixed list.
+
+00:30.871 --> 00:36.661
+Many providers can force this form. Use this feature. Then the brackets are always right.
+
+00:37.261 --> 00:42.969
+But a field is also a part of the prompt. Its name and its description are instructions.
+
+00:43.169 --> 00:49.235
+A field with the name d? Nobody knows. Delivery day, as year, month, day: now it is clear.
+
+00:49.835 --> 00:55.315
+Now the invented phone number. The field is required, and the customer said nothing.
+
+00:55.515 --> 00:59.935
+What can the model do? The form does not allow it to say: I do not know.
+
+01:00.135 --> 01:04.230
+So give it a way out. Phone: the number, or the word unknown.
+
+01:04.430 --> 01:07.869
+Then your program sees unknown, and asks the customer.
+
+01:08.469 --> 01:14.885
+The next trick is the order of the fields. May the customer return the tea? Limit: 14 days.
+
+01:15.085 --> 01:22.238
+Form one: first the decision, then the reason. It writes no. And then: 12 days is less than 14.
+
+01:22.438 --> 01:26.783
+Too late! The no is already written. The model writes from left to right.
+
+01:26.983 --> 01:32.266
+Form two: first the reason. 12 days, the limit is 14. Then: yes.
+
+01:32.466 --> 01:38.053
+Now the decision can use the reason. Two fields in another order, and it costs nothing.
+
+01:38.653 --> 01:43.956
+A right form does not mean right values. Look at this order. The form is perfect.
+
+01:44.156 --> 01:49.203
+3 boxes for 6 dollars, total 81. Hm. It is 18.
+
+01:49.403 --> 01:56.412
+Delivery on the 30th of February. And order number 9999 does not exist.
+
+01:56.612 --> 02:02.340
+Your code finds all three. Sums, dates, numbers from the database: always check them.
+
+02:02.940 --> 02:07.641
+And there are special endings. The text was cut off, so the form is broken.
+
+02:07.841 --> 02:12.780
+Or the model said no, so there is no form. Look at the stop reason first.
+
+02:12.980 --> 02:17.876
+Cut off? Ask again, with more room. It said no? Then a person looks at it.
+
+02:18.476 --> 02:21.435
+The check in code. Does this order exist?
+
+02:21.635 --> 02:23.464
+Is the total really the sum?
+
+02:23.664 --> 02:27.735
+Is this a real day? The 30th of February gives an error here.
+
+02:27.935 --> 02:32.740
+All problems go back to the model, as one clear list. It can repair them.
+
+02:33.340 --> 02:38.787
+Common mistakes. One: every field is required, and unknown is not allowed.
+
+02:38.987 --> 02:42.151
+Two: the form is right, so you believe the content.
+
+02:42.351 --> 02:47.244
+Three: first the decision, then the reason. Then the reason only defends it.
+
+02:47.844 --> 02:52.471
+Your turn. The form is perfect, but the total is wrong. Who finds this?
+
+02:52.671 --> 02:55.101
+Stop the video here, if you want to think.
+
+02:55.301 --> 02:59.242
+It is C. Your code. The schema looks only at the form.
+
+02:59.842 --> 03:03.071
+Remember. A schema gives you the form, not the truth.
+
+03:03.271 --> 03:05.953
+Allow unknown, and put the reason first.
+
+03:06.153 --> 03:08.006
+And check the values in code.

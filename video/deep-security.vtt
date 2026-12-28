@@ -1,0 +1,109 @@
+WEBVTT
+
+00:00.800 --> 00:03.575
+To protect a house, first think like a thief.
+
+00:03.775 --> 00:07.798
+What is worth stealing? Where can I get in? And how do I get it out?
+
+00:08.398 --> 00:12.907
+Meera's agent reads emails. Here, strangers can write to it.
+
+00:13.107 --> 00:16.295
+It can see the customer list. That is worth stealing.
+
+00:16.495 --> 00:19.539
+And it can send messages. That is the way out.
+
+00:19.739 --> 00:24.940
+All three together are dangerous. Take one away, and the thief goes home empty.
+
+00:25.540 --> 00:30.802
+The best known attack is prompt injection. An order, hidden in a normal text.
+
+00:31.002 --> 00:35.702
+White letters on white paper. You see nothing. The agent reads everything.
+
+00:35.902 --> 00:40.404
+It can hide in a picture, in a file name, or in the memory for next week.
+
+00:41.004 --> 00:45.758
+Here is a clever one. The agent has no tool for sending. Safe? No.
+
+00:45.958 --> 00:50.025
+It writes a link to a picture. And the secret is inside the address.
+
+00:50.225 --> 00:54.938
+Your browser wants to show the picture, and so it carries the secret to the thief.
+
+00:55.138 --> 00:58.811
+So show pictures and links only from places that you know.
+
+00:59.411 --> 01:01.955
+Can we not simply filter the bad texts?
+
+01:02.155 --> 01:07.757
+Filters help. But a thief can try a thousand times, and needs to win only once.
+
+01:07.957 --> 01:11.442
+So build it in a way that one lucky try does little harm.
+
+01:12.042 --> 01:15.776
+Here is one such design. First the plan, then the reading.
+
+01:15.976 --> 01:19.970
+The steps are fixed before the agent opens the stranger's letter.
+
+01:20.170 --> 01:23.258
+The letter can change the words, but never the steps.
+
+01:23.858 --> 01:27.627
+Next, the keys. One master key for everything? Never.
+
+01:27.827 --> 01:31.825
+A small key, for one job, that stops working after an hour.
+
+01:32.025 --> 01:36.509
+And the agent never holds it in its hand. Your code opens the door.
+
+01:37.109 --> 01:39.717
+What the agent writes can be dangerous, too.
+
+01:39.917 --> 01:44.245
+It goes into a web page, into a database, into a command line.
+
+01:44.445 --> 01:48.358
+Treat it like a text from a stranger. Check it before you run it.
+
+01:48.958 --> 01:54.057
+And look at what you install. A skill, a server, a package. All of it is code.
+
+01:54.257 --> 02:00.227
+Sometimes a model invents the name of a package. Thieves know this, and register that name.
+
+02:00.827 --> 02:05.515
+So attack yourself, before others do. Write down the worst thing that could happen.
+
+02:05.715 --> 02:09.376
+Then try to make it happen. Fifty times, not one time.
+
+02:09.576 --> 02:12.023
+Each hole that you find becomes a test.
+
+02:12.623 --> 02:17.324
+And have a plan for the bad day. One big switch, that stops all actions.
+
+02:17.524 --> 02:21.037
+Take back the keys. Clean the memory. Tell the people.
+
+02:21.237 --> 02:24.263
+Did you try the switch this month? Then try it now.
+
+02:24.863 --> 02:27.787
+Remember. Believe that the agent can be fooled.
+
+02:27.987 --> 02:31.114
+Then make sure that a fooled agent can do little harm.
+
+02:31.314 --> 02:33.019
+And attack yourself first.

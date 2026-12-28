@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00.800 --> 00:04.729
+My order program is broken. It got a letter, not an order!
+
+00:04.929 --> 00:08.490
+I only wanted to be polite. I wrote: Of course! Here is your order.
+
+00:08.690 --> 00:13.017
+A person likes friendly words. A program needs an exact form.
+
+00:13.217 --> 00:17.436
+Today: structured output. How to get the right shape, every time.
+
+00:18.036 --> 00:22.327
+The simple way: ask nicely. Please answer only with JSON.
+
+00:22.527 --> 00:26.364
+JSON is a form for programs. A name, and a value.
+
+00:26.564 --> 00:33.281
+That works in 98 of 100 cases. But with 1000 orders a day, 20 are broken.
+
+00:33.881 --> 00:37.413
+The strong way works inside the server. Look at one step.
+
+00:37.613 --> 00:44.938
+The model gives each possible token a chance. Of course: 50 percent. The bracket: 30. The: 20.
+
+00:45.138 --> 00:49.561
+But the form must start with a bracket. So all others are set to zero.
+
+00:49.761 --> 00:54.216
+Now the bracket has 100 percent. The model cannot do it wrong.
+
+00:54.416 --> 00:56.614
+This is called constrained decoding.
+
+00:57.214 --> 01:03.285
+And so it goes on, token after token. After the bracket, only a field name is allowed.
+
+01:03.485 --> 01:07.839
+The tea must be green, black, or white. Nothing else is possible.
+
+01:08.039 --> 01:11.497
+Then a number for the boxes. Then the bracket closes.
+
+01:12.097 --> 01:17.328
+So everything is perfect? No! The shape is right. But the value can be wrong.
+
+01:17.528 --> 01:22.619
+Meera said 5 boxes. The form says 50. Perfect form, wrong order.
+
+01:22.819 --> 01:27.168
+So check the values in your code. And ask, if something looks strange.
+
+01:27.768 --> 01:32.143
+There is another trap. The form is so tight that the model cannot think.
+
+01:32.343 --> 01:36.607
+Is this review good or bad? It must answer at once, with one word.
+
+01:36.807 --> 01:41.098
+Better: first a field for a short reason. Then the field for the answer.
+
+01:41.298 --> 01:45.589
+The order is important. A reason after the answer comes too late.
+
+01:46.189 --> 01:50.041
+And give a way out. What if the customer did not say which tea?
+
+01:50.241 --> 01:54.968
+If only green, black and white are allowed, the model must invent something.
+
+01:55.168 --> 01:59.140
+So add one more choice: unknown. Then your program can ask.
+
+01:59.740 --> 02:03.622
+Last trap: the answer is too long, and it is cut off in the middle.
+
+02:03.822 --> 02:09.782
+Then the last bracket is missing, and the form is broken. Always look why the model stopped.
+
+02:10.382 --> 02:14.460
+The trick in code. We have the chances, and the allowed tokens.
+
+02:14.660 --> 02:16.487
+Keep only the allowed ones.
+
+02:16.687 --> 02:19.929
+Then make the rest 100 percent again, and choose.
+
+02:20.529 --> 02:25.216
+And after that, check the values yourself. Did it stop in a normal way?
+
+02:25.416 --> 02:29.894
+Is the number possible? And is the tea known? If not, ask the customer.
+
+02:30.494 --> 02:34.703
+Common mistakes. One: right form means right answer. No!
+
+02:34.903 --> 02:39.931
+Two: repairing broken JSON with tricks. Use the function of your provider.
+
+02:40.131 --> 02:43.953
+Three: a form with 60 fields. Take only what you need.
+
+02:44.553 --> 02:47.939
+Your turn. The JSON is valid. What do you know now?
+
+02:48.139 --> 02:50.570
+Stop the video here, if you want to think.
+
+02:50.770 --> 02:54.759
+It is A. Only the shape is right. The values need a check.
+
+02:55.359 --> 02:57.952
+Remember. The server can force the shape.
+
+02:58.152 --> 02:59.800
+You must check the values.
+
+03:00.001 --> 03:03.161
+And leave room: for a reason, and for unknown.

@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00.800 --> 00:04.343
+I asked one small question. Why do I wait so long?
+
+00:04.543 --> 00:09.332
+I am reading your 20 pages first. And then I write one word after the other.
+
+00:09.532 --> 00:14.116
+Reading and writing. Two different kinds of work, and each one can be slow.
+
+00:14.316 --> 00:18.009
+Today: what happens between your question and the last word.
+
+00:18.609 --> 00:24.007
+The answer comes in two phases. First, the model reads. This is called prefill.
+
+00:24.207 --> 00:27.870
+It reads all words of your prompt together, side by side.
+
+00:28.070 --> 00:32.772
+Then it writes. This is called decode. One word, then the next, then the next.
+
+00:32.972 --> 00:38.173
+Models count in tokens. A token is a short word, or a piece of a word.
+
+00:38.773 --> 00:44.619
+Why is writing so slow? For each token, the chip reads the whole model from its memory.
+
+00:44.819 --> 00:50.366
+Say the model has 40 gigabytes. And the memory gives 2000 gigabytes in a second.
+
+00:50.566 --> 00:57.126
+2000 divided by 40 is 50. So one talk gets at most 50 tokens in a second.
+
+00:57.326 --> 01:02.788
+A faster calculator does not help here. Faster memory does. Or a smaller model.
+
+01:03.388 --> 01:07.738
+So we measure two numbers. One: the time to the first token.
+
+01:07.938 --> 01:10.472
+That is the waiting line, plus the reading.
+
+01:10.672 --> 01:15.621
+Two: the time for each token after that. This is how fast the text flows.
+
+01:16.221 --> 01:22.443
+Let us calculate. First token after half a second. Then 20 milliseconds for each token.
+
+01:22.643 --> 01:31.758
+The answer has 300 tokens. 300 times 20 milliseconds is 6 seconds. Together: 6.5 seconds.
+
+01:31.958 --> 01:37.390
+Now make the reading twice as fast. You save a quarter of a second. Nobody sees it.
+
+01:37.590 --> 01:42.408
+Instead, make the answer half as long. Now it takes 3.5 seconds.
+
+01:42.608 --> 01:46.607
+So for long answers, write less. For long prompts, read less.
+
+01:47.207 --> 01:53.931
+Now a trap: the average. 95 requests take one second. 5 requests take 20 seconds.
+
+01:54.131 --> 01:59.359
+The average is about 2 seconds. That sounds fine. But 5 people are angry.
+
+01:59.559 --> 02:06.589
+So look at the slow end. P 95 means: 95 of 100 requests are faster than this.
+
+02:07.189 --> 02:14.046
+For agents, the slow end is even more important. One call is slow in 5 of 100 cases.
+
+02:14.246 --> 02:17.117
+But an agent makes 20 calls for one task.
+
+02:17.317 --> 02:23.242
+The chance that at least one of them is slow is 64 percent. So it is normal, not rare.
+
+02:23.842 --> 02:27.745
+Let us measure it. Take the time of each token, when it arrives.
+
+02:27.945 --> 02:29.709
+The first time is the wait.
+
+02:29.909 --> 02:34.079
+The rest, divided by the number of steps, is the speed of writing.
+
+02:34.279 --> 02:38.601
+And for the slow end: sort all waits, and look near the end of the list.
+
+02:39.201 --> 02:45.272
+Common mistakes. One: only looking at the total time. Then you do not know what to repair.
+
+02:45.472 --> 02:47.755
+Two: only looking at the average.
+
+02:47.955 --> 02:52.529
+Three: testing alone at night. With many users, there is a waiting line.
+
+02:53.129 --> 02:58.290
+Your turn. The first word comes at once, but the text flows slowly. What helps?
+
+02:58.490 --> 03:00.920
+Stop the video here, if you want to think.
+
+03:01.120 --> 03:06.127
+It is B. The writing is slow. So a smaller model, or a shorter answer.
+
+03:06.727 --> 03:10.325
+Remember. Reading happens together, writing one by one.
+
+03:10.525 --> 03:13.360
+Measure both: the first token, and the flow.
+
+03:13.560 --> 03:16.306
+And look at the slow end, not at the average.

@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00.800 --> 00:03.985
+You have worked for 40 steps. Is the refund paid?
+
+00:04.185 --> 00:08.599
+Almost! I stopped at step 5 and asked: shall I go on? Nobody answered.
+
+00:08.799 --> 00:13.905
+A chat needs one good answer. An agent needs to know how to work for an hour.
+
+00:14.105 --> 00:17.036
+Today: what is different in a prompt for an agent.
+
+00:17.636 --> 00:22.572
+The same prompt is read again in every step. 40 steps, 40 times.
+
+00:22.772 --> 00:28.032
+So it must be right at step 1, and also at step 39, when much has changed.
+
+00:28.632 --> 00:35.070
+Five things belong into it. One: keep going. Work until it is finished, or say what blocks you.
+
+00:35.270 --> 00:41.034
+Two: the limits of the job. What is yours, what is not, and what needs a question first.
+
+00:41.234 --> 00:46.611
+Three: when to use which tool. The best place for this is in the description of the tool.
+
+00:46.811 --> 00:49.710
+Four: how to check the work, before it says done.
+
+00:49.910 --> 00:54.602
+Five: how to report. What is done, what is not, and what is not sure.
+
+00:55.202 --> 01:00.739
+Look at number two with Meera's agent. Alone: read orders, write to customers.
+
+01:00.939 --> 01:05.034
+Ask first: refunds over 50 dollars, and deleting anything.
+
+01:05.234 --> 01:10.798
+Never: prices, and the bank account. Three short lists. Now it does not have to guess.
+
+01:11.398 --> 01:15.336
+And number four. Do not write: be careful. Write what it can do.
+
+01:15.536 --> 01:21.385
+After a refund, open the order again. Is the status refunded? Only then say done.
+
+01:21.585 --> 01:26.848
+Not refunded? Then it is not done. Even if the payment tool said: okay.
+
+01:27.448 --> 01:32.796
+Now the size. Meera wrote every rule into the prompt. 6000 tokens.
+
+01:32.996 --> 01:40.403
+40 steps, 6000 each: 240000 tokens. For rules that it mostly does not need.
+
+01:40.603 --> 01:46.935
+So keep what is always true: 1500 tokens. And put the rest into skills.
+
+01:47.135 --> 01:53.398
+A skill is a file for one kind of job. The prompt only has its name, and when to open it.
+
+01:53.598 --> 02:01.017
+Now it opens the refund skill at step 10. 1500 tokens, for the last 31 steps.
+
+02:01.217 --> 02:06.420
+Together 106500 tokens. That is less than half.
+
+02:07.020 --> 02:12.358
+But one warning. What stands in a skill, the agent only knows after opening it.
+
+02:12.558 --> 02:18.308
+So a rule that must always be true stays in the main prompt. And the hard limits, in code.
+
+02:18.908 --> 02:24.705
+In code. The main prompt has four of the five things. The tools bring their own description.
+
+02:24.905 --> 02:28.820
+Then a menu of the skills. One line each: when do I need it?
+
+02:29.020 --> 02:31.577
+The agent gets a tool to open a skill.
+
+02:31.777 --> 02:34.980
+A wrong name? Then the answer shows the right ones.
+
+02:35.580 --> 02:42.012
+Common mistakes. One: be helpful, and nothing about the end. Then it stops too early, or never.
+
+02:42.212 --> 02:46.739
+Two: everything in one long prompt. The important lines get lost.
+
+02:46.939 --> 02:52.005
+Three: no word about reporting. It says done, and forgets to tell you the rest.
+
+02:52.605 --> 02:58.780
+Your turn. You have 3 pages of rules, only for returns from other countries. Where do they go?
+
+02:58.980 --> 03:01.411
+Stop the video here, if you want to think.
+
+03:01.611 --> 03:06.575
+It is A. Into a skill. The agent opens it when such a return comes.
+
+03:07.175 --> 03:10.017
+Remember. Say how to go on, and when to stop.
+
+03:10.217 --> 03:12.671
+Say what it may do alone, and what not.
+
+03:12.871 --> 03:16.269
+Keep the prompt short, and the special things in skills.

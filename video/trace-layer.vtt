@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00.800 --> 00:04.877
+The bot told a customer the old price again. We need a bigger model!
+
+00:05.077 --> 00:07.042
+Yes, please. A bigger head for me.
+
+00:07.242 --> 00:12.279
+A bigger model is an expensive guess. The mistake is often in another place.
+
+00:12.479 --> 00:15.917
+Today: five questions, to find the guilty layer.
+
+00:16.517 --> 00:22.767
+Think of a cake with five layers. At the bottom are the facts. Then order, instruction, and tools.
+
+00:22.967 --> 00:28.183
+The model is only the top. So we test from the bottom, and stop at the first no.
+
+00:28.383 --> 00:32.360
+You need the frozen step for this: exactly what the model saw.
+
+00:32.960 --> 00:39.418
+Question one: was the fact in the context? The tea costs 6 dollars now. So search for this 6.
+
+00:39.618 --> 00:44.331
+It is not there? Then no model in the world can know it. It can only guess.
+
+00:44.531 --> 00:48.861
+So repair what brings the facts: the search, the memory, or the tool.
+
+00:49.461 --> 00:56.729
+Question two: was it easy to see? Here, 6 dollars is on page 4. But 5 dollars is on page 1.
+
+00:56.929 --> 01:02.854
+Two answers in one context. The model must choose, and sometimes it chooses the old one.
+
+01:03.054 --> 01:08.199
+Take out old copies. Write dates on the pages. And make the whole text shorter.
+
+01:08.799 --> 01:14.112
+Question three: was the instruction clear? Here it says: be flexible with prices.
+
+01:14.312 --> 01:18.668
+What is flexible? You do not know it. The model does not know it, either.
+
+01:18.868 --> 01:23.374
+Better: take each price from the tool get price. Never from old mails.
+
+01:23.574 --> 01:28.232
+A good test: two people read the rule. Do both understand the same thing?
+
+01:28.832 --> 01:33.056
+Question four: was the right tool there, and was it well described?
+
+01:33.256 --> 01:39.167
+Here are two tools: price, and price info. One is from last year. Which one would you take?
+
+01:39.367 --> 01:45.158
+Better: one tool, and one clear sentence. It gives the price of today, for one product.
+
+01:45.758 --> 01:51.406
+Question five: all this is fine, and it still fails often? Only now, look at the model.
+
+01:51.606 --> 01:57.388
+Give it more time to think. Or cut the step into smaller steps. Or try a stronger model.
+
+01:57.988 --> 02:05.727
+Let us count 40 bad cases of one shop. In 16, the fact was missing. In 10, there were two versions.
+
+02:05.927 --> 02:12.571
+In 7, the instruction was not clear. In 4, it was the tool. And in 3, really the model.
+
+02:12.771 --> 02:20.059
+So a bigger model would repair 3 of 40 cases. And you pay more for every question, also for the good ones.
+
+02:20.259 --> 02:26.613
+One more danger: it may guess better, and hide the real cause. Then the mistake comes back later.
+
+02:27.213 --> 02:33.099
+The first two questions can be asked by code. Is the fact there? Is there an old version, too?
+
+02:33.299 --> 02:37.283
+The next two are for you. Read the instruction, and read the tools.
+
+02:37.484 --> 02:40.452
+Only if nothing was found, it says: the model.
+
+02:41.052 --> 02:44.838
+Common mistakes. One: the bigger model comes first.
+
+02:45.038 --> 02:51.096
+Two: you ask the agent why it did this. It tells you a nice story, but maybe not the reason.
+
+02:51.296 --> 02:56.488
+Three: you write "be careful!" in big letters. That is not a fact, and not a rule.
+
+02:57.088 --> 03:01.506
+Your turn. The right price was not in the context. What do you repair?
+
+03:01.706 --> 03:04.137
+Stop the video here, if you want to think.
+
+03:04.337 --> 03:09.426
+It is B. The search, or the tool. The model cannot know what it did not see.
+
+03:10.026 --> 03:13.482
+Remember. First: was the fact there, and easy to see?
+
+03:13.682 --> 03:16.430
+Then: were the instruction and the tools clear?
+
+03:16.630 --> 03:18.445
+And change the model last.

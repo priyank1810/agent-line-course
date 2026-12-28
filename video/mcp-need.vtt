@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00.800 --> 00:04.620
+You built a server, with a sign-in and a manual. What does it do?
+
+00:04.820 --> 00:06.210
+It adds two numbers.
+
+00:06.410 --> 00:11.497
+The server works well. But a small function, 3 lines long, would do the same.
+
+00:11.697 --> 00:15.881
+Today: do you need MCP at all? Four cases, and the price.
+
+00:16.481 --> 00:21.926
+Case one. You have one app, and two functions of your own. Find order, and check stock.
+
+00:22.126 --> 00:28.029
+No MCP. Write them as normal tools, in your app. Less to build, and less to break.
+
+00:28.629 --> 00:35.049
+Case two. Three AI apps need the same stock list. The chat, the editor, and the phone helper.
+
+00:35.249 --> 00:40.865
+Yes. Build one server. When the stock list changes, you repair one place, not three.
+
+00:41.465 --> 00:47.206
+Case three. The system that you want has a server already. Your calendar, for example.
+
+00:47.406 --> 00:53.159
+Yes, but after a check. Who made it? Which rights does it want? And which tools does it bring?
+
+00:53.359 --> 00:57.806
+Perhaps you need only 2 of its 30 tools. Then switch the others off.
+
+00:58.406 --> 01:04.451
+Case four. The agent has a shell: it can type commands. And there is a program for the job.
+
+01:04.651 --> 01:09.925
+For example git, for the history of a project. The model knows it from its training.
+
+01:10.125 --> 01:15.082
+Then you often need no server. It is simpler, and it needs fewer tokens.
+
+01:15.282 --> 01:21.311
+But a shell can do nearly everything. So it needs its own fence: a closed box, and few rights.
+
+01:21.911 --> 01:27.858
+Now the price. In many apps, the descriptions of all tools go to the model with each call.
+
+01:28.058 --> 01:35.557
+5 servers, with 12 tools each, and 150 tokens for one tool. That makes 9000 tokens.
+
+01:35.757 --> 01:40.992
+A task has 10 calls. So 90 thousand tokens, only for descriptions.
+
+01:41.192 --> 01:46.435
+With 3 dollars for a million tokens, that is 27 cents for each task.
+
+01:46.635 --> 01:51.784
+100 tasks a day: 27 dollars. Even when no tool is used!
+
+01:52.384 --> 01:57.091
+Now only the 6 tools that you need. 900 tokens for a call.
+
+01:57.291 --> 02:02.344
+100 tasks: not 27 dollars, but 2 dollars and 70 cents.
+
+02:02.544 --> 02:09.401
+A prompt cache makes both cheaper. And some apps load a tool only when it is needed. Look what yours does.
+
+02:09.601 --> 02:14.860
+And there is a second win: with 6 tools, the model takes the wrong one less often.
+
+02:15.460 --> 02:21.619
+You are not sure? Start with a normal function. When a second app wants it, put a server around it.
+
+02:21.819 --> 02:25.132
+The function stays the same. Only the door is new.
+
+02:25.732 --> 02:32.009
+You can measure the price. First, each tool becomes text. 4 letters are about 1 token.
+
+02:32.209 --> 02:35.842
+Then times the calls, times the tasks, times the price.
+
+02:36.042 --> 02:41.026
+Print it for all tools, and for the few that you use. The number will help you decide.
+
+02:41.626 --> 02:46.373
+Common mistakes. One: a server for one app, because it is modern.
+
+02:46.573 --> 02:51.035
+Two: connecting everything, just in case. You pay for it in each call.
+
+02:51.235 --> 02:54.560
+Three: a shell without a fence, because it is so simple.
+
+02:55.160 --> 02:58.083
+Your turn. Who needs no MCP server?
+
+02:58.283 --> 03:00.713
+Stop the video here, if you want to think.
+
+03:00.913 --> 03:06.075
+It is C. One app, with two functions of its own. Normal tools are enough.
+
+03:06.675 --> 03:10.678
+Remember. One app: normal tools. Many apps: a server.
+
+03:10.878 --> 03:13.510
+Each tool costs tokens, in each call.
+
+03:13.710 --> 03:18.087
+Start small. The door can come later. Goodbye, and enjoy your tea!

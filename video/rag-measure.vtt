@@ -1,0 +1,142 @@
+WEBVTT
+
+00:00.800 --> 00:03.258
+Is the agent better since last week?
+
+00:03.458 --> 00:04.556
+I feel better!
+
+00:04.756 --> 00:09.714
+A feeling is not a number. Last week, someone changed the search. Did it help?
+
+00:09.914 --> 00:14.718
+Today: measuring RAG. With small numbers that you can calculate yourself.
+
+00:15.318 --> 00:19.777
+The main idea first. RAG has two parts, so measure two things.
+
+00:19.977 --> 00:22.695
+One: did the search find the right pages?
+
+00:22.895 --> 00:25.535
+Two: is the answer true to those pages?
+
+00:25.735 --> 00:29.746
+One single grade for everything does not tell you what to repair.
+
+00:30.346 --> 00:34.964
+You need a test set. Start with 50 real questions from real people.
+
+00:35.164 --> 00:39.682
+For each one, write down which page answers it, and a short right answer.
+
+00:39.882 --> 00:46.115
+And add at least 10 questions that your pages cannot answer. The agent must say: not found.
+
+00:46.715 --> 00:50.615
+Now an example. One question, and the first five results.
+
+00:50.815 --> 00:57.011
+Three pages in our shop are useful for it. The search found two of them, at place 2 and place 4.
+
+00:57.611 --> 01:04.972
+Recall at 5. How many of the useful pages did we find? Two of three. That is 0.67.
+
+01:05.172 --> 01:12.116
+Precision at 5. How much of what we found is useful? Two of five. That is 0.40.
+
+01:12.316 --> 01:20.606
+And MRR looks at the first useful page. It is at place 2, so one divided by 2. 0.50.
+
+01:20.806 --> 01:26.293
+For RAG, look at recall first. A page that was not found cannot help anyone.
+
+01:26.893 --> 01:30.767
+Now the answer. Cut it into single claims. Here are four.
+
+01:30.967 --> 01:37.128
+Three of them are in the pages. One is not. So the faithfulness is 0.75.
+
+01:37.328 --> 01:41.795
+But careful! An answer can be faithful, and still not answer the question.
+
+01:41.995 --> 01:47.781
+So check more. Is it on topic? Is it correct? And is it silent, when nothing is there?
+
+01:48.381 --> 01:54.070
+Who checks 50 answers after every change? A second model can do it. We call it a judge.
+
+01:54.270 --> 01:58.746
+But first, check the judge. Grade 30 answers yourself, and compare.
+
+01:58.946 --> 02:04.160
+If you and the judge often disagree, repair its instructions before you trust it.
+
+02:04.760 --> 02:09.981
+Now use the numbers. The answer is wrong. Where is the fault? Ask in this order.
+
+02:10.181 --> 02:14.401
+Is it in our documents at all? If not, somebody must write it.
+
+02:14.601 --> 02:19.022
+Can you read it in the pieces? If not, repair the text or the cutting.
+
+02:19.222 --> 02:23.504
+Is it in the first 100 results? If not, repair the search.
+
+02:23.704 --> 02:26.909
+Is it in the last few? If not, use a reranker.
+
+02:27.109 --> 02:30.976
+Was it in the prompt? Then work on the prompt, or on the model.
+
+02:31.576 --> 02:36.851
+And now, last week's change. Here are both versions, on the same 50 questions.
+
+02:37.051 --> 02:43.944
+Recall went up, from 0.70 to 0.86. The search is really better.
+
+02:44.144 --> 02:49.617
+But faithfulness fell a little. More pages came in, and some of them confuse the model.
+
+02:49.817 --> 02:53.334
+One feeling, two numbers. Now we know what to do next.
+
+02:53.934 --> 02:56.969
+The search scores need only a few lines of code.
+
+02:57.169 --> 03:00.185
+For every question, take the first five results.
+
+03:00.385 --> 03:03.653
+Count the useful ones among them. That gives recall.
+
+03:03.853 --> 03:06.813
+At the end, take the average over all questions.
+
+03:07.413 --> 03:13.054
+Common mistakes. One: changing three things at once. Then you do not know what helped.
+
+03:13.254 --> 03:17.798
+Two: testing only with easy questions that you invented yourself.
+
+03:17.998 --> 03:23.515
+Three: 5 questions. One lucky answer changes the result by 20 percent.
+
+03:24.115 --> 03:31.661
+Your turn. Recall is 0.95, but faithfulness is 0.60. What do you repair?
+
+03:31.861 --> 03:34.291
+Stop the video here, if you want to think.
+
+03:34.492 --> 03:39.867
+It is C. The pages are there, but the answer leaves them. Work on the answer part.
+
+03:40.467 --> 03:43.608
+Remember. Measure the search and the answer separately.
+
+03:43.808 --> 03:46.932
+Use real questions, and some without an answer.
+
+03:47.132 --> 03:49.140
+And change one thing at a time.

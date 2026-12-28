@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00.800 --> 00:03.898
+Why does it take you 3 weeks to connect one calendar?
+
+00:04.098 --> 00:08.684
+The calendar speaks one way, the stock list another. I am learning the languages.
+
+00:08.884 --> 00:13.146
+And when a new app comes, everybody learns again. There is a better way.
+
+00:13.346 --> 00:17.979
+Today: MCP, one common plug. And the three parts behind it.
+
+00:18.579 --> 00:25.014
+MCP means Model Context Protocol. A protocol is a set of rules for talking.
+
+00:25.214 --> 00:32.591
+Without it: 3 AI apps and 4 systems. Each app needs its own cable to each system. 12 cables.
+
+00:32.791 --> 00:39.925
+With it: each app learns MCP once, and each system once. 3 plus 4. Only 7 parts.
+
+00:40.125 --> 00:46.973
+With 5 apps and 10 systems: 50 cables, or 15 parts. The bigger it gets, the more you save.
+
+00:47.573 --> 00:53.719
+Now the three parts. Think of a restaurant. The host is the whole restaurant: the app that you see.
+
+00:53.919 --> 00:59.149
+A chat app, for example, or an editor for programmers. The model works here, too.
+
+00:59.349 --> 01:05.419
+The server is a kitchen. It offers something from one system: the calendar, or the stock list.
+
+01:05.619 --> 01:11.149
+And the client is a waiter. It lives inside the host, and walks to one kitchen only.
+
+01:11.349 --> 01:16.350
+3 kitchens? Then the host has 3 waiters. One client for each server.
+
+01:16.950 --> 01:21.190
+Let us follow one question. Meera asks: do we have green tea?
+
+01:21.390 --> 01:27.301
+The host gives it to the model. The model says: please use the tool stock, for green tea.
+
+01:27.501 --> 01:32.244
+The right client carries this to its server. The server looks into the stock list.
+
+01:32.444 --> 01:37.907
+12 tins. The answer goes the same way back. And the model writes a nice sentence.
+
+01:38.107 --> 01:45.008
+Look: the model never talks to the server itself. The host is always between them. And it can say no.
+
+01:45.608 --> 01:51.057
+What do they send? Short messages in a fixed form. It is called JSON-RPC.
+
+01:51.257 --> 01:55.949
+A question has a method, that is what I want, and parameters, that is with what.
+
+01:56.149 --> 02:00.001
+And back comes a result, or an error. That is the whole idea.
+
+02:00.601 --> 02:06.273
+How do the messages travel? There are two standard ways. The first is called stdio.
+
+02:06.473 --> 02:12.455
+The host starts the server as a small program on your own computer. They talk by text lines.
+
+02:12.655 --> 02:19.231
+This is simple, and good for one user. But be careful: this program may do everything that you may do.
+
+02:19.431 --> 02:25.906
+The second way is Streamable HTTP. The server has a web address, and many people can use it.
+
+02:26.106 --> 02:29.556
+Then it must know who you are. So people have to sign in.
+
+02:30.156 --> 02:37.112
+Files on your own computer? Take stdio. One stock list for the whole team? Take HTTP.
+
+02:37.712 --> 02:42.698
+Let us build a toy server, to see the idea. One tool, and a list of tools.
+
+02:42.898 --> 02:48.420
+The answer has the same number as the question. So the client knows what belongs together.
+
+02:48.620 --> 02:55.032
+It reads one line, and writes one line. Nothing else may be printed here, or the client is confused.
+
+02:55.632 --> 03:01.914
+Common mistakes. One: thinking the server is always far away. It can be on your laptop.
+
+03:02.114 --> 03:08.016
+Two: a local server that prints hello. This line is not a message, and it breaks the talk.
+
+03:08.216 --> 03:13.036
+Three: thinking the model calls the server. It only asks. The host decides.
+
+03:13.636 --> 03:18.727
+Your turn. A host is connected to 4 servers. How many clients does it have?
+
+03:18.927 --> 03:21.358
+Stop the video here, if you want to think.
+
+03:21.558 --> 03:24.884
+It is C. 4. One client for each server.
+
+03:25.484 --> 03:29.593
+Remember. Host, client, server: restaurant, waiter, kitchen.
+
+03:29.793 --> 03:31.906
+One plug saves many cables.
+
+03:32.106 --> 03:36.452
+Local by stdio. For many people, by HTTP.

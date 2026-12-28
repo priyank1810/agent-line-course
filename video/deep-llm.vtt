@@ -1,0 +1,97 @@
+WEBVTT
+
+00:00.800 --> 00:03.615
+How many letters R are in strawberry?
+
+00:03.815 --> 00:04.606
+Two!
+
+00:04.806 --> 00:07.630
+It can write a poem, but it cannot count to three?
+
+00:07.830 --> 00:11.706
+Strange, but there is a reason. Let us look inside the model.
+
+00:12.306 --> 00:17.876
+The model never sees letters. Your text is first cut into pieces, called tokens.
+
+00:18.076 --> 00:21.687
+Each piece becomes a number. The letters inside are hidden.
+
+00:21.887 --> 00:27.023
+You also pay by the token. And many languages need more tokens than English.
+
+00:27.623 --> 00:33.399
+Next, every token becomes a long list of numbers. Think of it as a place on a map.
+
+00:33.599 --> 00:36.769
+Words with a similar meaning live close together.
+
+00:37.369 --> 00:41.005
+But a word alone is not enough. What does the word it mean here?
+
+00:41.205 --> 00:45.539
+The model looks back at all the other words, and decides which ones matter.
+
+00:45.739 --> 00:50.626
+This is called attention. It happens again and again, layer after layer.
+
+00:51.226 --> 00:55.184
+At the end, the model gives every possible next token a chance.
+
+00:55.384 --> 00:59.610
+One is picked. How wild may the choice be? That is the temperature.
+
+00:59.810 --> 01:04.220
+Low: nearly always the favourite. High: sometimes a surprise.
+
+01:04.820 --> 01:10.193
+How did it learn this? In four steps. First, it read an enormous amount of text.
+
+01:10.393 --> 01:13.495
+Then it saw good examples of questions and answers.
+
+01:13.695 --> 01:17.325
+Then people compared its answers, and it learned what they like.
+
+01:17.525 --> 01:22.507
+And last, it practised tasks that a computer can check, like maths and code.
+
+01:23.107 --> 01:27.272
+Who won the tea contest in our village, in nineteen eighty?
+
+01:27.472 --> 01:29.270
+Mister Peter Green, of course.
+
+01:29.470 --> 01:35.031
+Nobody by that name. The model wrote what sounds right. It cannot feel the difference.
+
+01:35.231 --> 01:40.430
+What helps? Give it the source, let it use a tool, and allow it to say: I do not know.
+
+01:41.030 --> 01:45.631
+One more thing. A very long text is not read equally well everywhere.
+
+01:45.831 --> 01:50.382
+The beginning and the end are often remembered best. The middle can get lost.
+
+01:50.582 --> 01:54.008
+So put long documents first, and your question last.
+
+01:54.608 --> 01:57.055
+Should I train it with my new prices?
+
+01:57.255 --> 02:01.267
+No. Prices change. Give them with the question, every time.
+
+02:01.467 --> 02:06.663
+Training is good for a style, or for one small job that you do a million times.
+
+02:07.263 --> 02:09.956
+Remember. It sees tokens, not letters.
+
+02:10.156 --> 02:13.811
+It writes what is likely. Likely is not the same as true.
+
+02:14.011 --> 02:17.200
+And facts belong in the question, not in the training.

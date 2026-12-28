@@ -1,0 +1,127 @@
+WEBVTT
+
+00:00.800 --> 00:05.761
+This customer is only there after 17. Why did you send the driver at 9?
+
+00:05.961 --> 00:10.948
+I have read all 400 pages about the customer. It was in there. Somewhere.
+
+00:11.148 --> 00:16.795
+The agent had the right fact. And it also had 399 pages around it.
+
+00:16.995 --> 00:22.098
+Today: why more is not always better. Four ways a full desk makes mistakes.
+
+00:22.698 --> 00:28.136
+One word first. The context is everything that the model reads before it answers.
+
+00:28.336 --> 00:34.398
+Your question, the rules, old messages, results of tools. Think of a desk full of paper.
+
+00:34.598 --> 00:38.658
+A big desk is nice. But a full desk is not a clever desk.
+
+00:39.258 --> 00:44.776
+Problem one is distraction. The more there is, the harder it is to find the right line.
+
+00:44.976 --> 00:49.310
+Let us test it. 20 questions, and the answer is always there.
+
+00:49.510 --> 00:53.315
+With 5 pages on the desk, 19 answers are right.
+
+00:53.515 --> 00:58.388
+With 100 pages, the same questions, the same model: only 15.
+
+00:58.588 --> 01:03.260
+The answers were there all the time. This effect is called context rot.
+
+01:03.860 --> 01:08.922
+Problem two is poisoning. One wrong fact comes in, and nobody sees it.
+
+01:09.122 --> 01:13.470
+Step 1 reads a date: 12 June. But it was the 21st.
+
+01:13.670 --> 01:20.233
+Step 2 orders the tea for this day. Step 3 books the driver. Step 4 writes to the customer.
+
+01:20.433 --> 01:25.974
+Now the wrong date is in four places. And it looks very true, because it is everywhere.
+
+01:26.175 --> 01:31.718
+So take out a wrong fact completely. A note at the end, sorry, is often not enough.
+
+01:32.318 --> 01:36.124
+Problem three is a clash. Two papers say different things.
+
+01:36.324 --> 01:41.486
+The old price list says: green tea, 6 dollars. The new one says: 7.
+
+01:41.686 --> 01:46.045
+Which one will the model take? Sometimes this one, sometimes that one.
+
+01:46.245 --> 01:48.988
+So keep only the newest version on the desk.
+
+01:49.588 --> 01:55.143
+Problem four is money and time. The model reads the whole desk again at every step.
+
+01:55.343 --> 02:01.910
+Say 50 thousand tokens on the desk that nobody needs. A token is a small piece of a word.
+
+02:02.110 --> 02:08.386
+A job with 20 steps reads them 20 times. That makes 1 million tokens, for nothing.
+
+02:08.586 --> 02:15.986
+At 3 dollars for a million, that is 3 dollars for one job. With 100 jobs a day, 300 dollars.
+
+02:16.186 --> 02:22.705
+A cache makes this cheaper. The old part is then read for a small price. But the other problems stay.
+
+02:23.305 --> 02:27.664
+So for each paper, ask one question: does the next step need this?
+
+02:27.864 --> 02:33.875
+The next step is: plan the delivery. The address: yes. The time after 17: yes.
+
+02:34.075 --> 02:39.053
+The talk about the weather: no. The order from 2023: no.
+
+02:39.253 --> 02:44.039
+No does not mean: throw it away. Put it on the shelf. You can get it again.
+
+02:44.639 --> 02:49.436
+In code. Each piece says for which steps it is needed. We take only these.
+
+02:49.636 --> 02:53.141
+Two versions with the same name? The newest one wins.
+
+02:53.341 --> 02:57.399
+Then we fill the desk, the most important first, up to a limit.
+
+02:57.999 --> 03:02.724
+Common mistakes. One: the window is big, so we put everything in.
+
+03:02.924 --> 03:06.109
+Two: an old and a new version, side by side.
+
+03:06.309 --> 03:10.736
+Three: correcting a mistake at the end, and leaving the wrong line above.
+
+03:11.336 --> 03:18.022
+Your turn. The right fact is on the desk, with 300 other pages. The answer is wrong. Why?
+
+03:18.222 --> 03:20.652
+Stop the video here, if you want to think.
+
+03:20.852 --> 03:25.216
+It is B. Distraction. The model did not find the right line.
+
+03:25.816 --> 03:28.809
+Remember. A full desk is not a clever desk.
+
+03:29.009 --> 03:31.786
+Keep one version, and take wrong facts out.
+
+03:31.986 --> 03:34.966
+And always ask: does the next step need this?

@@ -1,0 +1,76 @@
+WEBVTT
+
+00:00.800 --> 00:05.977
+In this project, you build the engine of an agent. Think, act, see, and again.
+
+00:06.177 --> 00:10.294
+It is one short function. No account and no payment needed.
+
+00:10.894 --> 00:13.247
+Your function is given four things.
+
+00:13.447 --> 00:17.504
+A model. Here it is a pretend one, so every run is the same.
+
+00:17.704 --> 00:20.301
+Some tools, like the fridge and the phone.
+
+00:20.501 --> 00:22.979
+A goal. This is what the user wants.
+
+00:23.179 --> 00:26.645
+And a maximum number of steps, so it cannot run forever.
+
+00:27.245 --> 00:31.094
+You ask the model: what next? It can reply in two ways.
+
+00:31.294 --> 00:33.526
+Here is the answer. We have one litre.
+
+00:33.726 --> 00:36.408
+Then you are finished. Give the answer back.
+
+00:36.608 --> 00:38.302
+Please check the fridge for me.
+
+00:38.502 --> 00:43.111
+Then run that tool, add the result to the conversation, and ask again.
+
+00:43.711 --> 00:48.064
+Here is the plan, in plain words. Repeat, up to the step limit.
+
+00:48.264 --> 00:51.472
+Ask the model, and pass in the whole conversation.
+
+00:51.672 --> 00:54.265
+If the reply is an answer, return it.
+
+00:54.465 --> 00:56.788
+If not, write down what it asked for.
+
+00:56.988 --> 00:58.177
+Run the tool.
+
+00:58.377 --> 01:01.906
+Add the result to the conversation. Then go round again.
+
+01:02.506 --> 01:04.794
+Two things often catch people out.
+
+01:04.994 --> 01:09.481
+A tool may fail, or may not exist. Do not let your program crash.
+
+01:09.681 --> 01:13.788
+Catch the problem, and tell the model. Then it can try something else.
+
+01:13.988 --> 01:17.107
+And if the steps run out, say so clearly, and stop.
+
+01:17.707 --> 01:19.899
+Write a little. Then run the tests.
+
+01:20.099 --> 01:24.838
+Read the message under each failed test. It tells you what was expected.
+
+01:25.038 --> 01:28.889
+When all six tests pass, you have built an agent. Well done!

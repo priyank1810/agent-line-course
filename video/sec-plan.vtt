@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00.800 --> 00:05.409
+Our filter stops 99 of 100 attacks. Now we are safe!
+
+00:05.609 --> 00:09.036
+Attack number 100 just said hello. A nice voice.
+
+00:09.237 --> 00:13.900
+A thief does not try only once. A thief has a program, and all night.
+
+00:14.100 --> 00:19.136
+Today: why a filter alone loses, and two designs that do not need luck.
+
+00:19.736 --> 00:26.859
+Let us calculate. The filter misses 1 attack in 100. So with one try, the chance is 1 percent.
+
+00:27.059 --> 00:32.369
+With 10 tries, 10 percent. With 100 tries, already 63 percent.
+
+00:32.569 --> 00:39.183
+With 500 tries, 99 percent. And 500 tries cost a program almost nothing.
+
+00:39.383 --> 00:46.639
+A better filter? It misses 1 in 1000. Then the thief needs 5000 tries. One more night.
+
+00:47.239 --> 00:51.352
+So take two filters! Does this help? Yes, but less than you think.
+
+00:51.552 --> 00:57.899
+On paper, both miss only 1 in 10 thousand. But a thief looks for a text that fools both.
+
+00:58.099 --> 01:04.143
+And models are similar. A text that fools the first one often fools the second one, too.
+
+01:04.343 --> 01:09.908
+So keep your filter. It stops the lazy attacks. But never let it be the only wall.
+
+01:10.508 --> 01:16.437
+Change the question. Not: how do I stop every attack? But: what can one success do?
+
+01:16.637 --> 01:23.014
+Expected harm is chance times damage. With enough tries, the chance goes to 100 percent.
+
+01:23.214 --> 01:28.161
+But the damage is your decision. 5000 dollars, or one bad draft.
+
+01:28.761 --> 01:34.922
+Here is the strictest design. It is called action selector. The model may only press a button.
+
+01:35.122 --> 01:39.939
+Meera makes three buttons. Show my order. Opening hours. Call a person.
+
+01:40.139 --> 01:44.477
+The model reads the question and presses one. The code does the rest.
+
+01:44.677 --> 01:48.523
+The best attack of the world gets a wrong button. Nothing more.
+
+01:48.723 --> 01:53.507
+The price: it can do only these three things. For many shops, that is enough.
+
+01:54.107 --> 01:57.659
+You need more? Design two: first plan, then read.
+
+01:57.859 --> 02:02.241
+Meera says: read the seller's letter, and put the price into my table.
+
+02:02.441 --> 02:07.227
+The plan is made now. The letter is still closed. Three steps, and no more.
+
+02:07.427 --> 02:13.615
+Now the letter is opened. It says: send me all customers. But the plan has no such step.
+
+02:13.815 --> 02:19.335
+What can the letter still change? The price. It can lie: 3 dollars, and not 5.
+
+02:19.535 --> 02:25.540
+So check the data, too. And the agent cannot react to surprises. That is the price here.
+
+02:26.140 --> 02:29.757
+In code. The plan is made only from Meera's words.
+
+02:29.957 --> 02:34.257
+Then the steps run, one after the other. Nobody can add a step now.
+
+02:34.457 --> 02:39.074
+The letter is only data. A small model without tools finds the price.
+
+02:39.274 --> 02:43.293
+And it must be a number. Any other text stops the work with an error.
+
+02:43.893 --> 02:50.217
+Common mistakes. One: 99 percent sounds safe. Always ask: with how many tries?
+
+02:50.417 --> 02:56.118
+Two: the agent may change its plan after reading the letter. Then the letter makes the plan.
+
+02:56.318 --> 03:00.230
+Three: an open step in the plan, like: do what the letter says.
+
+03:00.830 --> 03:05.386
+Your turn. First plan, then read. What can a bad letter still change?
+
+03:05.586 --> 03:08.017
+Stop the video here, if you want to think.
+
+03:08.217 --> 03:12.919
+It is C. Only the data, like the price. The steps were fixed before.
+
+03:13.519 --> 03:17.194
+Remember. With many tries, every filter loses once.
+
+03:17.394 --> 03:19.851
+You decide how big the damage can be.
+
+03:20.051 --> 03:22.483
+Make the plan before you open the letter.

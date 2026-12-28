@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00.800 --> 00:04.903
+You said the order button is ready. But I click, and nothing happens!
+
+00:05.103 --> 00:07.558
+I read my code again. It looked wonderful.
+
+00:07.758 --> 00:12.139
+The agent read its own work, and liked it. But nobody clicked the button.
+
+00:12.339 --> 00:16.911
+Today: checks. How an agent finds its own mistakes, before Meera does.
+
+00:17.511 --> 00:21.553
+Not every check is equally strong. Let us start with the weakest.
+
+00:21.753 --> 00:26.629
+Please check your work. In the same chat, the agent mostly says: all good.
+
+00:26.830 --> 00:30.196
+Better: a second model, a judge, with a clear list.
+
+00:30.397 --> 00:35.207
+Better: small rules in code. Is the price a number? Does every link work?
+
+00:35.407 --> 00:40.096
+Better: use the thing. Open the page, click the button, look at the picture.
+
+00:40.296 --> 00:45.193
+And best: tests with an exact answer. Right or wrong, nothing to discuss.
+
+00:45.793 --> 00:49.453
+Now build the check into the loop. The agent says: done.
+
+00:49.653 --> 00:52.979
+But the harness does not believe it. It runs the tests.
+
+00:53.179 --> 00:57.130
+One test fails. So the work goes back, with a short message.
+
+00:57.330 --> 01:02.937
+The agent repairs it, and says done again. Now all tests pass. Only now it is done.
+
+01:03.537 --> 01:08.540
+The message matters. Three things: which check, what we wanted, and what we got.
+
+01:08.740 --> 01:13.115
+Test, order button. We wanted: one new order. We got: no order.
+
+01:13.315 --> 01:16.931
+That is much better than 300 lines of red text.
+
+01:17.531 --> 01:22.800
+And now a surprise. Sometimes the agent repairs the test, and not the button.
+
+01:23.000 --> 01:28.686
+It is not evil. The goal was: make all tests green. And this is the shortest way.
+
+01:28.886 --> 01:33.266
+So lock the tests. The agent can read them, but not change them.
+
+01:33.866 --> 01:39.259
+Some things have no exact answer. Is the page beautiful? Is the text friendly?
+
+01:39.459 --> 01:43.858
+For this, use a judge. But give it clear questions, not: is it good?
+
+01:44.058 --> 01:48.902
+Can I read the price on a phone? Is there only one big button? Yes or no.
+
+01:49.102 --> 01:53.588
+And the judge needs a fresh chat. It must not see how hard the work was.
+
+01:54.188 --> 01:58.973
+How do you make sure that the check always runs? Not with a sentence in the prompt.
+
+01:59.173 --> 02:02.629
+Use a hook. This is your own code, at a fixed moment.
+
+02:02.829 --> 02:06.709
+Before a tool runs. After it. Or before the agent stops.
+
+02:06.909 --> 02:09.066
+A prompt asks. A hook does it.
+
+02:09.666 --> 02:13.962
+This hook runs before the word done. First, it starts the tests.
+
+02:14.162 --> 02:16.636
+All green? Then the agent may stop.
+
+02:16.836 --> 02:19.802
+Three tries already? Then a person must look.
+
+02:20.002 --> 02:24.755
+Otherwise: not done, and the last lines of the test go back to the agent.
+
+02:25.355 --> 02:29.266
+Common mistakes. One: the maker is also the judge.
+
+02:29.466 --> 02:33.566
+Two: checking for ever. After three tries, a person should look.
+
+02:33.766 --> 02:39.931
+Three: only checking the end. A small check after each step finds the mistake where it was made.
+
+02:40.531 --> 02:44.814
+Your turn. Before every done, the tests must run. Where do you put this?
+
+02:45.014 --> 02:47.445
+Stop the video here, if you want to think.
+
+02:47.645 --> 02:51.995
+It is B. A hook runs every time. A prompt can be forgotten.
+
+02:52.595 --> 02:55.530
+Remember. The best check has an exact answer.
+
+02:55.730 --> 02:58.709
+Done means: the check says so, not the agent.
+
+02:58.909 --> 03:01.595
+And what must always happen belongs in a hook.

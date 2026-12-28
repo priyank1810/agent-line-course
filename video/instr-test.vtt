@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00.800 --> 00:05.017
+I added one sentence. Now it is much better! I tried it. Once.
+
+00:05.217 --> 00:09.544
+With me, three other things are broken now. But nobody asked about them.
+
+00:09.744 --> 00:14.117
+A prompt is like code. You change it here, and something breaks over there.
+
+00:14.317 --> 00:16.990
+Today: how to change a prompt without fear.
+
+00:17.590 --> 00:22.412
+Step one: collect 20 or more real messages. Not only the nice ones.
+
+00:22.612 --> 00:28.922
+Also the one without a question. The one with three questions. And the angry one, in two languages.
+
+00:29.522 --> 00:33.275
+Step two: decide how to score them, before you change anything.
+
+00:33.475 --> 00:39.657
+For each message, write down what must be true. Names the right rule. At most four sentences.
+
+00:39.857 --> 00:45.612
+Why before? Because after a change, you want it to be better. Then you see what you want to see.
+
+00:46.212 --> 00:53.183
+Now the first number. The old prompt: 14 of 20. Then Meera's new sentence. 15 of 20!
+
+00:53.383 --> 00:57.732
+Better? Look inside. It repaired 4 messages, and it broke 3.
+
+00:57.932 --> 01:02.418
+The plus one hides it. So always make two lists: repaired, and broken.
+
+01:03.018 --> 01:09.211
+Step three: only one change at a time. With three changes together, you never know which one helped.
+
+01:09.411 --> 01:15.086
+And run each message several times. The same prompt can win today, and lose tomorrow.
+
+01:15.286 --> 01:23.052
+20 messages, 3 runs each, old and new prompt: 120 runs. A computer does this in some minutes.
+
+01:23.652 --> 01:28.840
+Step four: read the ones that failed. And repair the cause, not the one example.
+
+01:29.040 --> 01:34.743
+The customer Lee got a wrong date. A bad repair: if the name is Lee, look at the date.
+
+01:34.943 --> 01:40.906
+The cause: the prompt never says which day is today. Repair this, and it helps 3 messages.
+
+01:41.506 --> 01:46.597
+Step five: save each version. With its score, and the model it was made for.
+
+01:46.797 --> 01:54.648
+Version 1: 14. Version 2: 15. Version 3: 18. If something goes wrong, you can go back.
+
+01:55.248 --> 01:59.875
+And then a new model comes. Test again! Old tricks can hurt a new model.
+
+02:00.075 --> 02:07.919
+Version 3 on the new model: only 16. Then Meera takes out the loud words, and 9 old rules. 19!
+
+02:08.119 --> 02:13.244
+So try to remove lines, too. Same score without this line? Then it can go.
+
+02:13.844 --> 02:19.538
+How do you see that a prompt is old? Two rules that fight. A long list of forbidden words.
+
+02:19.738 --> 02:25.490
+Warnings, and nobody knows why. And examples in a form that you do not use any more.
+
+02:26.090 --> 02:31.111
+The two lists in code. Run all cases with the old prompt, and with the new one.
+
+02:31.311 --> 02:33.542
+Repaired: bad before, good now.
+
+02:33.742 --> 02:35.955
+Broken: good before, bad now.
+
+02:36.155 --> 02:39.361
+Print both lists. Then decide. Not before.
+
+02:39.961 --> 02:44.878
+Common mistakes. One: testing with one message, the one you just repaired.
+
+02:45.078 --> 02:47.154
+Two: only looking at the total.
+
+02:47.354 --> 02:51.991
+Three: the prompt grows and grows, and nobody dares to delete a line.
+
+02:52.591 --> 02:57.752
+Your turn. The new prompt goes from 14 to 15. What do you look at first?
+
+02:57.952 --> 03:00.383
+Stop the video here, if you want to think.
+
+03:00.583 --> 03:06.236
+It is B. Which messages are broken now. A plus one can hide three new mistakes.
+
+03:06.836 --> 03:10.574
+Remember. Real messages, and a score, before the change.
+
+03:10.774 --> 03:14.203
+One change, and two lists: repaired, and broken.
+
+03:14.403 --> 03:16.995
+And test again when the model changes.

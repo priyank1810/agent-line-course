@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00.800 --> 00:05.612
+The average wait is 5 seconds. So why did Ben write such an angry letter?
+
+00:05.812 --> 00:09.382
+Ben waited one minute. But on average, Ben was very happy.
+
+00:09.582 --> 00:14.850
+Nobody waits on average. Every customer has only one real waiting time.
+
+00:15.050 --> 00:18.595
+Today: how to measure waiting, so that you also see Ben.
+
+00:19.195 --> 00:24.371
+Here are 100 customers. 90 of them wait 3 seconds. That is fine.
+
+00:24.571 --> 00:28.159
+8 of them wait 10 seconds. And 2 of them wait 60.
+
+00:28.359 --> 00:34.778
+The average is 4.7 seconds. But look: not one customer waited 4.7.
+
+00:35.378 --> 00:40.544
+So do it in another way. Put all people in a line, from the fastest to the slowest.
+
+00:40.744 --> 00:47.114
+Now ask number 50. This is the normal customer: 3 seconds. It is called p 50.
+
+00:47.314 --> 00:55.770
+Then ask number 95. 10 seconds. This is p 95. 95 of 100 are as fast, or faster.
+
+00:55.970 --> 01:01.421
+And number 99: 60 seconds. This is p 99. Here you find Ben.
+
+01:02.021 --> 01:07.765
+Only 2 of 100 have a problem. Is this important? Think of one good customer.
+
+01:07.965 --> 01:14.280
+This person asks 10 questions in a month. Each time, the chance for a bad wait is 2 percent.
+
+01:14.480 --> 01:22.959
+0.98, ten times: 82 percent. So 18 percent of your best customers have a bad moment, each month.
+
+01:23.159 --> 01:27.326
+The people who come most often meet your slow cases most often.
+
+01:27.926 --> 01:33.727
+Why did Ben wait for one minute? Look at the slow runs, one by one. Not at the average.
+
+01:33.927 --> 01:38.907
+In both of them, one tool did not answer. And nobody had set a time limit.
+
+01:39.107 --> 01:44.303
+So the repair is not a faster model. It is a limit of 8 seconds for this tool.
+
+01:44.503 --> 01:51.387
+Now the 2 slow ones need 11 seconds. The average is 3.7. It looks almost the same.
+
+01:51.587 --> 01:57.023
+But p 99 goes from 60 to 11. That is the number that Ben can feel.
+
+01:57.623 --> 02:03.384
+There is a second clock: how long until the customer sees something? Make this less than a second.
+
+02:03.584 --> 02:07.517
+Your code can write it, without a model: I am looking at your order.
+
+02:07.717 --> 02:11.996
+In words of the customer. Not: calling tool get order v 2.
+
+02:12.596 --> 02:17.688
+And you can start before the question. Ben opens the chat. What will Ben ask?
+
+02:17.888 --> 02:24.050
+In 7 of 10 cases, it is about the last order. So load it now. It takes 2 seconds.
+
+02:24.250 --> 02:30.301
+When the question comes, the order is there already. But do this only for cheap, safe reading.
+
+02:30.901 --> 02:33.203
+In code. Sort the waiting times.
+
+02:33.403 --> 02:38.995
+Which place in the line? 95 percent of all, rounded up. Then look who stands there.
+
+02:39.195 --> 02:43.068
+Our 100 customers. The average says 4.7.
+
+02:43.268 --> 02:48.194
+And the line says 3, 10, and 60. Three numbers, and nobody can hide.
+
+02:48.794 --> 02:52.730
+Common mistakes. One: a report with only the average.
+
+02:52.930 --> 02:59.567
+Two: p 99 from 20 runs. With so few, it is only the slowest one. Collect more.
+
+02:59.767 --> 03:04.772
+Three: counting only the finished runs. Who gave up after a minute, waited too.
+
+03:05.372 --> 03:10.761
+Your turn. The average is good, but p 95 is very bad. What does this mean?
+
+03:10.961 --> 03:13.391
+Stop the video here, if you want to think.
+
+03:13.591 --> 03:18.866
+It is C. Most people are happy, but at least 5 of 100 wait very long.
+
+03:19.466 --> 03:24.482
+Remember. The average hides people. Look at p 95 and p 99.
+
+03:24.682 --> 03:28.271
+Read the slow runs one by one, and set time limits.
+
+03:28.471 --> 03:30.992
+And show a first sign in less than a second.

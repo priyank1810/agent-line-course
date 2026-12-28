@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00.800 --> 00:05.611
+Everybody has another name. Planner, critic, tree of thoughts. Which one do I take?
+
+00:05.811 --> 00:07.808
+Can I be all of them at the same time?
+
+00:08.008 --> 00:13.040
+Please not. Each design repairs one problem. And each one costs something.
+
+00:13.240 --> 00:16.600
+Today: five agent designs, side by side.
+
+00:17.200 --> 00:20.866
+Number one, you know it: the simple loop. Think, act, look.
+
+00:21.066 --> 00:25.817
+It is good for most jobs. Its weakness: it can lose the big picture.
+
+00:26.417 --> 00:30.881
+Number two: first plan, then work. One call writes a list of steps.
+
+00:31.081 --> 00:36.594
+Then a worker does each step, with a clean desk. And at the end, somebody puts it together.
+
+00:36.794 --> 00:41.591
+If a surprise comes, the plan must be changed. Do not forget this part.
+
+00:41.791 --> 00:44.205
+Good for long jobs with clear parts.
+
+00:44.805 --> 00:50.330
+Is it cheaper? Let us calculate, with six steps. The simple loop reads a growing pile.
+
+00:50.530 --> 00:56.083
+2 thousand, then 3, 4, 5, 6, 7. Together 27 thousand.
+
+00:56.283 --> 01:02.651
+The planner: 2 for the plan, six workers with 2 each, and 3 at the end. That is 17 thousand.
+
+01:02.851 --> 01:06.785
+But a worker does not know what the others saw. That is the price.
+
+01:07.385 --> 01:13.067
+Number three: try, check, and try again. Run the test. Red? Then write down why.
+
+01:13.267 --> 01:17.267
+And the next try starts with this note. This is called Reflexion.
+
+01:17.467 --> 01:23.964
+It needs a real check, like a test. If the agent only asks itself, am I good? it says yes.
+
+01:24.564 --> 01:28.767
+Number four: try several ways, and keep the best. Like in chess.
+
+01:28.967 --> 01:34.530
+Three ideas. Each one gets points. The best one goes on, with three new ideas.
+
+01:34.730 --> 01:40.691
+That is strong for puzzles. But three ideas on four levels are 12 tries, not 4.
+
+01:40.891 --> 01:46.407
+And in the real world, you cannot send a parcel three times, to see which way is best.
+
+01:47.007 --> 01:53.511
+Number five: a map with fixed roads. You draw the stops. The model chooses only at the crossings.
+
+01:53.711 --> 01:58.770
+From check the order, it can go to refund, or to ask a person. Nowhere else.
+
+01:58.970 --> 02:02.619
+Good for things that must be the same each time, like money.
+
+02:03.219 --> 02:07.353
+So how do you choose? Start with the loop. Then look at where it fails.
+
+02:07.553 --> 02:13.258
+It forgets half of the job? Plan. It makes mistakes that a test can find? Check again.
+
+02:13.458 --> 02:18.119
+It goes ways that are forbidden? A map. No problem? Then change nothing.
+
+02:18.719 --> 02:23.123
+The third design, in a few lines. Try it, with the notes from before.
+
+02:23.323 --> 02:25.132
+Check it with a real test.
+
+02:25.332 --> 02:30.261
+If it is wrong, write down the reason. And after three tries, call a person.
+
+02:30.861 --> 02:35.649
+Common mistakes. One: taking the most complicated design first.
+
+02:35.849 --> 02:38.287
+Two: a plan that nobody may change.
+
+02:38.487 --> 02:40.844
+Three: a check without a real test.
+
+02:41.444 --> 02:48.266
+Your turn. Your agent writes code, and there are tests. It often makes small mistakes. Which design helps?
+
+02:48.466 --> 02:50.897
+Stop the video here, if you want to think.
+
+02:51.097 --> 02:55.053
+It is B. Try, run the tests, and try again with the error.
+
+02:55.653 --> 02:57.847
+Remember. The simple loop first.
+
+02:58.047 --> 03:00.363
+Each design repairs one problem.
+
+03:00.563 --> 03:02.250
+And a check must be real.

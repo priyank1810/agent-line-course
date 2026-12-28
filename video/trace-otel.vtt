@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00.800 --> 00:05.717
+The new tool shows an empty page. It does not know the field "my nice tokens".
+
+00:05.917 --> 00:08.893
+I found the name myself. It is a very nice name.
+
+00:09.093 --> 00:13.223
+If each program uses its own names, no tool can read them all.
+
+00:13.423 --> 00:17.544
+Today: OpenTelemetry, a common language for traces.
+
+00:18.144 --> 00:24.790
+OpenTelemetry is an open standard, with free libraries. It is not a shop, and not a website.
+
+00:24.990 --> 00:30.014
+Your program sends its spans in this language. You choose who collects and shows them.
+
+00:30.214 --> 00:35.541
+And if you want another tool next year, you change the address. Not your whole program.
+
+00:35.741 --> 00:41.451
+In the middle, there is often a collector. It gathers the spans, and it can hide private parts.
+
+00:42.051 --> 00:48.970
+For generative AI, there are common names. The kind of step is an operation name, for example: chat.
+
+00:49.170 --> 00:55.297
+Which model did you ask? How many tokens went in, how many came out? There is one name for each.
+
+00:55.497 --> 01:01.854
+And for tools: the operation is called execute tool. And there is a field for the name of the tool.
+
+01:02.054 --> 01:07.989
+Why so exact? Because then each tool can add up your tokens, without extra work for you.
+
+01:08.589 --> 01:16.075
+But be careful. At the end of 2026, these AI names are still in development. They can change.
+
+01:16.275 --> 01:21.698
+So keep them in one place in your code. Then a change takes one minute, not one week.
+
+01:21.898 --> 01:28.319
+The full text of prompts and answers is optional. It is often private. So decide this yourself.
+
+01:28.919 --> 01:35.494
+Now the difficult part. Your agent calls a tool server on another computer. It waits for 3 seconds.
+
+01:35.694 --> 01:39.864
+The tool server has a trace, too. There you can see a slow database.
+
+01:40.064 --> 01:44.317
+But they are two separate trees. Nobody sees that they belong together.
+
+01:44.917 --> 01:50.480
+The answer is one small line, that travels with the request. It is called traceparent.
+
+01:50.680 --> 01:55.821
+It has four parts. A version. The number of the trace, with 32 signs.
+
+01:56.021 --> 02:02.366
+The number of the step that is calling, with 16 signs. And at the end: is this trace recorded?
+
+02:02.566 --> 02:07.209
+The other side reads this line, and hangs its own spans below that step.
+
+02:07.409 --> 02:13.809
+Now it is one tree. And you see it at once: 2.6 of the 3 seconds are the database.
+
+02:14.009 --> 02:19.000
+MCP, the standard for tools, also describes how to send this along.
+
+02:19.600 --> 02:23.519
+In code, it looks like this. You ask the library for a tracer.
+
+02:23.719 --> 02:27.182
+For each tool call, open a span, with the common name.
+
+02:27.382 --> 02:34.005
+Then write the fields. The first two are common names. The last one is your own, so it has your own prefix.
+
+02:34.205 --> 02:39.366
+And if the tool breaks? This library writes the error into the span, and closes it.
+
+02:39.566 --> 02:45.362
+For many model libraries, somebody has already written this. Look for it, before you write your own.
+
+02:45.962 --> 02:51.007
+Common mistakes. One: own names for things that already have a common name.
+
+02:51.207 --> 02:56.926
+Two: the line gets lost on the way, for example in a queue. Then the tree breaks into two.
+
+02:57.126 --> 03:03.296
+Three: the tool fails, but it returns the text "all fine". Then the span is green, and wrong.
+
+03:03.896 --> 03:08.860
+Your turn. The tool server shows its spans in a separate tree. What is missing?
+
+03:09.060 --> 03:11.490
+Stop the video here, if you want to think.
+
+03:11.690 --> 03:17.356
+It is C. The traceparent line. It tells the server which trace and which step is calling.
+
+03:17.956 --> 03:21.282
+Remember. OpenTelemetry is the common language.
+
+03:21.482 --> 03:25.509
+The names for AI can still change. Keep them in one place.
+
+03:25.709 --> 03:29.224
+And send traceparent along, so that it stays one tree.

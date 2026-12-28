@@ -1,0 +1,112 @@
+WEBVTT
+
+00:00.800 --> 00:06.253
+My new team of four agents solves 16 of 20 jobs. Alone, you solve 13!
+
+00:06.453 --> 00:11.036
+They get three times my money. For three times the money, I also think longer.
+
+00:11.236 --> 00:14.265
+That is a good point. This race was not fair.
+
+00:14.465 --> 00:16.653
+Today: is the team really better?
+
+00:17.253 --> 00:24.524
+The test has 20 real jobs from the shop. One agent solves 13. Each job costs 20 cents.
+
+00:24.724 --> 00:28.519
+The team solves 16. But each job costs 60 cents.
+
+00:28.719 --> 00:35.015
+So give the one agent 60 cents, too. It can think more, and check its own result with tools.
+
+00:35.215 --> 00:41.916
+Or it does each job three times, and a test picks the best one. That also costs three times more.
+
+00:42.116 --> 00:45.739
+Now it solves 17. The team has lost the race.
+
+00:46.339 --> 00:52.751
+Is 17 really better than 16? No. With only 20 jobs, one more is just luck.
+
+00:52.951 --> 00:58.308
+Run the same team again, and maybe it solves 14, or 18. That is normal.
+
+00:58.508 --> 01:03.316
+But this is an answer, too. They are about the same. Then take the simple one.
+
+01:03.516 --> 01:08.437
+You want to know it better? Then use more jobs, and run each one several times.
+
+01:09.037 --> 01:18.457
+Now the price of one solved job. The team: 20 times 60 cents is 12 dollars. For 16 jobs: 75 cents.
+
+01:18.657 --> 01:24.426
+One agent with the same money: 12 dollars for 17 jobs. 71 cents.
+
+01:24.626 --> 01:31.444
+And the cheap one? 4 dollars for 13 jobs. Only 31 cents. Maybe this is enough for you.
+
+01:31.644 --> 01:38.680
+Look at it like this: 8 dollars more, for 3 or 4 more jobs. That is 2 dollars or more for each one.
+
+01:39.280 --> 01:44.601
+And if the team wins? Then look inside. Write down three things for each worker.
+
+01:44.801 --> 01:50.817
+First, the tokens. The lead: 30 thousand. A: 40. B: 50. C: 60.
+
+01:51.017 --> 01:58.706
+Second, the time. A: ready after 2 minutes. B: after 3. C needs 9. And the lead waits for C.
+
+01:58.906 --> 02:05.016
+Third: how much of its work is in the final answer? A: 4 facts. B: 3. C: nothing.
+
+02:05.616 --> 02:12.588
+So C can go. 180 thousand tokens become 120. That is one third less.
+
+02:12.788 --> 02:16.503
+And the lead can go on after 3 minutes, not after 9.
+
+02:16.703 --> 02:22.427
+Then run the test again. Maybe C helps with some difficult jobs. The test will tell you.
+
+02:22.627 --> 02:27.743
+And run this race again when a new model comes. Maybe then, one agent is enough.
+
+02:28.343 --> 02:31.701
+The price of one solved job is one short line.
+
+02:31.901 --> 02:35.792
+For each worker: count its facts that are in the final answer.
+
+02:35.992 --> 02:39.564
+Is it zero, again and again? Then this worker can go.
+
+02:40.164 --> 02:47.128
+Common mistakes. One: the team runs against a weak agent, with an old model and a short prompt.
+
+02:47.329 --> 02:51.263
+Two: you only look at quality, and not at the price and the time.
+
+02:51.463 --> 02:54.696
+Three: a worker stays, because it was always there.
+
+02:55.296 --> 03:03.169
+Your turn. The team: 16 of 20, for 60 cents. One agent: 13, for 20 cents. What is missing?
+
+03:03.369 --> 03:05.799
+Stop the video here, if you want to think.
+
+03:05.999 --> 03:11.092
+It is C. One agent with 60 cents, too. Only then is the race fair.
+
+03:11.692 --> 03:14.853
+Remember. The same money for both, and then compare.
+
+03:15.053 --> 03:17.256
+Count the price for each solved job.
+
+03:17.456 --> 03:20.067
+And a worker that nobody uses can go.

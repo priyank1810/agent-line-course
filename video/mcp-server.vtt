@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00.800 --> 00:05.154
+Your tea shop server has 64 tools. Which one finds a parcel?
+
+00:05.354 --> 00:07.457
+One of them. I start with the letter A.
+
+00:07.657 --> 00:14.068
+Somebody turned every small part of the shop system into a tool. That was quick. And it works badly.
+
+00:14.268 --> 00:18.030
+Today: how to build a small server that a model can use well.
+
+00:18.630 --> 00:23.718
+A tool on a server has three parts. A name, a function, and a short text.
+
+00:23.918 --> 00:30.587
+The library reads the function. Order id is a text. So the model knows: I must give a text.
+
+00:30.787 --> 00:35.548
+This description of the input is called the schema. You do not write it by hand.
+
+00:35.748 --> 00:41.234
+The short text says what the tool is for. The model chooses with it. So write it with care.
+
+00:41.834 --> 00:47.135
+Now the most important rule. Build tools around jobs, not around the system.
+
+00:47.335 --> 00:54.902
+Meera asks: where is the parcel of order 8812? The old server needs 4 calls for this.
+
+00:55.102 --> 00:59.877
+Get the order. Get the customer. Get the parcel. Get the way of the parcel.
+
+01:00.077 --> 01:07.537
+Each call goes well 95 times in 100. All 4 together: only 81 times in 100.
+
+01:07.737 --> 01:14.134
+One tool, find order, does all this inside. In code. One call: 95 in 100.
+
+01:14.734 --> 01:19.668
+Rule two: keep the answers small. Meera asks for the orders of November.
+
+01:19.868 --> 01:25.915
+There are 200 orders, with 50 tokens each. 10 thousand tokens, for one question!
+
+01:26.115 --> 01:33.696
+Better: send the newest 10. 500 tokens. And one line more: 190 others, please give me a day.
+
+01:33.896 --> 01:38.851
+This last line is important. Without it, the model thinks that 10 is all.
+
+01:39.451 --> 01:43.927
+Rule three: say what is dangerous. A tool can carry small marks.
+
+01:44.127 --> 01:48.750
+Find order: it only reads. Cancel order: it destroys something.
+
+01:48.950 --> 01:54.671
+The app can use these marks. Reading goes through. For cancelling, it asks Meera first.
+
+01:54.871 --> 02:01.507
+But a mark is only a word on a box. A bad server can write reads only, and delete everything.
+
+02:01.707 --> 02:05.049
+So believe the marks only from a server that you trust.
+
+02:05.649 --> 02:11.241
+Rule four: useful errors. The model asks for order 88. What do you answer?
+
+02:11.441 --> 02:17.241
+Not: error 500. But: no order 88. Order numbers have 4 digits.
+
+02:17.441 --> 02:23.926
+And never send the inside of your program: file names, or passwords. Those go into your own log.
+
+02:24.526 --> 02:29.412
+Here is the whole server. First the name, and a mark: this tool only reads.
+
+02:29.612 --> 02:33.083
+Then the function. The text in the middle is for the model.
+
+02:33.283 --> 02:38.999
+No such order? Then say it, and say how a number looks. Else: the state and the date.
+
+02:39.199 --> 02:45.982
+And the last line starts the server. Without other words, it runs on your own computer, by stdio.
+
+02:46.582 --> 02:54.406
+Before you show it to a model, call the function yourself. With 8812, with 88, and with nothing.
+
+02:54.606 --> 03:01.467
+Then let a model try 20 real questions. Does it take the right tool? If not, repair the text first.
+
+03:01.667 --> 03:08.365
+And in older lessons, the class has the name FastMCP. That was version 1 of this library.
+
+03:08.965 --> 03:13.847
+Common mistakes. One: one tool for each address of the old system.
+
+03:14.047 --> 03:17.352
+Two: cutting a long list, and not telling anybody.
+
+03:17.552 --> 03:22.167
+Three: using a mark as a lock. The real check must be in the server.
+
+03:22.767 --> 03:28.156
+Your turn. You cut a list of 200 orders to 10. What else must the answer say?
+
+03:28.356 --> 03:30.786
+Stop the video here, if you want to think.
+
+03:30.986 --> 03:35.092
+It is A. That there are 190 more, and how to find them.
+
+03:35.692 --> 03:38.475
+Remember. Few tools, built around jobs.
+
+03:38.675 --> 03:41.169
+Small answers, and errors that help.
+
+03:41.369 --> 03:44.200
+Marks are information. They are not a lock.

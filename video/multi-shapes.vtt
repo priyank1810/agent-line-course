@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00.800 --> 00:04.677
+One helper was good. So now I have seven. They talk all day.
+
+00:04.877 --> 00:07.598
+We are a team! But nobody knows who decides.
+
+00:07.798 --> 00:12.269
+Good point. A team needs a shape: who speaks to whom, and who decides?
+
+00:12.469 --> 00:15.329
+Today: seven shapes for a team of agents.
+
+00:15.929 --> 00:21.304
+Shape one: a lead and workers. The lead cuts the goal into pieces, while it runs.
+
+00:21.504 --> 00:26.902
+Three workers look at three shops, at the same time. Then the lead joins the answers.
+
+00:27.102 --> 00:32.543
+Good for research. The danger: everything goes through the lead, and it can be too much.
+
+00:33.143 --> 00:39.230
+Shape two: the assembly line. One finds, one writes, one edits. Always in this order.
+
+00:39.430 --> 00:42.652
+The danger: an early mistake travels to the end.
+
+00:42.852 --> 00:49.738
+Let us calculate. Each of the three is right in 90 percent. All three together: only 73.
+
+00:50.338 --> 00:56.515
+Shape three: the hand over. Reception listens, and passes the customer to the billing agent.
+
+00:56.715 --> 01:01.408
+The new agent gets the whole conversation. Now it speaks to the customer.
+
+01:01.608 --> 01:07.503
+The danger: the customer goes round in circles. So allow two hand overs, then a person.
+
+01:08.103 --> 01:13.804
+Shape four: a debate. One is for the new machine, one is against. A third one decides.
+
+01:14.004 --> 01:19.538
+Good when both sides have real reasons. But a good speaker can win with a wrong answer.
+
+01:20.138 --> 01:26.014
+Shape five: several tries. Three agents do the same task, and nobody sees the others.
+
+01:26.214 --> 01:29.010
+Then a test picks the best one. Or they vote.
+
+01:29.210 --> 01:34.462
+Say each one is right in 80 percent. Then the vote is right in 90 percent.
+
+01:34.662 --> 01:40.353
+But only if they make different mistakes. The same mistake three times wins every vote.
+
+01:40.953 --> 01:47.249
+Shape six: a shared board. One list of tasks and facts. Everybody reads it and writes on it.
+
+01:47.449 --> 01:53.484
+Good for long work that changes on the way. The danger: two agents take the same task.
+
+01:54.084 --> 01:59.686
+Shape seven: levels. A director, managers, workers. So the leads have a lead, too.
+
+01:59.886 --> 02:03.753
+You need this rarely. At every level, some meaning is lost.
+
+02:04.353 --> 02:06.924
+How do you choose? Look at the work first.
+
+02:07.124 --> 02:12.388
+Many separate things to read: lead and workers. Fixed steps: a line.
+
+02:12.588 --> 02:18.117
+Different kinds of customers: hand over. A test can pick the winner: several tries.
+
+02:18.317 --> 02:22.149
+Start with the smallest shape that works. You can mix them later.
+
+02:22.749 --> 02:26.698
+Here is shape five in code. The same task, three times.
+
+02:26.898 --> 02:29.938
+Count the answers. Which one comes most often?
+
+02:30.138 --> 02:33.619
+At least two must agree. If not, a person looks at it.
+
+02:34.219 --> 02:38.687
+Common mistakes. One: a team where nobody decides at the end.
+
+02:38.888 --> 02:43.213
+Two: a hand over without a limit. The customer walks in circles.
+
+02:43.413 --> 02:46.287
+Three: levels of managers for a small job.
+
+02:46.887 --> 02:51.875
+Your turn. Twenty supplier pages, and each one can be read alone. Which shape?
+
+02:52.075 --> 02:54.505
+Stop the video here, if you want to think.
+
+02:54.705 --> 02:59.430
+It is B. A lead cuts the work, and the workers read at the same time.
+
+03:00.030 --> 03:03.313
+Remember. The shape says who speaks, and who decides.
+
+03:03.513 --> 03:05.593
+Every shape has its own danger.
+
+03:05.793 --> 03:07.811
+Look at the work, and start small.

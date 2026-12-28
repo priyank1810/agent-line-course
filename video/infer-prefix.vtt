@@ -1,0 +1,121 @@
+WEBVTT
+
+00:00.800 --> 00:04.706
+You read the same 20 pages of rules before every small question?
+
+00:04.906 --> 00:08.007
+Every time, from page one. And you pay every time.
+
+00:08.207 --> 00:12.617
+The same start, again and again. That is money and time for nothing.
+
+00:12.817 --> 00:16.490
+Today: prompt caching. Read once, use many times.
+
+00:17.090 --> 00:21.108
+You know the notes from part 2. The server makes them while it reads.
+
+00:21.308 --> 00:24.343
+Normally, it throws them away after the answer.
+
+00:24.543 --> 00:28.658
+But if the next request starts with the same words, the notes still fit.
+
+00:28.858 --> 00:32.730
+So keep them. The next request starts reading at the new part.
+
+00:33.330 --> 00:37.781
+The rule is strict. The start must be the same, token for token.
+
+00:37.981 --> 00:41.007
+Why? Each note depends on everything before it.
+
+00:41.207 --> 00:46.676
+Change one word in the middle. All notes after it are wrong. All before it are still good.
+
+00:47.276 --> 00:52.940
+So the order is important. Put first what never changes. The tools, and the rules.
+
+00:53.140 --> 00:57.660
+Then the documents. Then the talk so far. And last, the new question.
+
+00:58.260 --> 01:03.900
+What does it save? Here are example prices. Normal reading costs 100 percent.
+
+01:04.100 --> 01:10.103
+To write into the cache costs a bit more, 125. To read from it, only 10.
+
+01:10.303 --> 01:14.552
+Use it once, and you lose: 125, not 100.
+
+01:14.752 --> 01:18.917
+Use it twice, and you win: 135, not 200.
+
+01:19.517 --> 01:24.773
+Now an agent with 20 calls. The rules and tools have 10 thousand tokens.
+
+01:24.973 --> 01:28.362
+Without a cache, that is 200 thousand tokens.
+
+01:28.562 --> 01:36.370
+With a cache: one time writing, 19 times reading. That costs like 31500 tokens.
+
+01:36.570 --> 01:40.558
+More than six times cheaper. And the first word comes sooner, too.
+
+01:41.158 --> 01:46.083
+But the notes do not stay for ever. Often, they are deleted after some minutes.
+
+01:46.283 --> 01:52.176
+Each use starts the clock again, with many providers. An active agent keeps them alive.
+
+01:52.376 --> 01:56.215
+After a long lunch, the first call pays the full price again.
+
+01:56.815 --> 02:00.908
+What breaks the cache? The time of day at the top. New every minute.
+
+02:01.108 --> 02:04.259
+A list of tools that comes in another order each time.
+
+02:04.459 --> 02:09.052
+The name of the user before the rules. Now each user has an own start.
+
+02:09.252 --> 02:13.097
+Move all of these down, behind the part that never changes.
+
+02:13.697 --> 02:17.811
+Let us find such an enemy. Make a short fingerprint of the start.
+
+02:18.011 --> 02:21.264
+Do this for many requests, and collect the different ones.
+
+02:21.464 --> 02:26.396
+One fingerprint is perfect. 50 means: something at the top is moving.
+
+02:26.996 --> 02:33.622
+Common mistakes. One: never looking at the numbers. The answer tells you how much came from the cache.
+
+02:33.822 --> 02:38.846
+Two: cleaning up the old talk in each step. Then the start changes each time.
+
+02:39.046 --> 02:42.034
+Three: caching something that is used only once.
+
+02:42.634 --> 02:47.270
+Your turn. Nothing comes from the cache, ever. What is the likely reason?
+
+02:47.470 --> 02:49.901
+Stop the video here, if you want to think.
+
+02:50.101 --> 02:53.609
+It is B. Something near the top changes each time.
+
+02:54.209 --> 02:57.215
+Remember. The same start is read only once.
+
+02:57.415 --> 03:00.018
+Stable things first, new things last.
+
+03:00.218 --> 03:02.676
+And look at the cache numbers in each answer.

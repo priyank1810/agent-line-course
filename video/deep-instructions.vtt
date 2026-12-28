@@ -1,0 +1,97 @@
+WEBVTT
+
+00:00.800 --> 00:03.534
+Be helpful! Be accurate! Never make mistakes!
+
+00:03.734 --> 00:05.553
+Yes. But what do you want me to do?
+
+00:05.753 --> 00:10.493
+Shouting is not explaining. Let us write instructions like an engineer.
+
+00:11.093 --> 00:14.714
+First, who is speaking? The model hears several voices.
+
+00:14.914 --> 00:19.021
+You, the builder, give the main rules. The user asks for something.
+
+00:19.221 --> 00:24.447
+And documents and web pages are only information. They may never give orders.
+
+00:25.047 --> 00:28.788
+A good prompt has an order. Who reads the answer, and why.
+
+00:28.988 --> 00:32.521
+Then the task. Then the rules, each one with its reason.
+
+00:32.721 --> 00:37.762
+Then what to do when it is not sure. Then the documents, and the question at the end.
+
+00:38.362 --> 00:41.689
+Why give a reason? Look. No symbols, please.
+
+00:41.889 --> 00:45.354
+The model leaves out the star. But it still writes a table.
+
+00:45.554 --> 00:49.084
+Now with a reason: this will be read aloud, on the phone.
+
+00:49.284 --> 00:54.246
+Now it understands. No table, short sentences, and numbers as words.
+
+00:54.846 --> 01:00.821
+Examples are the strongest teachers. But they teach everything, also what you did not want.
+
+01:01.021 --> 01:04.413
+Three short examples? Then all answers will be short.
+
+01:04.613 --> 01:08.327
+So make them different from each other, and include a difficult one.
+
+01:08.927 --> 01:12.630
+Give an honest way out. If the form demands a phone number,
+
+01:12.830 --> 01:15.548
+and there is none, the model will invent one.
+
+01:15.748 --> 01:18.770
+Allow the word unknown, and it can tell the truth.
+
+01:19.370 --> 01:23.942
+One small trick. Let it write the reason first, and the decision after.
+
+01:24.142 --> 01:29.905
+The words come one by one. So the decision can use the reason. The other way, it cannot.
+
+01:30.505 --> 01:34.115
+For an agent, one prompt has to last for fifty steps.
+
+01:34.315 --> 01:37.821
+Tell it when to go on, when to ask, and how to check its work.
+
+01:38.021 --> 01:43.415
+Keep only what is always true. Put special knowledge in a skill, opened when needed.
+
+01:44.015 --> 01:47.121
+This new sentence makes it better. I am sure!
+
+01:47.321 --> 01:52.388
+Are you? Take twenty real messages. Score the old prompt. Then the new one.
+
+01:52.588 --> 01:57.334
+It repaired two, and broke five others. Without a test, you would never know.
+
+01:57.934 --> 02:03.864
+And prompts get old. New model, new habits. Rules for yesterday's problem can hurt today.
+
+02:04.064 --> 02:08.109
+So also try to remove lines. Often nothing gets worse.
+
+02:08.709 --> 02:12.100
+Remember. Explain the goal and the reason, do not shout.
+
+02:12.300 --> 02:14.170
+Let it say: I do not know.
+
+02:14.370 --> 02:17.231
+And test every change on real messages.

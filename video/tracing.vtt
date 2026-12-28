@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00.800 --> 00:02.387
+A customer is angry.
+
+00:02.587 --> 00:07.666
+Your robot said one hundred and thirty five dollars, for thirty paper cups!
+
+00:07.866 --> 00:10.493
+That should be thirteen fifty. What happened?
+
+00:10.693 --> 00:14.771
+The agent took many steps. The mistake is hiding in one of them.
+
+00:15.371 --> 00:18.519
+If nobody wrote anything down, you can only guess.
+
+00:18.719 --> 00:23.390
+But this agent keeps a record of every step. The record is called a trace.
+
+00:23.590 --> 00:25.696
+Each step in it is called a span.
+
+00:25.896 --> 00:30.406
+For each step you can see what went in, what came out, and how long it took.
+
+00:31.006 --> 00:34.938
+So now we are detectives. We start at the end, and walk back.
+
+00:35.138 --> 00:40.843
+Step five. The agent says one hundred and thirty five. Wrong. But where did it get that?
+
+00:41.043 --> 00:45.772
+Step four. The calculator. Four fifty times thirty. The sum is right.
+
+00:45.972 --> 00:50.874
+Step three. The agent decided to multiply by thirty. Hmm. Why?
+
+00:51.074 --> 00:55.233
+Step two. The price tool said: four fifty, for a pack of ten.
+
+00:55.833 --> 00:59.644
+A pack of ten! The agent read it as the price for one cup.
+
+00:59.844 --> 01:05.597
+So step three is the first step that went wrong. What went in was right. What came out was wrong.
+
+01:05.797 --> 01:10.208
+Steps four and five did nothing bad. They only passed the mistake on.
+
+01:10.808 --> 01:15.277
+Now we know where to fix it. Not the last step. Not the whole agent.
+
+01:15.477 --> 01:20.053
+The price tool can speak more clearly. One cup costs forty five cents.
+
+01:20.253 --> 01:22.821
+Thirty cups. Thirteen dollars and fifty cents.
+
+01:23.421 --> 01:28.254
+Some mistakes hide better. A tool fails, but says: everything is fine.
+
+01:28.454 --> 01:33.148
+Look at the time. This step took five seconds. The others took less than one.
+
+01:33.348 --> 01:37.728
+Strange numbers are good clues. A tool that fails must say so.
+
+01:38.328 --> 01:41.793
+We are not finished. Put this case in a box of tests.
+
+01:41.993 --> 01:46.496
+Each time you change something, run the box again. Several times.
+
+01:46.696 --> 01:49.690
+Then the same mistake cannot come back quietly.
+
+01:50.290 --> 01:55.471
+One warning. A trace remembers everything. Names, phone numbers, addresses.
+
+01:55.671 --> 01:58.777
+Hide the private parts, and do not keep it forever.
+
+01:59.377 --> 02:01.955
+Remember. A trace shows you every step.
+
+02:02.155 --> 02:05.484
+Look for the first step that went wrong, not the last one.
+
+02:05.684 --> 02:08.379
+And turn every real mistake into a test.

@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00.800 --> 00:06.486
+A model alone is only a brain in a jar. It can think, but it cannot do anything.
+
+00:06.686 --> 00:11.417
+The harness is everything around it. Its hands, its notebook, its seat belt.
+
+00:11.617 --> 00:16.435
+Let us build one, part by part, and see what happens when a part is missing.
+
+00:17.035 --> 00:22.340
+Part one is the loop. Ask the model, run the tool, give back the result. Again.
+
+00:22.540 --> 00:26.116
+But a loop must also know when to stop. When it is done,
+
+00:26.316 --> 00:30.042
+or out of steps, or out of money, or when it repeats itself.
+
+00:30.242 --> 00:33.284
+Count these in your code. A model can miscount.
+
+00:33.884 --> 00:38.858
+Part two builds the prompt, fresh for every call, but always in the same order.
+
+00:39.058 --> 00:44.355
+Stable things first. Changing things last. Then the cache works, and you pay less.
+
+00:44.955 --> 00:49.292
+Part three keeps the desk clean. After an hour, the paper is full.
+
+00:49.492 --> 00:52.904
+First, throw away old results that you can fetch again.
+
+00:53.104 --> 00:57.006
+Then write a summary, and go on. This is called compaction.
+
+00:57.206 --> 01:02.198
+Or start with an empty desk, and one good hand over note. That is a reset.
+
+01:02.798 --> 01:06.974
+Part four, permission. Reading is free. Deleting must ask.
+
+01:07.174 --> 01:12.974
+But do not ask about everything. After fifty questions, people click yes without reading.
+
+01:13.574 --> 01:17.285
+Part five, the sandbox. A closed room for risky work.
+
+01:17.485 --> 01:20.366
+Close the files, and also close the network.
+
+01:20.566 --> 01:24.907
+With only one of them closed, a secret can still walk out of the other door.
+
+01:25.507 --> 01:30.710
+Part six, recovery. The internet breaks for a moment. Wait, then try again.
+
+01:30.910 --> 01:35.709
+Wait one second, then two, then four. Do not knock like a mad person.
+
+01:35.909 --> 01:40.084
+But a wrong key stays wrong. Do not try that again. Report it.
+
+01:40.684 --> 01:43.707
+Can it build my whole new website, over three days?
+
+01:43.907 --> 01:48.928
+Yes, but no context lasts three days. So it works in shifts, like nurses.
+
+01:49.128 --> 01:53.190
+The first shift writes a list of all jobs, marked as not done.
+
+01:53.390 --> 01:57.912
+Every later shift reads the notes, does one job, tests it, and saves.
+
+01:58.112 --> 02:01.191
+One job at a time. Not everything at once.
+
+02:01.791 --> 02:03.853
+I made a website. It is wonderful!
+
+02:04.053 --> 02:08.467
+Agents like their own work too much. So give the checking to somebody else.
+
+02:08.667 --> 02:11.614
+The order button does nothing. Please repair it.
+
+02:11.814 --> 02:16.916
+A second agent with a clear list of rules, that really opens the page and clicks.
+
+02:17.516 --> 02:22.186
+Some things must happen every time. For that, do not ask. Use a hook.
+
+02:22.386 --> 02:27.969
+A hook is your own code. It runs at a fixed moment, for example before the word done.
+
+02:28.569 --> 02:33.192
+Last advice. Every part is a guess about what the model cannot do.
+
+02:33.392 --> 02:38.518
+Models get better. So take a part away, test, and keep only what still helps.
+
+02:38.718 --> 02:42.129
+But never take away limits, permissions and the sandbox.
+
+02:42.729 --> 02:46.717
+Remember. The harness makes a model useful, and keeps it safe.
+
+02:46.917 --> 02:50.466
+Save the state outside, so that the next shift can go on.
+
+02:50.666 --> 02:52.601
+And let something else check the work.

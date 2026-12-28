@@ -1,0 +1,127 @@
+WEBVTT
+
+00:00.800 --> 00:04.048
+Do I need RAG at all? My menu has two pages.
+
+00:04.248 --> 00:06.324
+For two pages? Just show them to me.
+
+00:06.524 --> 00:10.251
+A very good answer. RAG is not always the right tool.
+
+00:10.451 --> 00:15.085
+Last part: RAG, a long prompt, or fine-tuning. Which one, and when?
+
+00:15.685 --> 00:18.635
+There are three ways to teach a model about your shop.
+
+00:18.835 --> 00:22.820
+Long context: put the whole text in the prompt, every time.
+
+00:23.020 --> 00:27.020
+RAG: search first, and put only the best pieces in the prompt.
+
+00:27.220 --> 00:30.964
+Fine-tuning: train the model itself, with many examples.
+
+00:31.564 --> 00:36.379
+Start with the easiest. Two pages of menu? Put them in the prompt. Done.
+
+00:36.579 --> 00:39.577
+Nothing can be missed, and there is nothing to build.
+
+00:39.777 --> 00:43.228
+But what about 200 pages? Let us calculate.
+
+00:43.828 --> 00:52.347
+200 pages, with about 500 tokens each. That is 100,000 tokens for every question.
+
+00:52.547 --> 00:58.152
+With RAG, we send 8 pieces of 400 tokens. That is 3,200.
+
+00:58.352 --> 01:04.631
+Say one million tokens cost 4 dollars. Then it is 40 cents, against about 1 cent.
+
+01:04.831 --> 01:09.341
+For a thousand questions: 400 dollars, or 13 dollars.
+
+01:09.541 --> 01:14.646
+A prompt cache makes the long way much cheaper. So always calculate your own case.
+
+01:15.246 --> 01:21.025
+Now fine-tuning. Many people think: I train the model with my prices, and it knows them.
+
+01:21.225 --> 01:26.473
+But tomorrow, the price changes. And the model cannot show where a number comes from.
+
+01:26.673 --> 01:31.319
+Fine-tuning is good for how it speaks. The style, the format, the tone.
+
+01:31.519 --> 01:33.218
+Not for what is true today.
+
+01:33.818 --> 01:38.859
+Here they are, side by side. Facts that change: long context, or RAG.
+
+01:39.059 --> 01:41.588
+Thousands of documents: only RAG.
+
+01:41.788 --> 01:44.737
+Show the source: long context, or RAG.
+
+01:44.937 --> 01:47.073
+A special style: fine-tuning.
+
+01:47.673 --> 01:53.129
+Let us practise with three cases. A lawyer reads one contract of 30 pages.
+
+01:53.329 --> 01:56.956
+Long context. It fits, and every line can matter.
+
+01:57.156 --> 02:01.891
+A help desk with 10,000 articles that change each day.
+
+02:02.091 --> 02:05.693
+RAG. It is too much for a prompt, and it must be fresh.
+
+02:05.893 --> 02:09.757
+A company wants each reply in its own short, friendly form.
+
+02:09.957 --> 02:14.770
+Try a good prompt with examples first. If that is not enough, fine-tuning.
+
+02:15.370 --> 02:20.564
+And you can mix them. RAG finds the right contract, and the model reads all of it.
+
+02:20.764 --> 02:24.856
+Or a tuned model speaks in your style, and RAG brings the facts.
+
+02:25.456 --> 02:31.955
+So here is the plan for your own project. Step one: does everything fit in the prompt? Try that.
+
+02:32.155 --> 02:37.676
+Step two: if not, build simple RAG. Clean pieces, hybrid search, a reranker.
+
+02:37.876 --> 02:42.050
+Step three: measure with 50 questions, and find the weak part.
+
+02:42.251 --> 02:46.978
+Step four: only then add something special, like a graph or an agent.
+
+02:47.578 --> 02:53.239
+Your turn. Prices change each week, and customers want to see the source. What do you take?
+
+02:53.439 --> 02:55.870
+Stop the video here, if you want to think.
+
+02:56.070 --> 03:01.327
+It is A. RAG is fresh, and it can show the page. Fine-tuning can do neither.
+
+03:01.927 --> 03:05.094
+Remember. Small and stable: put it in the prompt.
+
+03:05.294 --> 03:08.654
+Big or changing: RAG. Style: fine-tuning.
+
+03:08.854 --> 03:14.959
+Now you know RAG in detail. Next, build it. The notes search project is waiting for you.

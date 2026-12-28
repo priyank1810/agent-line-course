@@ -1,0 +1,130 @@
+WEBVTT
+
+00:00.800 --> 00:04.857
+Your new helper gave a customer a refund of 900 dollars!
+
+00:05.057 --> 00:06.538
+He asked very nicely.
+
+00:06.738 --> 00:11.792
+The agent was polite, fast, and wrong. Nothing stood between it and the money.
+
+00:11.992 --> 00:16.369
+Today: guardrails. The checks around an agent, and how to choose them.
+
+00:16.969 --> 00:22.731
+A guardrail is a check outside the model. It can stop, repair or slow down a step.
+
+00:22.931 --> 00:29.484
+Why outside? A sentence in the prompt is only a request. The model can forget it, or be tricked.
+
+00:29.684 --> 00:33.691
+Code does not forget. It runs every time, in the same way.
+
+00:34.291 --> 00:39.896
+Do not start with tools. Start with one question. What is the worst thing that could happen?
+
+00:40.096 --> 00:43.327
+In Meera's shop: money goes to the wrong person.
+
+00:43.527 --> 00:46.014
+Private data of a customer gets out.
+
+00:46.214 --> 00:50.147
+The agent promises something false, and the shop must pay for it.
+
+00:50.347 --> 00:54.267
+Or it says something rude. Not nice, but the shop survives.
+
+00:54.867 --> 01:00.031
+Now give each harm two numbers, from 1 to 5. How bad is it, and how likely?
+
+01:00.231 --> 01:04.568
+Multiply them. Wrong refunds: 5 times 3 is 15.
+
+01:04.768 --> 01:13.355
+Private data: 5 times 2 is 10. False promises: 3 times 4 is 12. A rude tone: 2 times 2 is 4.
+
+01:13.555 --> 01:17.125
+So build the refund check first, and the tone check last.
+
+01:17.725 --> 01:22.013
+Where can a check stand? Follow one message. First, at the input.
+
+01:22.213 --> 01:25.488
+Then at the search, where pages from outside come in.
+
+01:25.688 --> 01:29.378
+Then before the action, when the agent wants to use a tool.
+
+01:29.578 --> 01:33.033
+Then at the output, before the customer reads the answer.
+
+01:33.233 --> 01:36.732
+And later, when a person reads a few of yesterday's chats.
+
+01:37.332 --> 01:41.939
+Now put each harm at the right place. Wrong refunds: before the action.
+
+01:42.139 --> 01:45.249
+Private data: at the input and at the output.
+
+01:45.449 --> 01:47.839
+False promises: at the output.
+
+01:48.039 --> 01:50.989
+Hidden orders inside a page: at the search.
+
+01:51.589 --> 01:56.290
+And who does the checking? Code is exact, and takes less than a millisecond.
+
+01:56.490 --> 02:01.609
+A small classifier knows many examples. It needs around 50 milliseconds.
+
+02:01.809 --> 02:05.926
+A big model understands your own rules, but needs a second or more.
+
+02:06.126 --> 02:09.226
+A person judges best, but it can take hours.
+
+02:09.426 --> 02:13.849
+The rule is simple. Use the cheapest one that can really do the job.
+
+02:14.449 --> 02:17.770
+In code, it is a short path with checks on both sides.
+
+02:17.970 --> 02:21.830
+Each input check can say no. Then the agent never starts.
+
+02:22.030 --> 02:26.082
+The agent runs with a gate. Every tool call must go through it.
+
+02:26.282 --> 02:30.159
+And each output check can repair the answer, before it goes out.
+
+02:30.759 --> 02:36.806
+Common mistakes. One: only a sentence in the prompt. Please do not give big refunds.
+
+02:37.006 --> 02:42.442
+Two: twenty checks on the first day. Nobody knows which one blocks the good customers.
+
+02:42.642 --> 02:48.069
+Three: checking the words, but not the actions. Words annoy. Actions cost money.
+
+02:48.669 --> 02:55.181
+Your turn. The agent can send emails. Your biggest fear is a wrong email. Where is the main check?
+
+02:55.381 --> 02:57.812
+Stop the video here, if you want to think.
+
+02:58.012 --> 03:03.423
+It is C. Right before the action. There you see the real receiver and the real text.
+
+03:04.023 --> 03:07.021
+Remember. Start from the harm, not from the tool.
+
+03:07.221 --> 03:09.259
+Put the check where the harm happens.
+
+03:09.459 --> 03:12.291
+And use the cheapest check that can do the job.

@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00.800 --> 00:05.332
+Meera's agent has a lot of tools now. And it often takes the wrong one.
+
+00:05.532 --> 00:09.383
+Search orders, find orders, get orders, list orders. Which one?
+
+00:09.584 --> 00:13.683
+The tools are the problem, not the agent. Let us make good ones.
+
+00:14.283 --> 00:19.677
+First, what happens in one call? The model does not run anything. It only asks.
+
+00:19.877 --> 00:24.097
+Your code checks the request, runs it, and sends the result back.
+
+00:24.297 --> 00:29.328
+If it asks for three things, send back three results. Forget one, and it breaks.
+
+00:29.928 --> 00:34.596
+Rule one. Build a tool for a whole job, not for every small button.
+
+00:34.796 --> 00:39.742
+To book a table, the agent needs three calls. With a better tool, only one.
+
+00:40.342 --> 00:45.657
+Rule two. Write the description for a new worker. What does it do? When do I use it?
+
+00:45.857 --> 00:49.662
+And when not? This last part is what most people forget.
+
+00:50.262 --> 00:53.267
+Rule three. Send back little, and make it clear.
+
+00:53.467 --> 00:58.538
+Not three hundred lines. Twenty, and a note: there are more, please add a date.
+
+00:59.138 --> 01:03.700
+Rule four. An error is a teacher. Error four hundred teaches nothing.
+
+01:03.900 --> 01:08.351
+Say what was wrong, and how to repair it. Then the agent can help itself.
+
+01:08.551 --> 01:11.534
+And always say if something was already changed.
+
+01:12.134 --> 01:14.409
+But I really need two hundred tools!
+
+01:14.609 --> 01:19.351
+Then do not put all of them on the table. That costs money, and confuses.
+
+01:19.551 --> 01:24.651
+Give it one tool, to search for tools. It opens the drawer only when it needs it.
+
+01:25.251 --> 01:31.139
+Now the dangerous part. The agent pays, but the answer gets lost. So it pays again.
+
+01:31.339 --> 01:36.324
+Give every payment its own number. Same number again? Then nothing new happens.
+
+01:36.924 --> 01:40.880
+The tool must act with the rights of the customer, not of the boss.
+
+01:41.080 --> 01:45.841
+And do not trust the values. A nice form can still hold a dangerous thing.
+
+01:46.441 --> 01:51.281
+Some programs have no door for agents. Then it can use the screen, like you.
+
+01:51.481 --> 01:56.199
+Look, click, look again. It works, but it is slow, and it can click the wrong thing.
+
+01:56.399 --> 02:00.526
+So use it last, on a separate computer, and let a person confirm.
+
+02:01.126 --> 02:05.004
+Remember. Few tools, with clear names, and when not to use them.
+
+02:05.204 --> 02:06.593
+Errors that teach.
+
+02:06.793 --> 02:08.494
+And safe to run twice.

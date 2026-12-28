@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00.800 --> 00:05.217
+I have 50 tools for you. All my favourite programs! Is that not great?
+
+00:05.417 --> 00:08.874
+Great. I am reading the list. Please wait. What was the question?
+
+00:09.074 --> 00:13.134
+More tools can make an agent weaker. And much more expensive.
+
+00:13.334 --> 00:15.502
+Today: what to do with many tools.
+
+00:16.102 --> 00:21.732
+Let us count. One tool with its fields and descriptions: say 500 tokens.
+
+00:21.932 --> 00:27.254
+50 tools: 25000 tokens. Before the first word of the customer.
+
+00:27.454 --> 00:32.325
+And the list is read in every round. 20 rounds: half a million tokens.
+
+00:32.525 --> 00:37.941
+And the choice gets harder. The more tools look alike, the more often it takes the wrong one.
+
+00:38.541 --> 00:43.805
+First idea: clean up. Look at your logs. Which tools were used in the last month?
+
+00:44.005 --> 00:49.435
+Often 10 tools do almost all the work. 30 were not used at all. Take them out.
+
+00:49.635 --> 00:52.403
+And the ones that look alike? Put them together.
+
+00:53.003 --> 00:58.704
+Second idea: tool search. The agent sees only one small tool: find me a tool.
+
+00:58.904 --> 01:03.843
+It searches for: refund. And it gets the full text of the 3 best ones.
+
+01:04.043 --> 01:12.197
+300 tokens for the search tool, plus 3 times 500. 1800, not 25000.
+
+01:12.397 --> 01:19.123
+In 20 rounds: 36 thousand, not 500 thousand. That is 93 percent less.
+
+01:19.323 --> 01:25.274
+The price: one more step at the start. And if the description is bad, it does not find the tool.
+
+01:25.874 --> 01:31.250
+Third idea: let it write a small program. Question: how much did we sell in May?
+
+01:31.450 --> 01:39.273
+With normal calls: 100 orders, 200 tokens each. 20000 tokens go over the desk of the model.
+
+01:39.473 --> 01:43.714
+And then it must add 100 numbers in its head. No good idea.
+
+01:43.914 --> 01:50.326
+As a program: it gets the orders, adds them, and prints one line. Only this line comes back.
+
+01:50.526 --> 01:56.070
+But a program from a model needs a closed room, a sandbox. That is more work for you.
+
+01:56.670 --> 02:03.550
+Fourth idea: helpers. One agent for bills, with 5 tools. One for parcels, with 5 others.
+
+02:03.750 --> 02:08.789
+The main agent only decides who gets the job. Each one has a short list.
+
+02:09.389 --> 02:14.403
+Now a trap. You want to be clever, and change the tool list in the middle of the talk.
+
+02:14.603 --> 02:20.546
+The list stands at the very start of the prompt. So the cache breaks, and all is read at full price.
+
+02:20.746 --> 02:26.417
+Better: keep the start as it is. Load new tools at the end, if your provider can do this.
+
+02:27.017 --> 02:31.030
+Tool search in code. Each tool has a name and a description.
+
+02:31.230 --> 02:34.861
+How many words of the question are in there? That is the score.
+
+02:35.061 --> 02:38.307
+The best three, but only if at least one word fits.
+
+02:38.507 --> 02:43.229
+Real systems also search by meaning. But the idea is the same.
+
+02:43.829 --> 02:48.743
+Common mistakes. One: all tools, for every agent, just in case.
+
+02:48.943 --> 02:53.616
+Two: 50 tools with the same kind of name, and nobody looks at the logs.
+
+02:53.816 --> 02:57.516
+Three: a new tool list in every round. Goodbye, cache.
+
+02:58.116 --> 03:01.765
+Your turn. You have 200 tools. What is a good way?
+
+03:01.965 --> 03:04.395
+Stop the video here, if you want to think.
+
+03:04.595 --> 03:08.835
+It is A. One tool to search, and it loads only what it needs.
+
+03:09.435 --> 03:12.262
+Remember. First clean up: less is better.
+
+03:12.462 --> 03:14.706
+Then let it search, and load a few.
+
+03:14.906 --> 03:17.954
+And big amounts of data belong in a program.

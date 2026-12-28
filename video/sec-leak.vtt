@@ -1,0 +1,127 @@
+WEBVTT
+
+00:00.800 --> 00:04.412
+You have no mail tool. So how did my recipe get out?
+
+00:04.612 --> 00:07.701
+I only looked at a picture. It had a very long address.
+
+00:07.901 --> 00:11.883
+No mail, no sending. And still, the secret is outside.
+
+00:12.083 --> 00:14.796
+Today: the exits that nobody thinks of.
+
+00:15.396 --> 00:20.245
+When you open an address on the web, you get something. But you also send something.
+
+00:20.445 --> 00:25.231
+You send the address itself. The other computer reads it, and writes it down.
+
+00:25.431 --> 00:29.454
+It is like a postcard. Everybody who carries it can read it.
+
+00:29.654 --> 00:34.356
+So every request to a stranger is also a small letter to this stranger.
+
+00:34.956 --> 00:41.002
+The best known exit: the answer contains a picture. And the secret is inside its address.
+
+00:41.202 --> 00:45.029
+The app loads the picture by itself. Nobody has to click.
+
+00:45.229 --> 00:51.387
+Guardrails, part 6, takes such links out of an answer. But the answer is only one exit.
+
+00:51.987 --> 00:57.666
+Here are the others. The agent opens a web page. The secret can be in this address, too.
+
+00:57.866 --> 01:01.502
+It searches the web. The secret can be in the search words.
+
+01:01.702 --> 01:07.292
+It only asks where a computer is. Even this question travels, with the name inside.
+
+01:07.492 --> 01:12.973
+Or it writes in a public place. A comment, a commit, a log that others can read.
+
+01:13.573 --> 01:18.815
+Is this hole not too small? Let us count. Meera has 300 customers.
+
+01:19.015 --> 01:24.144
+A name and an email have about 40 characters. So the list has 12 thousand.
+
+01:24.344 --> 01:29.327
+One address can carry 2000. That makes 6 pictures for the whole list.
+
+01:29.527 --> 01:35.643
+And a password has 20 characters. One request is enough. So even a small hole is a hole.
+
+01:36.243 --> 01:42.286
+Can we look for secrets in the text, and stop them? Not well. A thief can write them backwards.
+
+01:42.486 --> 01:47.752
+So do not check the words. Check the address. Let all traffic go through one guard.
+
+01:47.952 --> 01:53.806
+The guard stands outside the agent. It has a short list of places. All others are closed.
+
+01:54.006 --> 02:00.424
+And the page where the user reads needs such a list, too. In a browser, it is a security policy.
+
+02:01.024 --> 02:07.358
+Now a detail with big effects. Is shop dot example in the address? This question is too weak.
+
+02:07.558 --> 02:12.675
+Look here. The name of the shop is inside. But this address belongs to the thief.
+
+02:12.875 --> 02:16.429
+Read a name from the right. The last part says who owns it.
+
+02:17.029 --> 02:22.348
+And one more trap. A big platform for files is on your list, because you use it.
+
+02:22.548 --> 02:27.511
+But a thief can have an account there, too. So your allowed place is also an exit.
+
+02:27.711 --> 02:32.293
+So allow only your own folder. And only reading, if reading is enough.
+
+02:32.893 --> 02:35.780
+The guard in code. First, the short list.
+
+02:35.980 --> 02:40.167
+Take the address apart. Only the safe form, and only reading.
+
+02:40.367 --> 02:43.192
+Then compare the whole name. Not a part of it.
+
+02:43.392 --> 02:48.295
+The first address may go. The second one looks similar, but it stays inside.
+
+02:48.895 --> 02:54.002
+Common mistakes. One: it has no tool for sending, so nothing can leave.
+
+02:54.202 --> 02:58.535
+Two: searching for your name in the address, and not comparing all of it.
+
+02:58.735 --> 03:03.966
+Three: a list with 500 places. Nobody knows any more who owns them.
+
+03:04.566 --> 03:08.525
+Your turn. Three addresses. Which one belongs to Meera's shop?
+
+03:08.725 --> 03:11.155
+Stop the video here, if you want to think.
+
+03:11.355 --> 03:17.179
+It is A. Read from the right: there is shop dot example. The other two belong to the thief.
+
+03:17.779 --> 03:20.583
+Remember. Every request is also a letter.
+
+03:20.783 --> 03:24.099
+Do not search for secrets. Control the address.
+
+03:24.299 --> 03:26.972
+And compare the whole name, from the right side.

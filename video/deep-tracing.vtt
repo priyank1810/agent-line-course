@@ -1,0 +1,97 @@
+WEBVTT
+
+00:00.800 --> 00:05.668
+The agent worked perfectly on Monday. On Friday, customers complain.
+
+00:05.868 --> 00:07.614
+But I changed nothing!
+
+00:07.814 --> 00:10.639
+Did you really? And did anyone write it down?
+
+00:11.239 --> 00:15.651
+There are three ways to look into a system. A log tells one event.
+
+00:15.851 --> 00:19.851
+A metric is a number over time. You see that something is wrong.
+
+00:20.051 --> 00:24.762
+A trace follows one single question through all the steps. You see why.
+
+00:25.362 --> 00:30.129
+A trace is a tree. The whole run is at the top. Below it, every step.
+
+00:30.329 --> 00:35.095
+The model calls, the searches, the tools, and the helpers with their own steps.
+
+00:35.695 --> 00:40.005
+What should you write down? What went in, what came out, how long, how much.
+
+00:40.205 --> 00:45.659
+And the one that everybody forgets: the versions. Which prompt, which model, which tools?
+
+00:45.859 --> 00:50.781
+Look. On Wednesday, somebody changed the prompt. There is your Friday problem.
+
+00:51.381 --> 00:56.811
+Now a trick that saves hours. You found the bad step. Do not run everything again.
+
+00:57.011 --> 01:00.542
+Freeze it. Take exactly what the model saw at that moment,
+
+01:00.742 --> 01:04.555
+and run only this step, twenty times. That takes seconds.
+
+01:04.754 --> 01:09.254
+Change one thing. Run it twenty times again. Now you know if it helps.
+
+01:09.854 --> 01:14.087
+But what should you change? Ask in this order. Was the fact there at all?
+
+01:14.287 --> 01:19.128
+If not, repair the search. Was it easy to see? Was the instruction clear?
+
+01:19.328 --> 01:23.028
+Was the right tool there? Only then think about a bigger model.
+
+01:23.628 --> 01:27.314
+One mistake is a story. A hundred mistakes are a map.
+
+01:27.514 --> 01:31.735
+Read bad traces, and write the first problem of each one on a note.
+
+01:31.935 --> 01:36.597
+Put the notes into groups, and count. Two or three groups are most of the pain.
+
+01:36.797 --> 01:38.736
+Repair the biggest one first.
+
+01:39.336 --> 01:44.255
+In real life, let the computer watch. More steps than usual? Maybe a loop.
+
+01:44.455 --> 01:47.783
+The cost jumps up? The cache is probably broken.
+
+01:47.983 --> 01:53.082
+And if a guard suddenly blocks nothing at all, do not be happy. It may be broken.
+
+01:53.682 --> 01:58.563
+Sometimes nobody changed anything, and it still gets worse. This is drift.
+
+01:58.763 --> 02:04.943
+Customers ask new things. Documents get old. So run a small, fixed test every morning.
+
+02:05.543 --> 02:08.779
+And be careful. Traces are full of private things.
+
+02:08.979 --> 02:12.737
+Hide names before you save them, and delete old traces.
+
+02:13.337 --> 02:15.530
+Remember. Write down the versions.
+
+02:15.730 --> 02:18.627
+Freeze the bad step, and run it many times.
+
+02:18.827 --> 02:21.347
+Count the groups, and repair the biggest one.

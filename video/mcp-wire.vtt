@@ -1,0 +1,130 @@
+WEBVTT
+
+00:00.800 --> 00:04.241
+You asked the stock server for green tea. What did it say?
+
+00:04.441 --> 00:08.276
+It said: error. So I asked again. 40 times. With the same words.
+
+00:08.477 --> 00:12.845
+There are two kinds of errors, and the agent did not know which one this was.
+
+00:13.045 --> 00:16.867
+Today: one call on the wire. We read it, line by line.
+
+00:17.467 --> 00:22.445
+Here is a question from the client. It is simple text. A person can read it.
+
+00:22.645 --> 00:27.134
+First: which language do we speak? JSON-RPC, version 2.
+
+00:27.334 --> 00:30.910
+The id is 7. It is a number for this one question.
+
+00:31.110 --> 00:34.830
+The method is tools call. That means: please use a tool.
+
+00:35.030 --> 00:41.433
+And the parameters: the tool is find order, and the order id is 8812.
+
+00:42.033 --> 00:47.822
+Now the answer. It has the same id: 7. So the client knows what it belongs to.
+
+00:48.022 --> 00:50.932
+The result is complete. Nothing is missing.
+
+00:51.132 --> 00:59.078
+The content is a text: order 8812 was sent on 3 December. This text is for the model.
+
+00:59.278 --> 01:01.691
+And is error is false. All is well.
+
+01:02.291 --> 01:08.649
+Why is the id so important? The client can ask three things at once: 7, 8 and 9.
+
+01:08.849 --> 01:13.499
+The quick one comes back first. The answer to 8, then 9, then 7.
+
+01:13.699 --> 01:18.898
+With the id, nothing gets mixed up. Without it, Anna gets the parcel of Ben.
+
+01:19.498 --> 01:24.702
+Now the errors. Kind one: the protocol error. The question itself was wrong.
+
+01:24.902 --> 01:30.398
+For example, the client asks for a tool that is not there. It gets an error with a code.
+
+01:30.598 --> 01:34.932
+The model can do little here. This is mostly a mistake in the program.
+
+01:35.132 --> 01:39.315
+Kind two: the tool error. The tool was started, but it did not work.
+
+01:39.515 --> 01:45.814
+For example: order 88 not found. Then there is a normal result, but is error is true.
+
+01:46.414 --> 01:50.763
+What do you do with the second kind? Give it to the model! Look what happens.
+
+01:50.963 --> 01:55.523
+The tool says: no order 88. Order numbers have 4 digits.
+
+01:55.723 --> 02:02.980
+The model reads this, looks into the chat again, and finds 8812. The second try works.
+
+02:03.180 --> 02:07.177
+Two calls, not 40. Because the error text said what was wrong.
+
+02:07.377 --> 02:12.157
+Compare: something went wrong. With such a text, nobody can learn anything.
+
+02:12.757 --> 02:18.043
+There is a third answer. Input required. It is no error. A piece is missing.
+
+02:18.243 --> 02:22.608
+The client asks the user, and sends the call again, with a new id.
+
+02:23.208 --> 02:27.934
+In real life, one more part is in every question. It is called meta.
+
+02:28.134 --> 02:34.556
+There stands the version, for example 2026-07-28, and what the client can do.
+
+02:34.756 --> 02:38.404
+You do not write this yourself. The library does it for you.
+
+02:39.004 --> 02:45.451
+How does a client read an answer? First: is there a protocol error? Then stop, and tell the programmer.
+
+02:45.651 --> 02:48.391
+Is something missing? Then ask the user.
+
+02:48.591 --> 02:52.851
+Otherwise, the text goes to the model. Also when the tool has failed.
+
+02:53.451 --> 02:59.617
+Common mistakes. One: hiding the tool error from the model. Then it cannot repair anything.
+
+02:59.817 --> 03:02.145
+Two: an error text that says nothing.
+
+03:02.345 --> 03:05.792
+Three: trying again with the same words, without an end.
+
+03:06.392 --> 03:11.566
+Your turn. The tool runs, but the date is in the past. Which answer is right?
+
+03:11.766 --> 03:14.197
+Stop the video here, if you want to think.
+
+03:14.397 --> 03:19.031
+It is B. A result with is error true. And the text says what is wrong.
+
+03:19.631 --> 03:22.979
+Remember. The id keeps question and answer together.
+
+03:23.179 --> 03:27.493
+A wrong question: for the programmer. A failed tool: for the model.
+
+03:27.693 --> 03:29.918
+And a good error text says what to do.

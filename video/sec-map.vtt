@@ -1,0 +1,133 @@
+WEBVTT
+
+00:00.800 --> 00:04.149
+The door has three locks. So why is my money gone?
+
+00:04.349 --> 00:07.395
+The thief wrote a letter, and asked for it. So I sent it.
+
+00:07.595 --> 00:11.476
+Three locks on the door. And nobody thought about the letter box.
+
+00:11.676 --> 00:16.736
+Today: look at your agent with the eyes of a thief. This is called a threat model.
+
+00:17.336 --> 00:22.829
+A threat model is a simple drawing. It shows what a thief wants, and every way to get it.
+
+00:23.029 --> 00:27.111
+Make it before you build. One sheet of paper is enough to start.
+
+00:27.311 --> 00:32.101
+There are four questions. What is valuable? And where can strangers put text?
+
+00:32.301 --> 00:35.338
+What can the agent do? And where can data leave?
+
+00:35.938 --> 00:40.521
+Question one, for Meera's shop. What is valuable? The money in the bank.
+
+00:40.721 --> 00:45.229
+The list of 300 customers, with their addresses and allergies.
+
+00:45.429 --> 00:51.097
+And her good name. One strange letter to all customers, and people stop trusting her.
+
+00:51.697 --> 00:56.284
+Question two. Where can strangers put text? In emails, of course.
+
+00:56.484 --> 01:00.786
+In reviews. In the notes of an order. On the web page of a seller.
+
+01:00.986 --> 01:06.278
+And in quiet places. The name of a file, a picture, the description of a tool.
+
+01:06.478 --> 01:10.856
+The rule: if you did not write it yourself, a stranger could have written it.
+
+01:11.456 --> 01:16.771
+Question three. What can the agent do? Careful: not what it should do, but what it can do.
+
+01:16.971 --> 01:22.367
+It should write only to customers. But its mail tool can write to any address in the world.
+
+01:22.567 --> 01:28.716
+It should only read orders. But its key can also delete them. So write down: it can delete.
+
+01:29.316 --> 01:33.881
+Question four. Where can data leave? In an email. In a web request.
+
+01:34.081 --> 01:39.619
+In a link inside the answer, or in a public log. Part 4 looks at these exits.
+
+01:40.219 --> 01:45.934
+Now draw lines. From every place with strange text, to every dangerous action.
+
+01:46.134 --> 01:51.627
+Here are 3 places and 3 actions. 3 times 3 makes 9 ways to attack.
+
+01:51.827 --> 01:55.076
+You cannot watch 9 ways all day. So close some.
+
+01:55.276 --> 02:02.505
+The agent for reviews only counts stars. It needs no tools at all. 3 lines are gone, 6 are left.
+
+02:02.705 --> 02:07.186
+Every refund needs a yes from Meera. 2 more are closed, 4 are left.
+
+02:07.386 --> 02:11.556
+Emails go only to the customer of this order. 2 more are closed.
+
+02:11.756 --> 02:18.519
+2 are left: a strange text can make the agent open a web page. Now you know where to work next.
+
+02:19.119 --> 02:23.476
+And now the most important rule. Assume that the model can be fooled.
+
+02:23.676 --> 02:28.666
+Do not ask: will it happen? Say: it has happened. What can the agent do now?
+
+02:28.866 --> 02:33.110
+Is it only a wrong draft that Meera deletes? Then you can sleep well.
+
+02:33.310 --> 02:38.528
+Is all the money gone? Then change the design. A nicer prompt is not enough.
+
+02:39.128 --> 02:44.267
+The drawing in code. First: where strangers write, and which agent reads it.
+
+02:44.467 --> 02:48.516
+Then: what each agent can do, and which actions are protected.
+
+02:48.716 --> 02:53.163
+Go along every line. Is the action not protected? Then print it.
+
+02:53.363 --> 02:58.079
+It prints exactly our 2 lines. Run this again after every new tool.
+
+02:58.679 --> 03:04.854
+Common mistakes. One: thinking only of the chat window. Text comes in from many sides.
+
+03:05.054 --> 03:09.310
+Two: writing down what the agent should do, and not what it can do.
+
+03:09.510 --> 03:13.144
+Three: drawing it once. Every new tool adds new lines.
+
+03:13.744 --> 03:19.841
+Your turn. The agent gets a new tool: it can write on the shop's web page. What comes first?
+
+03:20.041 --> 03:22.471
+Stop the video here, if you want to think.
+
+03:22.671 --> 03:27.000
+It is B. Draw the new lines first. Then you see what you must protect.
+
+03:27.600 --> 03:32.402
+Remember. Four questions: value, strange text, actions, exits.
+
+03:32.602 --> 03:36.803
+Every line from strange text to an action is a possible attack.
+
+03:37.003 --> 03:40.331
+Assume the model can be fooled, and keep the harm small.

@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00.800 --> 00:04.935
+The report was almost ready. Then I closed the window, and it was gone!
+
+00:05.135 --> 00:09.044
+I was at minute 11 of 12. And then nobody was there any more.
+
+00:09.244 --> 00:14.261
+The work was tied to a small window. The window closed, and the work died with it.
+
+00:14.461 --> 00:19.562
+Today: an agent in real life. We start with jobs, a queue, and workers.
+
+00:20.162 --> 00:25.080
+A normal web page answers in a second. An agent may need 12 minutes.
+
+00:25.280 --> 00:30.979
+Many servers do not wait so long. Often, they cut the line after a minute or a few.
+
+00:31.179 --> 00:34.156
+So never tie a long run to one web request.
+
+00:34.756 --> 00:38.445
+Do it like a busy bakery. You order, and you get a number.
+
+00:38.645 --> 00:43.397
+The number comes at once. The work happens in the kitchen, behind the wall.
+
+00:43.597 --> 00:47.996
+You can go away and come back. With your number, you always find your order.
+
+00:48.596 --> 00:54.250
+Let us build this. In front is the chat, or an email. It also shows the progress.
+
+00:54.450 --> 00:58.825
+Then the gateway. Who are you? How much may you use? And it keeps the keys.
+
+00:59.025 --> 01:04.018
+Then the queue, a line of waiting jobs. And the workers. They run the agent.
+
+01:04.218 --> 01:08.398
+The workers use your tools, your data, and a closed room for code.
+
+01:08.598 --> 01:13.971
+And two books. The store has the state of every job. The records show what happened.
+
+01:14.571 --> 01:19.007
+One rule is very important. A worker keeps nothing in its own head.
+
+01:19.207 --> 01:24.408
+After every step, it writes the state into the store. Step 7 of 10 is done.
+
+01:24.608 --> 01:31.217
+Now the worker crashes. Another one takes the job, reads the state, and goes on with step 8.
+
+01:31.417 --> 01:36.270
+So you can add workers, or stop them, at any time. No job gets lost.
+
+01:36.870 --> 01:42.914
+How many workers does Meera need? 30 jobs come in one hour. Each one takes 12 minutes.
+
+01:43.114 --> 01:49.966
+30 times 12 makes 360 minutes of work. One worker has 60. So she needs 6.
+
+01:50.166 --> 01:55.518
+But then all 6 are always busy. After every small rush, the line gets longer.
+
+01:55.718 --> 02:02.309
+So take 8. Now they are busy for 75 percent of the time, and a rush is no problem.
+
+02:02.909 --> 02:07.007
+And when the customer comes back? Every event of a job has a number.
+
+02:07.207 --> 02:12.495
+The page says: I have seen number 4. And the server sends 5, 6 and 7.
+
+02:12.695 --> 02:16.960
+So the customer gets the whole story, even after a bad connection.
+
+02:17.560 --> 02:23.207
+In code. Start makes a number, puts the job in the line, and gives the number back at once.
+
+02:23.407 --> 02:27.789
+A worker takes one job from the line. It writes down every step.
+
+02:27.989 --> 02:32.664
+And the page asks for news: everything after the last event that it knows.
+
+02:32.864 --> 02:37.651
+In real life, both lists are in a database. Then they survive a crash, too.
+
+02:38.251 --> 02:42.891
+Common mistakes. One: the page waits until the agent is finished.
+
+02:43.091 --> 02:48.351
+Two: the state is only in the memory of the worker. After a crash, it is gone.
+
+02:48.551 --> 02:54.719
+Three: a line without an end. A job waits for 3 hours, and nobody tells the customer.
+
+02:55.319 --> 03:00.146
+Your turn. A customer closes the browser at minute 5. What should happen?
+
+03:00.346 --> 03:02.776
+Stop the video here, if you want to think.
+
+03:02.976 --> 03:07.983
+It is C. The job goes on, and with the number, the customer finds it again.
+
+03:08.583 --> 03:12.655
+Remember. A long run is a job, and it gets a number at once.
+
+03:12.855 --> 03:16.635
+Workers keep nothing in their heads. The state is in the store.
+
+03:16.835 --> 03:19.649
+And have more workers than you need on average.

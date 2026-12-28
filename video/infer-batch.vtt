@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00.800 --> 00:05.510
+Four guests are at the table. Three are finished. Why does nobody new sit down?
+
+00:05.710 --> 00:08.891
+The rule says: all start together, and all leave together.
+
+00:09.091 --> 00:13.613
+Three empty chairs, and a long line at the door. That is a slow server.
+
+00:13.814 --> 00:17.182
+Today: batching. How many people share one machine.
+
+00:17.782 --> 00:22.194
+Remember: for each token, the chip reads the whole model from memory.
+
+00:22.394 --> 00:25.721
+For one guest, that is a long way for one small word.
+
+00:25.921 --> 00:30.695
+But with 32 guests, one reading makes 32 words. One for each.
+
+00:30.895 --> 00:34.124
+This is a batch. The same way, much more work done.
+
+00:34.724 --> 00:39.458
+Let us watch 8 guests and 4 chairs. The first guest needs 8 steps.
+
+00:39.658 --> 00:44.888
+The others need 2, 3 and 2. They are finished early, but the chairs stay blocked.
+
+00:45.088 --> 00:51.053
+After 8 steps, the next four come. They need 4, 3, 2 and 3. So 4 more steps.
+
+00:51.253 --> 00:54.462
+Together 12 steps. And many chairs were empty.
+
+00:55.062 --> 00:59.268
+Now the new rule. After each step, we look: is somebody finished?
+
+00:59.468 --> 01:04.100
+Then the next guest sits down at once. This is called continuous batching.
+
+01:04.300 --> 01:08.107
+The same 8 guests are finished after 8 steps, not 12.
+
+01:08.307 --> 01:13.520
+The chairs were used for 84 percent of the time. Before, it was 56.
+
+01:14.120 --> 01:17.704
+So the biggest table is the best? Not for everybody.
+
+01:17.904 --> 01:21.652
+With one guest, the text flows with 50 tokens a second.
+
+01:21.852 --> 01:27.564
+With 32 guests, each one gets 30. But together, that is 960.
+
+01:27.764 --> 01:31.817
+Good for the owner, a bit slower for each guest. You must choose.
+
+01:32.417 --> 01:37.365
+One more problem. A new guest brings a book with 100 thousand tokens.
+
+01:37.565 --> 01:41.838
+The machine reads the book. And all the others wait in the middle of a word.
+
+01:42.038 --> 01:47.096
+So cut the book into pieces. Read one piece, then write a word for everybody.
+
+01:47.296 --> 01:50.832
+The text flows for all. This is called chunked prefill.
+
+01:51.432 --> 01:56.609
+And what if more guests come than the machine can serve? Then the line grows, and grows.
+
+01:56.809 --> 02:02.960
+At 80 percent load, all is calm. At 95, a small rush is enough for a long wait.
+
+02:03.160 --> 02:07.530
+So keep some free space. And say no early, not after two minutes.
+
+02:08.130 --> 02:12.919
+Here is the heart of such a server. As long as there is a free chair, fill it.
+
+02:13.119 --> 02:15.866
+One step: everybody gets one token.
+
+02:16.066 --> 02:18.903
+Finished guests leave. And then it starts again.
+
+02:19.503 --> 02:25.137
+Common mistakes. One: your own simple server, that takes one request at a time.
+
+02:25.337 --> 02:29.096
+Two: the biggest batch, and then users say the text is slow.
+
+02:29.296 --> 02:31.686
+Three: no limit for the waiting line.
+
+02:32.286 --> 02:35.312
+Your turn. What does continuous batching change?
+
+02:35.512 --> 02:37.943
+Stop the video here, if you want to think.
+
+02:38.143 --> 02:40.959
+It is C. A free chair is filled at once.
+
+02:41.559 --> 02:45.143
+Remember. One reading of the model can serve many people.
+
+02:45.343 --> 02:47.631
+Fill free chairs after every step.
+
+02:47.831 --> 02:51.147
+And choose: more in total, or faster for each one.

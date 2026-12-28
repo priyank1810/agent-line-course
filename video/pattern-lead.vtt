@@ -1,0 +1,130 @@
+WEBVTT
+
+00:00.800 --> 00:05.531
+I asked: which cup is best for a school? And I got five reports about colours!
+
+00:05.731 --> 00:09.038
+I had five helpers. I told each of them: look for cups.
+
+00:09.238 --> 00:15.200
+Five helpers, one job, five times the price. The helpers were good. The lead was not.
+
+00:15.400 --> 00:19.494
+Today: a lead, and its workers. And how to share the work well.
+
+00:20.094 --> 00:24.400
+Last time, we started four checks at once. We knew all four before.
+
+00:24.600 --> 00:30.785
+But this question is open. A school wants cups for 200 children. What must we find out?
+
+00:30.985 --> 00:37.376
+Nobody can write these parts into the code. So a model reads the question, and decides the parts.
+
+00:37.576 --> 00:43.361
+This model is the lead. It is also called the orchestrator. The others are its workers.
+
+00:43.961 --> 00:49.616
+The lead thinks: the cup must not break. It must be safe for food. And it must be cheap.
+
+00:49.816 --> 00:55.263
+So three parts: material, safety rules, and prices for 200 pieces.
+
+00:55.463 --> 01:01.437
+Each worker gets one part, and starts with an empty desk. Then the lead joins the answers.
+
+01:02.037 --> 01:07.666
+Now the most important thing: the note for the worker. Look for cups. That is a bad note.
+
+01:07.866 --> 01:14.086
+A good note has four parts. The goal: find the price for 200 cups that do not break.
+
+01:14.286 --> 01:18.837
+The limits: only shops that send to us, and not more than 10 searches.
+
+01:19.037 --> 01:24.450
+The form of the answer: three lines, each with a source. A source says where it is from.
+
+01:24.650 --> 01:30.365
+And what the others do: material and safety are done by others. So nobody works twice.
+
+01:30.965 --> 01:36.693
+Why three lines, and not the whole report? Count the tokens, the small pieces of text.
+
+01:36.893 --> 01:42.717
+Each worker reads 40 thousand tokens. Three workers: 120 thousand.
+
+01:42.917 --> 01:47.913
+If they give everything back, the lead must read all of that. Its desk is full.
+
+01:48.113 --> 01:53.636
+With short answers of 500 tokens, it reads only 1500.
+
+01:53.836 --> 01:58.453
+So this pattern keeps the desk of the lead clean. That is its biggest gift.
+
+01:59.053 --> 02:02.498
+But it is not cheap. All these tokens must be paid.
+
+02:02.698 --> 02:09.382
+Anthropic wrote about its research system: about 15 times as many tokens as a normal chat.
+
+02:09.582 --> 02:13.860
+So use it when the answer is worth it. Not for: when do you open?
+
+02:14.460 --> 02:21.022
+How many workers? An eager lead asks for 12. So your code sets a maximum, for example 4.
+
+02:21.222 --> 02:25.719
+One simple fact: one worker. Compare three cups: three workers.
+
+02:25.919 --> 02:30.646
+And if a part was left out, the answer must say so. We did not look at colours.
+
+02:31.246 --> 02:36.578
+At the end, the lead must really join the answers. Not only put them one below the other.
+
+02:36.778 --> 02:44.042
+Worker one says: steel is best. Worker three says: steel is too expensive. That does not fit together.
+
+02:44.242 --> 02:49.320
+So the lead decides, or it asks one more question. And it keeps the sources.
+
+02:49.920 --> 02:53.809
+In code. The lead makes a plan, and we cut it at the maximum.
+
+02:54.009 --> 02:58.936
+Each job gets a goal, a limit, a form, and the names of the other jobs.
+
+02:59.136 --> 03:03.153
+All workers start at once. Each one sends back a short note.
+
+03:03.353 --> 03:06.684
+And the lead joins the notes, and says what was left out.
+
+03:07.284 --> 03:12.310
+Common mistakes. One: a short note for the worker, like: look for cups.
+
+03:12.510 --> 03:16.540
+Two: no maximum. Then 12 helpers search for one price.
+
+03:16.740 --> 03:23.358
+Three: several workers change the same file. Reading together is easy. Writing together is not.
+
+03:23.958 --> 03:28.240
+Your turn. When do you need a lead, and not only fixed parallel parts?
+
+03:28.440 --> 03:30.870
+Stop the video here, if you want to think.
+
+03:31.070 --> 03:35.358
+It is C. When nobody knows the parts before the question arrives.
+
+03:35.958 --> 03:39.249
+Remember. The lead decides the parts during the work.
+
+03:39.449 --> 03:42.824
+A good note: goal, limits, form, and what the others do.
+
+03:43.024 --> 03:46.026
+Short answers come back. And there is a maximum.

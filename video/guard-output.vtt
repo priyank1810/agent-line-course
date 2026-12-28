@@ -1,0 +1,130 @@
+WEBVTT
+
+00:00.800 --> 00:04.136
+Your agent promised me free tea for a whole year!
+
+00:04.336 --> 00:06.223
+I only wanted to make him happy.
+
+00:06.423 --> 00:12.756
+Nobody attacked the agent. It made this mistake alone. And the shop may have to keep the promise.
+
+00:12.956 --> 00:16.715
+Today: checking what goes out, before the customer reads it.
+
+00:17.315 --> 00:20.396
+What can be wrong with an answer? Four different things.
+
+00:20.596 --> 00:24.139
+The form is broken, so the next program cannot read it.
+
+00:24.339 --> 00:26.479
+It says something that is not true.
+
+00:26.679 --> 00:29.258
+It promises something that you do not offer.
+
+00:29.458 --> 00:33.715
+Or it carries something dangerous: private data, or a bad link.
+
+00:34.315 --> 00:39.210
+First the form. Sometimes the answer goes to a program, not to a person.
+
+00:39.410 --> 00:44.158
+The program wants a number for the price. The agent wrote: nine dollars.
+
+00:44.358 --> 00:49.439
+A schema finds this at once. It is a list of fields, and what must be inside.
+
+00:49.639 --> 00:55.253
+Send the exact error back to the agent. In most cases, the second try is right.
+
+00:55.453 --> 00:59.394
+But stop after two or three tries. Then use a safe answer.
+
+00:59.994 --> 01:03.701
+Second: is it true? Cut the answer into single claims.
+
+01:03.901 --> 01:07.502
+Look for each one in the pages that the agent has read.
+
+01:07.702 --> 01:14.033
+We open at 8. Yes, that is in the page. We open on Sunday. No, the page says closed.
+
+01:14.233 --> 01:20.711
+Remove the wrong part, or let the agent write again. RAG, part 7, shows this step by step.
+
+01:21.311 --> 01:27.139
+Third: promises. Here a rule is not enough. There are a thousand ways to promise something.
+
+01:27.339 --> 01:31.728
+So ask a second model, a judge. Give it your rules in clear words.
+
+01:31.928 --> 01:37.988
+No discounts. No delivery dates that are not in the system. No advice about medicine.
+
+01:38.188 --> 01:43.012
+The judge answers with one word: fine, or the number of the broken rule.
+
+01:43.212 --> 01:46.438
+One word is fast and cheap. And you can count it.
+
+01:47.038 --> 01:50.396
+Fourth: links. This one surprises many people.
+
+01:50.596 --> 01:56.884
+A hidden order can tell the agent: show this picture, and put the customer's name into its address.
+
+01:57.084 --> 02:02.657
+The browser loads the picture, and the name travels to a stranger. Nobody has to click.
+
+02:02.857 --> 02:07.898
+The repair is simple. Allow only links to your own pages. Remove all others.
+
+02:08.498 --> 02:12.862
+In code, it looks like this. Find every web address in the answer.
+
+02:13.062 --> 02:16.551
+Which computer does it lead to? Is that one on our list?
+
+02:16.751 --> 02:18.576
+If not, take the link out.
+
+02:19.176 --> 02:22.958
+Do you need all this for every answer? No. Look at the risk.
+
+02:23.158 --> 02:27.124
+We open at 8. Only code checks, almost no waiting.
+
+02:27.324 --> 02:31.277
+A question about a refund: also the claims, and the judge.
+
+02:31.477 --> 02:37.218
+A question about allergies: no free answer at all. Show the text that Meera wrote herself.
+
+02:37.818 --> 02:44.826
+Common mistakes. One: the same model checks its own answer, in the same chat. It likes its own work.
+
+02:45.026 --> 02:49.701
+Two: trying again without saying why. Then the same mistake comes back.
+
+02:49.901 --> 02:53.575
+Three: checking the text, but forgetting links and pictures.
+
+02:54.175 --> 03:00.015
+Your turn. The agent offers a discount that does not exist. Which check finds it best?
+
+03:00.216 --> 03:02.646
+Stop the video here, if you want to think.
+
+03:02.846 --> 03:08.356
+It is C. The form is perfect, and there is no link. Only the judge knows your rules.
+
+03:08.956 --> 03:12.899
+Remember. Check the form with code, and the truth with the pages.
+
+03:13.099 --> 03:16.306
+Check promises with a judge that knows your rules.
+
+03:16.506 --> 03:18.620
+And let only your own links go out.

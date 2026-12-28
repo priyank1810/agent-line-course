@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00.800 --> 00:05.389
+Yesterday, the agent told a customer that tea is free. How did this happen?
+
+00:05.589 --> 00:09.194
+I wrote it all down. Look: step 3, okay. Step 4, okay.
+
+00:09.394 --> 00:12.438
+Okay is not a record. It is a nice wish.
+
+00:12.638 --> 00:15.097
+Today: what do you write down for each step?
+
+00:15.697 --> 00:23.209
+First, a model call. Save all that the model saw: rules, history, tool results. Not only the question.
+
+00:23.409 --> 00:29.185
+Save the answer, and why it stopped. Was it finished, did it want a tool, or was it cut off?
+
+00:29.385 --> 00:33.395
+Cut off is important. Half an answer can look like a full one.
+
+00:33.595 --> 00:42.517
+And the tokens. 4200 went in, and 3500 of them came from the cache. 180 came out.
+
+00:42.717 --> 00:49.962
+From this you get the price. New tokens, tokens from the cache, and the answer: together 0.6 cents.
+
+00:50.562 --> 00:55.025
+Next, a tool. The name, the arguments, and the result, or the error.
+
+00:55.225 --> 00:59.448
+Save the real error, word for word. Not: something went wrong.
+
+00:59.648 --> 01:03.874
+And two small fields. Did it change something? And which try was it?
+
+01:04.074 --> 01:10.500
+Refund, 20 dollars. Changed something: yes. Try number 2. Now you ask: did we pay twice?
+
+01:11.100 --> 01:17.446
+A search. Save the final search text, the filters, and which pages came back, with their scores.
+
+01:17.646 --> 01:23.887
+The customer asked for oat milk. But the final text was only: milk. There is your mistake.
+
+01:24.087 --> 01:29.941
+And the scores look fine! 0.81 is a good answer, but to the wrong question.
+
+01:30.541 --> 01:37.441
+A guardrail, that is a safety check. Save which check, the score, and the decision. Also if it was a yes.
+
+01:37.641 --> 01:44.044
+And a person. Who decided what, and how long did it take? 2 hours of waiting are a part of the run.
+
+01:44.644 --> 01:50.122
+For the whole run: the user group, the result, the total cost, and what the user thought of it.
+
+01:50.322 --> 01:53.377
+Thumb down: now you know which run to open first.
+
+01:53.577 --> 01:59.569
+Is this too much to save? Begin with all of it. Part 8 shows how to keep it small and private.
+
+02:00.169 --> 02:07.247
+And now the field that most people forget: the version of everything. Prompt, tools, model, index, code.
+
+02:07.447 --> 02:12.672
+An example. 40 runs, and 12 are bad. You read them, but you see no pattern.
+
+02:12.872 --> 02:21.031
+Now add the version of the prompt. Version 7: 1 bad run of 20. Version 8: 11 bad runs of 20.
+
+02:21.231 --> 02:26.241
+One field, and the case is solved. On Tuesday, somebody changed the prompt.
+
+02:26.441 --> 02:30.004
+It also works for good news. Which version made it better?
+
+02:30.604 --> 02:36.894
+Do not type the version by hand. Make a fingerprint of the prompt. A new prompt, a new fingerprint.
+
+02:37.094 --> 02:40.424
+Then count the bad runs, for each value of a field.
+
+02:40.624 --> 02:45.743
+Try it with the prompt, the model, the tools. Where is a big difference? Look there first.
+
+02:46.343 --> 02:52.199
+Common mistakes. One: only the question is saved, and not what the model really saw.
+
+02:52.399 --> 02:56.927
+Two: the tool failed twice, but only the last try is in the record.
+
+02:57.127 --> 03:01.779
+Three: the version says "latest". Next month, this is a different model.
+
+03:02.379 --> 03:08.942
+Your turn. Since Tuesday, there are more mistakes. Nobody knows what has changed. Which field is missing?
+
+03:09.142 --> 03:11.572
+Stop the video here, if you want to think.
+
+03:11.772 --> 03:15.613
+It is A. The versions of the prompt, the tools and the model.
+
+03:16.213 --> 03:18.752
+Remember. Save what the model really saw.
+
+03:18.952 --> 03:22.439
+For a tool: did it change something, and which try was it?
+
+03:22.639 --> 03:24.940
+And write down the version of everything.

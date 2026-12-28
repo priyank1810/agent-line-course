@@ -1,0 +1,130 @@
+WEBVTT
+
+00:00.800 --> 00:05.816
+My card is four one one one, one one one one. Please check my order.
+
+00:06.016 --> 00:08.741
+Thank you. I saved your card number in my notes.
+
+00:08.941 --> 00:14.775
+Oh no. Now the number is in the chat, in the logs, and at the company that runs the model.
+
+00:14.975 --> 00:19.377
+Today: private data. How to help people without spreading their secrets.
+
+00:19.977 --> 00:25.580
+First decide what is private for you. Names, addresses, phone numbers and emails.
+
+00:25.780 --> 00:28.058
+Card numbers and passport numbers.
+
+00:28.258 --> 00:31.925
+And health. An allergy in a tea order is health data, too.
+
+00:32.525 --> 00:35.646
+How do you find it in a text? Two tools together.
+
+00:35.846 --> 00:42.353
+Things with a fixed shape: use patterns. An email has an at sign. A card is a row of digits.
+
+00:42.553 --> 00:47.084
+Things without a shape, like names: use a small model that finds names.
+
+00:47.284 --> 00:51.769
+Is Rose a person, or a tea? Only the sentence around it can tell.
+
+00:52.369 --> 00:56.743
+But not every long number is a card. An order number can look the same.
+
+00:56.943 --> 01:01.061
+Card numbers have a secret helper, the Luhn check. Let us do it.
+
+01:01.261 --> 01:07.424
+Start from the right. Double every second digit. The 1 becomes 2, and the 4 becomes 8.
+
+01:07.624 --> 01:13.632
+Then add everything. 8, plus seven times 2, plus eight times 1. That is 30.
+
+01:13.832 --> 01:17.135
+30 ends with a zero, so this can be a real card.
+
+01:17.335 --> 01:22.882
+An order number that ends with 2 gives 31. No zero, so it is not a card.
+
+01:23.482 --> 01:27.328
+Found it. Now do not delete it. Replace it with a name tag.
+
+01:27.528 --> 01:32.220
+Why not only stars? Because then the agent cannot tell two people apart.
+
+01:32.420 --> 01:36.413
+Name 1 sends a gift to name 2. The story still makes sense.
+
+01:36.613 --> 01:39.321
+The same person always gets the same tag.
+
+01:39.921 --> 01:44.727
+The list of tags and real values stays in your own system. That is the safe.
+
+01:44.927 --> 01:50.246
+The model sees only the tags. It writes: dear name 1, your order is on the way.
+
+01:50.446 --> 01:53.725
+At the very end, your code puts the real name back.
+
+01:53.925 --> 01:58.224
+So the customer reads a normal letter, and the model never saw the name.
+
+01:58.824 --> 02:03.514
+Do not forget the quiet places. Logs, traces, and test data.
+
+02:03.714 --> 02:07.994
+A chat is often cleaned, and then the full text is saved in the log.
+
+02:08.194 --> 02:13.867
+So clean first, and write the log after that. And delete old logs after some weeks.
+
+02:14.467 --> 02:19.121
+Now the code. First the card check. Take the digits, and turn them around.
+
+02:19.321 --> 02:24.775
+Add the normal ones. Double the others. For a result like 16, add 1 and 6.
+
+02:24.975 --> 02:29.224
+Is it long enough, and does the sum end with zero? Then it is a card.
+
+02:29.824 --> 02:33.881
+Then hide the cards. The pattern finds long rows of digits.
+
+02:34.081 --> 02:37.436
+Only real cards go into the safe, and get a tag.
+
+02:37.636 --> 02:40.482
+And the text goes on, with the tag inside.
+
+02:41.082 --> 02:46.233
+Common mistakes. One: only patterns. Then every name stays in the text.
+
+02:46.433 --> 02:50.473
+Two: asking the model to forget the number. It was already sent.
+
+02:50.673 --> 02:53.241
+Three: a clean chat, but dirty logs.
+
+02:53.841 --> 02:58.376
+Your turn. Two customers are in one chat. How do you hide their names?
+
+02:58.576 --> 03:01.007
+Stop the video here, if you want to think.
+
+03:01.207 --> 03:05.319
+It is C. With different tags, the agent still knows who is who.
+
+03:05.919 --> 03:09.551
+Remember. Find it with patterns, and a model for names.
+
+03:09.751 --> 03:13.442
+Replace it with tags. The real values stay in your safe.
+
+03:13.642 --> 03:15.755
+And clean before you write any log.

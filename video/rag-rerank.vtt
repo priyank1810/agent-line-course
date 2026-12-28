@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00.800 --> 00:04.099
+Is the almond cake safe for my friend with a nut allergy?
+
+00:04.299 --> 00:06.410
+Our almond cake is very popular!
+
+00:06.610 --> 00:12.753
+The allergy page was found. But it was at place 30, and the agent only read the first 8.
+
+00:12.953 --> 00:16.591
+Today: reranking. How to bring the right page to the top.
+
+00:17.191 --> 00:22.394
+Why was it so low? The first search never reads the question and the page together.
+
+00:22.594 --> 00:28.481
+Each page became numbers long ago. The question becomes numbers now. Then we compare.
+
+00:28.681 --> 00:33.840
+That is very fast. But small details get lost, like the words safe, or not.
+
+00:34.440 --> 00:40.130
+A reranker works in another way. It reads the question and one page, side by side.
+
+00:40.330 --> 00:44.298
+Then it gives a score. How well does this page answer this question?
+
+00:44.498 --> 00:49.422
+It is much more precise. But it must read every pair again, so it is slow.
+
+00:50.022 --> 00:55.496
+So use both. First, a fast search through all pages. Keep about 100.
+
+00:55.696 --> 00:59.922
+Then the reranker reads only those 100. Keep the best 8.
+
+01:00.122 --> 01:05.850
+Fast first, careful second. Like reading titles in a library, and then opening the books.
+
+01:06.450 --> 01:09.013
+Let us look at the scores for Meera's question.
+
+01:09.213 --> 01:13.909
+First search: the cake menu is first, and the allergy page is at 30.
+
+01:14.109 --> 01:20.112
+After reranking, the allergy page gets 0.96. It contains the answer.
+
+01:20.312 --> 01:25.691
+The menu falls to 0.31. It has the same words, but no answer.
+
+01:26.291 --> 01:32.109
+Now, how many pages do you send? Set a lowest score, for example 0.5.
+
+01:32.309 --> 01:36.412
+Below the line, a page stays out. Even if there is room for it.
+
+01:36.612 --> 01:42.303
+And if no page is above the line, say so. I did not find this. That is a good answer.
+
+01:42.903 --> 01:47.664
+Next problem: copies. The best five pages all say the same thing.
+
+01:47.864 --> 01:52.844
+Then there is no room for anything new. So take a page only if it adds something.
+
+01:53.044 --> 01:59.303
+One method is called MMR. It wants pages that fit the question, but differ from each other.
+
+01:59.903 --> 02:04.905
+The order matters too. Models read the start and the end of a long text best.
+
+02:05.105 --> 02:08.099
+So do not hide the most important page in the middle.
+
+02:08.699 --> 02:10.561
+In code, it looks like this.
+
+02:10.761 --> 02:13.648
+Search wide, and get 100 candidates.
+
+02:13.848 --> 02:17.126
+Let the reranker score each pair of question and page.
+
+02:17.326 --> 02:20.438
+Sort them, and keep only good ones, at most 8.
+
+02:20.638 --> 02:23.200
+Nothing left? Then say it honestly.
+
+02:23.800 --> 02:30.724
+Common mistakes. One: reranking only 10 pages. The right one was at 30, so it is not there.
+
+02:30.924 --> 02:35.489
+Two: always sending 8 pages, even when 7 of them are useless.
+
+02:35.689 --> 02:42.691
+Three: copying a limit like 0.5 from a video. Each reranker has its own scale, so test.
+
+02:43.291 --> 02:48.531
+Your turn. The right page is not even in the first 100. Will a reranker help?
+
+02:48.731 --> 02:51.161
+Stop the video here, if you want to think.
+
+02:51.361 --> 02:56.162
+It is C. No. It can only sort what was found. Repair the search first.
+
+02:56.762 --> 03:01.225
+Remember. Search wide and fast. Then read a few pages carefully.
+
+03:01.425 --> 03:04.844
+Set a lowest score, and allow the answer: not found.
+
+03:05.044 --> 03:06.639
+And leave out the copies.

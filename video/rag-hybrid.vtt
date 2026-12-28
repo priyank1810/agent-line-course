@@ -1,0 +1,121 @@
+WEBVTT
+
+00:00.800 --> 00:05.470
+My XJ-4471 leaves white marks. What do I do?
+
+00:05.670 --> 00:08.102
+Here are some general tips for clean kettles.
+
+00:08.302 --> 00:13.065
+Not wrong, but not her kettle. The search did not understand the model number.
+
+00:13.265 --> 00:17.960
+Today: hybrid search. Two searches that repair each other's mistakes.
+
+00:18.560 --> 00:21.935
+Here are four of Meera's pages. Which one should win?
+
+00:22.135 --> 00:25.784
+Page C. It is about this kettle, and about white marks.
+
+00:26.384 --> 00:32.508
+Search by meaning first. It is good with other words. Limescale and white marks, no problem.
+
+00:32.708 --> 00:40.441
+But a code like XJ-4471 has almost no meaning. To the model, it looks like any other code.
+
+00:40.641 --> 00:44.783
+So the general page B comes first, and page C only second.
+
+00:45.383 --> 00:50.140
+Now search by words. The classic method is called BM25.
+
+00:50.340 --> 00:54.823
+It has one clever idea. A rare word counts more than a common word.
+
+00:55.023 --> 01:02.835
+Say we have 1,000 pages. The word kettle is on 200 of them. It counts 1.6.
+
+01:03.035 --> 01:06.639
+White is on 90 pages. It counts 2.4.
+
+01:06.839 --> 01:14.887
+And XJ-4471 is on only 3 pages. It counts 5.7. So the code decides.
+
+01:15.087 --> 01:22.008
+BM25 also gives more for a word that comes often, and less if the page is very long.
+
+01:22.608 --> 01:27.370
+Now we have two lists. By words: A, then C. By meaning: B, then C.
+
+01:27.570 --> 01:33.568
+Can we add the scores? No. One goes from zero to one, the other can be 12 or 30.
+
+01:33.768 --> 01:37.488
+So forget the scores, and use only the places in the list.
+
+01:38.088 --> 01:43.160
+This is called reciprocal rank fusion, or RRF. The rule is short.
+
+01:43.360 --> 01:48.102
+From each list, a page gets one, divided by 60 plus its place.
+
+01:48.302 --> 01:54.868
+Page A is first by words, and fifth by meaning. Together, 0.0318.
+
+01:55.068 --> 02:01.574
+Page B is first by meaning, but it is not in the word list. 0.0164.
+
+02:01.774 --> 02:06.273
+Page C is second in both. 0.0323.
+
+02:06.473 --> 02:11.312
+C wins, because both searches like it. That is the page that Meera needs.
+
+02:11.912 --> 02:14.088
+In code, it is really this small.
+
+02:14.288 --> 02:17.327
+Go through both lists. The place counts from one.
+
+02:17.527 --> 02:19.545
+Add up the points for each page.
+
+02:19.745 --> 02:22.112
+Then sort, with the most points first.
+
+02:22.712 --> 02:27.274
+One more thing makes search better: filters. Use them before you search.
+
+02:27.474 --> 02:33.129
+Only this product. Only valid pages. Only pages that this person may read.
+
+02:33.329 --> 02:36.756
+Fewer pages to search, and fewer wrong ones to find.
+
+02:37.356 --> 02:42.188
+Common mistakes. One: using only vectors, because they are modern.
+
+02:42.388 --> 02:45.150
+Two: adding scores that cannot be compared.
+
+02:45.350 --> 02:49.752
+Three: searching first, and filtering later. Then nothing may be left.
+
+02:50.352 --> 02:55.697
+Your turn. Customers type order numbers, and get strange results. What do you add?
+
+02:55.897 --> 02:58.327
+Stop the video here, if you want to think.
+
+02:58.527 --> 03:04.368
+It is B. Keyword search finds the exact number. Meaning search alone cannot do that.
+
+03:04.968 --> 03:09.377
+Remember. Words for names and codes. Meaning for everything else.
+
+03:09.577 --> 03:12.145
+Join the lists by place, not by score.
+
+03:12.345 --> 03:14.306
+And filter before you search.

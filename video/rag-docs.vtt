@@ -1,0 +1,133 @@
+WEBVTT
+
+00:00.800 --> 00:03.194
+Can I take back tea that was opened?
+
+00:03.394 --> 00:05.038
+Yes, within 14 days.
+
+00:05.238 --> 00:07.230
+No! That is our old rule.
+
+00:07.430 --> 00:13.007
+The agent read the wrong paper. Today: how to prepare documents, so that this stops.
+
+00:13.607 --> 00:17.474
+Before any search can happen, each document takes a short trip.
+
+00:17.674 --> 00:20.513
+First we pull out the text. Then we clean it.
+
+00:20.713 --> 00:25.020
+Then we add labels, like the date. Only then do we cut it, and store it.
+
+00:25.220 --> 00:29.849
+A mistake made here follows you to the very end. So let us walk through it.
+
+00:30.449 --> 00:35.205
+Step one. Pull out the text. This PDF page has two columns.
+
+00:35.405 --> 00:38.791
+You read down the left side, and then down the right side.
+
+00:38.991 --> 00:42.050
+But a simple program reads straight across the page.
+
+00:42.250 --> 00:48.367
+And this is what you get. Opened tea standard delivery cannot be takes three returned days.
+
+00:48.567 --> 00:51.495
+No search in the world can save that sentence.
+
+00:51.695 --> 00:56.277
+So open the extracted text, and read a few pages with your own eyes.
+
+00:56.477 --> 01:01.706
+For scans and difficult pages, use a model that can look at the page as a picture.
+
+01:02.306 --> 01:06.094
+Step two. Tables. This is Meera's delivery table.
+
+01:06.294 --> 01:10.703
+Pulled out badly, the numbers lose their names. Nine what? One what?
+
+01:10.903 --> 01:15.093
+So write each row as a sentence, with the column names inside.
+
+01:15.293 --> 01:21.243
+Express delivery costs 9 dollars, and takes 1 day. Now the row makes sense alone.
+
+01:21.843 --> 01:24.172
+Step three. Throw away the noise.
+
+01:24.372 --> 01:30.544
+Menus, page numbers, cookie notes. They sit on every page, and get in the way of every search.
+
+01:30.744 --> 01:36.092
+Remove copies too. Ten copies of one page can push out the page that you need.
+
+01:36.692 --> 01:40.772
+Step four. Add labels to the text. They are called metadata.
+
+01:40.972 --> 01:44.268
+The title and the section say what the text is about.
+
+01:44.468 --> 01:46.436
+The date says if it is still true.
+
+01:46.636 --> 01:51.923
+And one label says who may read it. Staff pages must never reach a customer.
+
+01:52.523 --> 01:57.126
+Now back to the wrong answer. Meera's folder holds two rules about tea.
+
+01:57.326 --> 02:02.248
+The old one says 14 days. The new one says no returns for opened tea.
+
+02:02.448 --> 02:08.158
+Both pages are about returning tea. So the search finds both, and the agent picks one.
+
+02:08.358 --> 02:14.653
+The repair is simple. Mark the old page as old, and search only pages that are valid now.
+
+02:15.253 --> 02:17.419
+Here is the same idea in code.
+
+02:17.619 --> 02:19.725
+Read the file, and clean the text.
+
+02:19.925 --> 02:25.103
+Is there almost no text? Then stop and look. The page is probably a scan.
+
+02:25.303 --> 02:29.223
+Save the text together with its labels. Never the text alone.
+
+02:29.423 --> 02:32.205
+And when a new version arrives, close the old one.
+
+02:32.805 --> 02:37.506
+Three mistakes that many people make. They never look at the extracted text.
+
+02:37.706 --> 02:41.343
+They forget the labels, and must do all the work again later.
+
+02:41.543 --> 02:45.195
+And they add new versions, but leave the old ones inside.
+
+02:45.795 --> 02:51.232
+Your turn. The agent mixes an old price with a new price. What do you repair first?
+
+02:51.432 --> 02:53.863
+Stop the video here, if you want to think.
+
+02:54.063 --> 03:00.048
+It is B. Take the old page out of the search. A longer prompt only hides the problem.
+
+03:00.648 --> 03:03.500
+Remember. Read the extracted text yourself.
+
+03:03.700 --> 03:05.652
+Give every piece its labels.
+
+03:05.852 --> 03:08.394
+And let only one version be the valid one.

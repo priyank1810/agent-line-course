@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00.800 --> 00:03.685
+This model is too heavy for my small computer!
+
+00:03.885 --> 00:06.923
+I can make it lighter. I write each number a bit shorter.
+
+00:07.123 --> 00:11.355
+Shorter numbers, less memory, more speed. But when is it too short?
+
+00:11.555 --> 00:14.913
+Today: quantization. Fewer bits for each number.
+
+00:15.513 --> 00:20.507
+A model is a very long list of numbers. Here, 70 billion of them.
+
+00:20.707 --> 00:24.811
+Each number needs some bits. Bits are like places after the point.
+
+00:25.011 --> 00:28.521
+Often, a number has 16 bits. That is 2 bytes.
+
+00:29.121 --> 00:34.875
+Let us calculate. 70 billion numbers, 2 bytes each: 140 gigabytes.
+
+00:35.075 --> 00:39.500
+With 8 bits: 70 gigabytes. With 4 bits: only 35.
+
+00:39.700 --> 00:45.840
+One graphics chip has 80 gigabytes. So with 16 bits, you need two. With 8 bits, one.
+
+00:46.440 --> 00:50.362
+What is lost? Look at one number: 0.37.
+
+00:50.562 --> 00:54.732
+With 4 bits, there are only 16 steps between minus one and one.
+
+00:54.932 --> 00:58.906
+The nearest step is 0.33. A small mistake.
+
+00:59.106 --> 01:06.710
+With 8 bits, there are 256 steps. The nearest is 0.373. Almost perfect.
+
+01:07.310 --> 01:13.313
+Why is it faster, too? You remember: for each token, the whole model is read from memory.
+
+01:13.513 --> 01:18.188
+Half the size, half the way. So the text can flow up to twice as fast.
+
+01:18.788 --> 01:23.693
+But there is a trap: the giant. Three small numbers, and one very big one.
+
+01:23.893 --> 01:28.933
+The steps must reach up to 8. So with 4 bits, each step is bigger than one.
+
+01:29.133 --> 01:32.894
+And the small numbers? All of them become zero. They are gone.
+
+01:33.094 --> 01:37.663
+Good methods know this. They use small groups, and handle the giants alone.
+
+01:38.263 --> 01:42.778
+So is a small model as good as before? Do not believe it. Test it.
+
+01:42.978 --> 01:47.728
+Easy questions: 95, 95, 94. Looks perfect.
+
+01:47.928 --> 01:53.736
+Long and hard tasks: 71, 70, and then 58. Here is the damage.
+
+01:53.936 --> 01:59.308
+Other languages can suffer, too. So test with your own tasks, and with the hard ones.
+
+01:59.908 --> 02:03.300
+What should you take? 8 bits: almost always fine.
+
+02:03.500 --> 02:07.946
+4 bits: often good, and great for your own computer. But test it.
+
+02:08.146 --> 02:11.214
+3 bits or less: you will often see the damage.
+
+02:11.414 --> 02:16.319
+And sometimes, a smaller model with more bits is better than a big one with few.
+
+02:16.919 --> 02:20.658
+The idea in code. How many steps are there on each side?
+
+02:20.858 --> 02:24.079
+How big is one step? The biggest number decides.
+
+02:24.279 --> 02:28.562
+Round each number to the nearest step. These small numbers are saved.
+
+02:28.762 --> 02:32.798
+To use them, multiply again. The difference is what you lost.
+
+02:33.398 --> 02:37.714
+Common mistakes. One: only trying three easy questions.
+
+02:37.914 --> 02:42.048
+Two: forgetting the notes. The KV cache needs memory, too.
+
+02:42.248 --> 02:46.907
+Three: comparing different models at the same time. Change only the bits.
+
+02:47.507 --> 02:52.869
+Your turn. A model has 8 billion numbers, with 4 bits each. How big is it?
+
+02:53.069 --> 02:55.499
+Stop the video here, if you want to think.
+
+02:55.699 --> 03:01.076
+It is B. 4 bits are half a byte. So 8 billion halves are 4 gigabytes.
+
+03:01.676 --> 03:04.994
+Remember. Fewer bits: less memory, more speed.
+
+03:05.194 --> 03:08.565
+8 bits are usually safe. 4 bits need a test.
+
+03:08.765 --> 03:12.023
+And test with your hard tasks, not with easy ones.

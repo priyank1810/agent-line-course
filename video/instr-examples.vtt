@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00.800 --> 00:05.717
+I showed it three nice examples. Now every answer ends with: kisses, Meera!
+
+00:05.917 --> 00:08.494
+It was in all three. I thought it was important.
+
+00:08.694 --> 00:13.731
+Examples are the strongest teachers. They teach everything, also the kisses.
+
+00:13.931 --> 00:16.608
+Today: how to choose examples for a prompt.
+
+00:17.208 --> 00:23.274
+The job: sort messages. Delivery, refund, or other? You can explain it in ten lines.
+
+00:23.474 --> 00:30.551
+Or you show it. Where is my parcel? Delivery. This is called few-shot: a few examples in the prompt.
+
+00:30.751 --> 00:35.683
+The model does not learn for ever. It only sees the pattern, and continues it.
+
+00:36.283 --> 00:42.409
+And it copies more than you think. It copies the length. Three short answers, and all will be short.
+
+00:42.609 --> 00:45.983
+It copies the tone, the form, and also your mistakes.
+
+00:46.583 --> 00:52.860
+Now a test. Three examples, and all three are refunds. Then 100 real messages.
+
+00:53.060 --> 00:58.560
+The agent now likes the word refund too much. 62 of 100 are right.
+
+00:58.760 --> 01:02.607
+Then one example of each kind. 81 of 100.
+
+01:02.807 --> 01:07.896
+And then one difficult case: it came late and broken. Now it is 88.
+
+01:08.496 --> 01:13.173
+Why does the difficult case help so much? Because it shows where the border is.
+
+01:13.373 --> 01:20.285
+Late is delivery. Broken is refund. Both together? You decide, and the example shows it: refund.
+
+01:20.485 --> 01:25.976
+So look at your real mistakes. Each group of mistakes is a good place for an example.
+
+01:26.576 --> 01:30.864
+How many? Three to five is a good start. More is not always better.
+
+01:31.064 --> 01:39.548
+One example has 60 tokens. Five have 300. With 10000 messages a day, that is 3 million tokens.
+
+01:39.748 --> 01:44.532
+At 3 dollars for a million, 9 dollars a day. A cache makes it cheaper.
+
+01:45.132 --> 01:51.570
+Put each example between marks. Then the model sees: this is an example, not the real question.
+
+01:51.770 --> 01:57.777
+And check the form. If your real output is JSON, the examples must be JSON, too.
+
+01:58.377 --> 02:04.226
+One trap. Do not test with the messages from your examples. It has already seen the answers.
+
+02:04.426 --> 02:08.061
+Keep them apart. Some for the prompt, others for the test.
+
+02:08.661 --> 02:12.858
+And when do you need no examples? When one clear sentence is enough.
+
+02:13.058 --> 02:17.425
+Try it without first. Then add one, and look if the number gets better.
+
+02:18.025 --> 02:22.842
+The examples are a list in your code. Four messages, and the right answers.
+
+02:23.042 --> 02:26.164
+One check: is there an example for every kind?
+
+02:26.364 --> 02:30.672
+Then put marks around each one, and write them before the real message.
+
+02:30.872 --> 02:34.676
+The new message comes last. The model continues the pattern.
+
+02:35.276 --> 02:40.317
+Common mistakes. One: all examples are easy, and of the same kind.
+
+02:40.517 --> 02:45.189
+Two: the rule says short, but the example is long. The example wins.
+
+02:45.389 --> 02:49.800
+Three: the format has changed, but the old examples are still there.
+
+02:50.400 --> 02:56.677
+Your turn. Your rule says: at most 2 sentences. Your examples have 6. What will you get?
+
+02:56.877 --> 02:59.308
+Stop the video here, if you want to think.
+
+02:59.508 --> 03:04.876
+It is C. Often long answers. The model believes the example more than the rule.
+
+03:05.476 --> 03:09.025
+Remember. Examples teach everything, also mistakes.
+
+03:09.225 --> 03:12.586
+Three to five, all different, and one difficult case.
+
+03:12.786 --> 03:14.771
+And test with other messages.

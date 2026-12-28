@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00.800 --> 00:02.861
+How much is standard delivery?
+
+00:03.061 --> 00:04.534
+It costs 4 dollars.
+
+00:04.734 --> 00:06.072
+And express?
+
+00:06.272 --> 00:11.551
+Now the search looks for two words: and express. It finds a page about coffee.
+
+00:11.751 --> 00:17.791
+Today: better questions. Sometimes the pages are fine, and the question is the problem.
+
+00:18.391 --> 00:24.009
+First repair: complete the question. The model reads the chat, and writes it out in full.
+
+00:24.209 --> 00:28.171
+And express? becomes: How much does express delivery cost?
+
+00:28.371 --> 00:32.766
+The user never sees this. But the search now has something to work with.
+
+00:33.366 --> 00:38.098
+Second repair: multi query. Ask the same thing in several ways.
+
+00:38.298 --> 00:43.539
+My kettle is dirty inside. Remove limescale. White spots in the boiler.
+
+00:43.739 --> 00:48.263
+Search with all of them, and join the lists, as we did in the last part.
+
+00:48.463 --> 00:52.050
+A page that one question misses, another one finds.
+
+00:52.650 --> 00:57.873
+Third repair, and a strange one: HyDE. First, the model invents an answer.
+
+00:58.073 --> 01:01.836
+To clean a kettle, boil water with vinegar, wait, and rinse.
+
+01:02.036 --> 01:06.315
+It may be wrong. That does not matter here, because nobody will read it.
+
+01:06.515 --> 01:11.354
+We only search with it. An answer looks more like the page than a question does.
+
+01:11.954 --> 01:16.743
+Fourth: split. Can I return the kettle, and how long until I get my money?
+
+01:16.943 --> 01:20.541
+That is two questions. One search will find only half.
+
+01:20.741 --> 01:24.182
+So search twice, and give both results to the model.
+
+01:24.782 --> 01:31.611
+Sometimes the second question needs the first answer. Who is the boss of the person who wrote the policy?
+
+01:31.811 --> 01:34.740
+Step one: who wrote the policy? Anna did.
+
+01:34.940 --> 01:38.749
+Step two: who is Anna's boss? This is called multi hop.
+
+01:39.349 --> 01:44.977
+Fifth: pull out filters. Show me the invoices from March, over 100 dollars.
+
+01:45.177 --> 01:50.587
+From March is not a topic. It is a date. Over 100 dollars is a number.
+
+01:50.787 --> 01:55.529
+So the model fills in a small form, and the database does the exact part.
+
+01:56.129 --> 02:00.801
+Do you need all of this, every time? No. Each step costs time and money.
+
+02:01.001 --> 02:05.257
+So look at the question first. A greeting needs no search at all.
+
+02:05.457 --> 02:11.835
+A simple question gets one search. A difficult one gets more steps. This is adaptive RAG.
+
+02:12.435 --> 02:14.636
+Here is the first repair in code.
+
+02:14.836 --> 02:18.383
+We give the model the last messages, and the new question.
+
+02:18.583 --> 02:22.638
+The order is: write one complete question. Do not answer it.
+
+02:22.838 --> 02:26.878
+Then search with the new text. But answer the original question.
+
+02:27.478 --> 02:32.914
+Common mistakes. One: showing the invented HyDE text as if it were the answer.
+
+02:33.114 --> 02:37.640
+Two: rewriting so freely that a product name or number gets lost.
+
+02:37.840 --> 02:43.730
+Three: ten versions for every question. Slow, expensive, and rarely better than three.
+
+02:44.330 --> 02:49.203
+Your turn. A user writes: does that also work for the red one? What helps?
+
+02:49.403 --> 02:51.833
+Stop the video here, if you want to think.
+
+02:52.033 --> 02:57.553
+It is A. Complete the question from the chat. The search does not know what that means.
+
+02:58.153 --> 03:01.133
+Remember. Look at the text that you really search with.
+
+03:01.333 --> 03:06.023
+Complete it first. Split it, or ask it in several ways, if you need to.
+
+03:06.223 --> 03:09.782
+And use the extra steps only when the question is difficult.

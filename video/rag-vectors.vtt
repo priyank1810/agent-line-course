@@ -1,0 +1,130 @@
+WEBVTT
+
+00:00.800 --> 00:03.797
+My kettle has white spots. What can I do?
+
+00:03.997 --> 00:05.988
+I found nothing about white spots.
+
+00:06.188 --> 00:10.909
+But the page is there! It says limescale. The same thing, with another word.
+
+00:11.109 --> 00:14.892
+Today: embeddings. How a computer can search by meaning.
+
+00:15.492 --> 00:21.013
+An embedding model turns a text into a list of numbers. That list is called a vector.
+
+00:21.213 --> 00:26.245
+Think of it as a place on a map. Texts with a similar meaning land close together.
+
+00:26.445 --> 00:32.225
+White spots in my kettle. Remove limescale. No word in common, but they are neighbours.
+
+00:32.425 --> 00:34.721
+Express delivery lands far away.
+
+00:35.321 --> 00:40.244
+Let us calculate one. To keep it easy, our vectors have only two numbers.
+
+00:40.444 --> 00:45.484
+The first number means: about cleaning. The second one means: about delivery.
+
+00:45.684 --> 00:53.995
+The question gets 0.9 and 0.1. The limescale page gets 0.8 and 0.2.
+
+00:54.195 --> 01:00.608
+Now compare the directions. This is called cosine similarity. One means: the same direction.
+
+01:00.808 --> 01:08.995
+Limescale scores 0.99. Express delivery scores only 0.22. So limescale wins.
+
+01:09.195 --> 01:14.307
+Real vectors have hundreds of numbers or more, and nobody can name each of them.
+
+01:14.907 --> 01:19.269
+Three rules. Use the same model for the pages and for the questions.
+
+01:19.469 --> 01:23.633
+If you change the model, you must turn every page into numbers again.
+
+01:23.833 --> 01:29.713
+And test it in your own language, with your own questions. A public ranking is only a hint.
+
+01:30.313 --> 01:34.757
+How much memory does this need? Say you have one million pieces of text.
+
+01:34.957 --> 01:40.204
+Each vector has 1,024 numbers, and each number takes 4 bytes.
+
+01:40.404 --> 01:45.635
+That makes about 4 gigabytes. Shorter vectors save a lot, and lose only a little.
+
+01:46.235 --> 01:51.105
+Now, how do we find the nearest ones? The honest way: compare with all of them.
+
+01:51.305 --> 01:55.721
+With some thousands of pieces, that is fast enough. And it never misses.
+
+01:55.921 --> 02:00.439
+With millions, it gets slow. Then you need an index, which takes shortcuts.
+
+02:01.039 --> 02:05.568
+The first kind is HNSW. Neighbours are joined by links.
+
+02:05.768 --> 02:09.600
+You start somewhere, and always step to a neighbour that is closer.
+
+02:09.800 --> 02:14.700
+A few steps, and you are there. It is fast, but the links need extra memory.
+
+02:15.300 --> 02:19.577
+The second kind is IVF. It sorts all vectors into groups.
+
+02:19.777 --> 02:23.332
+Then it searches only the groups that are nearest to the question.
+
+02:23.532 --> 02:28.474
+But a good page near the border can be missed. Search more groups, and you miss less.
+
+02:29.074 --> 02:32.559
+In Python, the exact way needs only a few lines.
+
+02:32.759 --> 02:36.621
+Turn all pages into vectors, and make each one length one.
+
+02:36.821 --> 02:38.554
+Do the same with the question.
+
+02:38.754 --> 02:42.172
+Multiply. Now you have one score for each page.
+
+02:42.372 --> 02:44.035
+And take the five highest.
+
+02:44.635 --> 02:50.533
+Common mistakes. One: a new model for the questions, but old vectors for the pages.
+
+02:50.733 --> 02:54.653
+Two: buying a big vector database for two thousand pages.
+
+02:54.853 --> 03:00.984
+Three: hoping that meaning search finds exact codes. It often does not. See the next part.
+
+03:01.584 --> 03:07.446
+Your turn. You have 3,000 pieces of text. Which search do you start with?
+
+03:07.646 --> 03:10.077
+Stop the video here, if you want to think.
+
+03:10.277 --> 03:16.165
+It is C. Compare with all of them. It is simple, exact, and fast enough at this size.
+
+03:16.765 --> 03:19.614
+Remember. Similar meaning, similar numbers.
+
+03:19.814 --> 03:22.250
+One model for pages and questions.
+
+03:22.450 --> 03:25.389
+And an index only when you really need the speed.

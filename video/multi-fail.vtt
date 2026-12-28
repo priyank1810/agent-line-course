@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00.800 --> 00:05.016
+Five reports, and all five say: the cups cost 4 dollars. Wonderful!
+
+00:05.216 --> 00:08.060
+Yes! The first one wrote 4. The others copied it.
+
+00:08.260 --> 00:13.115
+The cups cost 40 dollars. One wrong number, and five agents that agree.
+
+00:13.315 --> 00:16.645
+Today: six ways that teams fail, and what helps.
+
+00:17.245 --> 00:22.680
+One: the same work twice. Three workers search, and all three open the same page.
+
+00:22.880 --> 00:25.572
+You pay three times, and you know one thing.
+
+00:25.772 --> 00:32.163
+So give clear, separate jobs. A: shops 1 to 3. B: 4 to 6. C: 7 to 9.
+
+00:32.763 --> 00:41.428
+Two: choices that do not fit. One writes 36 euros for 250 cups. One writes 40 dollars for 300.
+
+00:41.628 --> 00:45.207
+Which one is cheaper? Now somebody must do the work again.
+
+00:45.407 --> 00:51.418
+So put the same rules in every hand-off: in dollars, for 300 cups, with delivery.
+
+00:52.018 --> 00:58.572
+Three: too many workers. Anthropic saw this in early tests: 50 helpers for a simple question.
+
+00:58.772 --> 01:06.434
+Say one worker costs 8 cents. One small fact, with 20 workers: 1 dollar 60. With one: 8 cents.
+
+01:06.634 --> 01:12.276
+So give the lead a rule for size. For a fact: 1. For a comparison: 2 to 4.
+
+01:12.876 --> 01:15.934
+Four: endless talk. Thank you! No, thank you!
+
+01:16.134 --> 01:23.284
+And each message reads all the others again. Ten messages with 200 tokens make 11 thousand.
+
+01:23.484 --> 01:27.600
+So set a limit: three rounds. And say who has the last word.
+
+01:28.200 --> 01:34.254
+Five: an error spreads. The first agent reads 4 and not 40. Four others copy it.
+
+01:34.454 --> 01:39.924
+The lead counts: five of five say the same. But it is only one source, not five.
+
+01:40.124 --> 01:46.259
+So every number needs its source. And the lead looks at the sources, before it joins the reports.
+
+01:46.459 --> 01:52.731
+B and C only read A's report. So we open the page itself. It says 40 dollars.
+
+01:53.331 --> 01:58.980
+Six: nobody is responsible. B has tested it, thinks A. It was C, thinks B.
+
+01:59.180 --> 02:03.911
+So write one name behind each check. Not: the team. But: agent C.
+
+02:04.111 --> 02:08.989
+And agent C must show it: this is what I tested, and this was the result.
+
+02:09.589 --> 02:16.472
+Researchers have studied such teams in 7 frameworks. They found 14 kinds of failure, in three groups.
+
+02:16.672 --> 02:22.312
+A bad plan for the system. Agents that misunderstand each other. And missing checks.
+
+02:22.512 --> 02:27.665
+So a stronger model alone is often not enough. Good organisation helps more.
+
+02:28.265 --> 02:33.148
+The check before joining, in code. First: does each report have a source?
+
+02:33.348 --> 02:39.009
+Is it a source that another one already used? Then it is a copy, and not a second proof.
+
+02:39.209 --> 02:43.417
+And is the price in dollars? Every problem goes back to the worker.
+
+02:44.017 --> 02:47.811
+Common mistakes. One: all agree, so it must be right.
+
+02:48.011 --> 02:50.825
+Two: it is slow, so we add more workers.
+
+02:51.025 --> 02:55.022
+Three: the team is responsible. That means: nobody is.
+
+02:55.622 --> 03:00.251
+Your turn. Five reports show the same price. What do you check first?
+
+03:00.451 --> 03:02.881
+Stop the video here, if you want to think.
+
+03:03.081 --> 03:07.942
+It is C. Look at the sources. Maybe it is one source, five times.
+
+03:08.542 --> 03:11.744
+Remember. Clear jobs, and the same rules for all.
+
+03:11.944 --> 03:14.421
+A limit for workers, and for talking.
+
+03:14.621 --> 03:16.869
+Five copies are not five proofs.

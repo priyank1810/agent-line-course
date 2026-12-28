@@ -1,0 +1,136 @@
+WEBVTT
+
+00:00.800 --> 00:04.157
+You worked all night on my price list. Is it ready?
+
+00:04.357 --> 00:07.629
+Almost! I looked at the same page 400 times.
+
+00:07.829 --> 00:12.182
+Nobody told it to stop. And the bill for the night is 60 dollars.
+
+00:12.382 --> 00:16.909
+Today: the loop. The heart of every harness, and how to stop it in time.
+
+00:17.509 --> 00:22.446
+A model can only write text. It cannot open a file, or send an email.
+
+00:22.646 --> 00:25.751
+So the harness runs a loop. First, call the model.
+
+00:25.951 --> 00:30.117
+The model answers: please open this file. The harness opens it.
+
+00:30.317 --> 00:34.295
+The result goes back to the model. And then again, from the start.
+
+00:34.495 --> 00:39.383
+The model never remembers. The harness sends all the notes again, each time.
+
+00:39.983 --> 00:44.439
+Let us watch one run. Meera asks: put the new tea on the price list.
+
+00:44.639 --> 00:48.567
+Call one. The model wants to read two files at the same time.
+
+00:48.767 --> 00:54.771
+The harness runs both, and gives both results back. If one is missing, the next call fails.
+
+00:54.971 --> 00:57.931
+Call two. The model wants to write the new line.
+
+00:58.131 --> 01:03.060
+Call three. No tool this time. Only a text: finished. So the loop ends.
+
+01:03.660 --> 01:08.964
+But finished is not the only reason to stop. After each call, look at the reason.
+
+01:09.164 --> 01:11.325
+Finished: give the answer to Meera.
+
+01:11.525 --> 01:13.588
+Tools: run them, and go on.
+
+01:13.788 --> 01:18.809
+Cut off: the answer was too long. Half a file is not a file. Never use it.
+
+01:19.009 --> 01:23.777
+Declined: the model does not want to do this. Do not ask again and again.
+
+01:23.977 --> 01:27.642
+Context full: clean up first. Part 4 shows how.
+
+01:28.242 --> 01:31.328
+Now the brakes. Count four things in your own code.
+
+01:31.528 --> 01:33.237
+Steps. Money. Time.
+
+01:33.437 --> 01:38.841
+And repeats. The same tool, with the same values, three times? Something is wrong.
+
+01:39.041 --> 01:44.357
+Then tell the model: you did this already, try another way. If it goes on, stop.
+
+01:44.557 --> 01:49.330
+Why in code? Because a model that is lost does not know that it is lost.
+
+01:49.930 --> 01:55.263
+Back to the night. 400 steps, 15 cents each. That makes 60 dollars.
+
+01:55.463 --> 01:59.005
+With a limit of 20 steps, it is 3 dollars at most.
+
+01:59.205 --> 02:01.903
+And the repeat check would have stopped it at step 4.
+
+02:02.503 --> 02:05.197
+Wait! I meant the green tea, not the black one.
+
+02:05.397 --> 02:10.888
+A good loop also listens while it works. Before each call, it looks for new messages.
+
+02:11.088 --> 02:15.575
+A correction at step 5 is cheap. A complaint at step 50 is not.
+
+02:16.175 --> 02:19.912
+Here is the loop in code. The limit for steps comes first.
+
+02:20.112 --> 02:22.349
+Call the model, and look at the reason.
+
+02:22.549 --> 02:28.045
+Finished? Give the text back. Any other reason, except tools? Stop, and say why.
+
+02:28.245 --> 02:31.482
+Run all tools, and add all results to the notes.
+
+02:31.682 --> 02:35.972
+Too expensive? Leave the loop, and tell honestly what is still open.
+
+02:36.572 --> 02:40.614
+Common mistakes. One: while true. A loop without any limit.
+
+02:40.814 --> 02:47.324
+Two: the limit is only in the prompt. Please stop after 20 steps. The model cannot count well.
+
+02:47.524 --> 02:53.014
+Three: at the limit, it says nothing. Then nobody knows what is finished, and what is not.
+
+02:53.614 --> 02:58.942
+Your turn. The model asks for three tools at once. What must the harness send back?
+
+02:59.142 --> 03:01.572
+Stop the video here, if you want to think.
+
+03:01.772 --> 03:06.560
+It is C. Every request needs an answer. An error is an answer, too.
+
+03:07.160 --> 03:11.088
+Remember. The loop is simple: call, act, look, repeat.
+
+03:11.288 --> 03:13.393
+Look at the reason after each call.
+
+03:13.593 --> 03:16.933
+And count steps, money, time and repeats in code.

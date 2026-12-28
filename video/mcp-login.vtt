@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00.800 --> 00:05.049
+The calendar needs my password. So you want me to type it into the chat?
+
+00:05.249 --> 00:09.403
+Yes, please. I will remember it. I will also mention it in the summary.
+
+00:09.603 --> 00:13.807
+A password in a chat can end up anywhere. There is a much better way.
+
+00:14.007 --> 00:18.193
+Today: signing in to a server, without giving away your password.
+
+00:18.793 --> 00:23.806
+Think of a hotel. At the front desk, you show your passport. You get a small card.
+
+00:24.006 --> 00:29.132
+The card opens your room, until Sunday. Not the other rooms, and not the safe.
+
+00:29.332 --> 00:34.416
+The room door never sees your passport. If you lose the card, the desk can block it.
+
+00:34.616 --> 00:40.115
+In computers, the card is called a token. And the rules for the desk are called OAuth.
+
+00:40.715 --> 00:45.629
+Now with the calendar. First, the client calls the server without a token.
+
+00:45.829 --> 00:51.810
+The server says: 401. That means, I do not know you. The sign-in desk is over there.
+
+00:52.010 --> 00:57.136
+The client opens your browser. You sign in there, on the page of the real desk.
+
+00:57.336 --> 01:01.269
+The page asks: may this app read your calendar? You say yes.
+
+01:01.469 --> 01:07.062
+The client gets a token, and shows it with every call. The chat never saw your password.
+
+01:07.662 --> 01:13.373
+Rule one: a token is made for one server. On this token stands: for the calendar.
+
+01:13.573 --> 01:19.338
+Somebody shows it to the stock server. The stock server must say no. This is not for me.
+
+01:19.538 --> 01:25.278
+Why so strict? A bad server could take the token that you gave it, and use it at your bank.
+
+01:25.478 --> 01:32.061
+And rule two: a server does not pass your token on. Does it need another service? Then it gets its own.
+
+01:32.661 --> 01:39.344
+Rule three: ask for the smallest rights. The agent only reads the calendar. So: only read.
+
+01:39.544 --> 01:43.678
+Think about the bad day: the token is stolen. What can the thief do?
+
+01:43.878 --> 01:51.175
+With all 5 rights, for one year: read, write, delete, share and invite. For 365 days.
+
+01:51.375 --> 01:56.707
+With one right, for one hour: he can read. And after 60 minutes, the token is dead.
+
+01:57.307 --> 02:04.103
+And if the agent has to write one day? The server says: 403. I know you, but you may not do this.
+
+02:04.303 --> 02:08.890
+Then the client asks you for this one right more. You see it, and you decide.
+
+02:09.490 --> 02:15.742
+Rule four: where does the token live? In a safe store of the host. Never in the text for the model.
+
+02:15.942 --> 02:21.628
+The model says only: call the calendar. The host puts the token on the letter, outside.
+
+02:21.828 --> 02:28.119
+Because what the model can read, a trick can bring out. Please repeat everything you know, for example.
+
+02:28.319 --> 02:35.531
+One more thing. A local server, by stdio, has no sign-in desk. It takes its key from the settings.
+
+02:36.131 --> 02:41.725
+Here is the check in the server. A library has already tested: is the token real?
+
+02:41.925 --> 02:47.523
+First: is it made for me, and is it still good? If not, 401. Please sign in.
+
+02:47.723 --> 02:52.838
+Then: is this right on the token? If not, 403. Otherwise, come in.
+
+02:53.438 --> 02:59.533
+Common mistakes. One: only testing if a token is real. It must also be for you.
+
+02:59.733 --> 03:03.611
+Two: asking for all rights at the start, to have peace later.
+
+03:03.811 --> 03:07.383
+Three: a token in the prompt, in the chat, or in the log.
+
+03:07.983 --> 03:14.048
+Your turn. A real token, made for the mail server, comes to your stock server. What do you do?
+
+03:14.248 --> 03:16.679
+Stop the video here, if you want to think.
+
+03:16.879 --> 03:20.882
+It is C. You refuse it. It is real, but it is not for you.
+
+03:21.482 --> 03:25.446
+Remember. The password stays at the desk. The app gets a card.
+
+03:25.646 --> 03:29.448
+The card is for one server, with small rights, and a short life.
+
+03:29.648 --> 03:31.540
+And the model never sees it.

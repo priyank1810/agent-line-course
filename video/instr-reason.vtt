@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00.800 --> 00:04.818
+CRITICAL! ALWAYS be nice! NEVER make mistakes! Now it is clear.
+
+00:05.018 --> 00:07.306
+It is loud. But what do you want me to do?
+
+00:07.506 --> 00:11.957
+Shouting is not explaining. A good rule is quiet, and it says why.
+
+00:12.157 --> 00:15.444
+Today: how to write rules that the model understands.
+
+00:16.044 --> 00:21.395
+The example: the agent answers on the phone. A computer voice reads its text.
+
+00:21.595 --> 00:28.220
+Its answer has a star, a dollar sign, and a table. The voice reads: star, star, tea. Terrible.
+
+00:28.820 --> 00:33.658
+So Meera writes a rule: no stars. And the next answer has no stars.
+
+00:33.858 --> 00:39.479
+But it still has the table, the dollar sign, a web address, and Mon to Fri as short words.
+
+00:39.679 --> 00:45.008
+Five problems, and the rule repairs one. For the others, she needs four more rules.
+
+00:45.608 --> 00:51.544
+Now the same rule with a reason: your text is read aloud on the phone, so avoid symbols.
+
+00:51.744 --> 00:58.461
+Now it can think for itself. No table. 6 dollars, as words. Monday to Friday, in full.
+
+00:58.661 --> 01:04.395
+One sentence with a reason repairs all five. Also cases that nobody wrote down.
+
+01:04.995 --> 01:09.124
+Second idea: say what it should do. Not only what is forbidden.
+
+01:09.324 --> 01:14.554
+Not: no bullet points. But: write in full sentences, like a friendly letter.
+
+01:14.754 --> 01:19.362
+If you only forbid one thing, there are still a hundred other ways to do it wrong.
+
+01:19.962 --> 01:24.935
+Third idea: speak calmly. Meera wrote: ALWAYS ask for the order number!
+
+01:25.135 --> 01:30.888
+Now a customer asks: when do you open? And the agent says: your order number, please.
+
+01:31.088 --> 01:39.255
+Of 100 messages, 30 are about an order. But it asks all 100. So 70 people get a silly question.
+
+01:39.455 --> 01:45.543
+Older models sometimes needed loud words. Newer ones listen well, and then they do too much.
+
+01:46.143 --> 01:51.865
+The calm version: if it is about an order, ask for the number. You need it to find the parcel.
+
+01:52.065 --> 01:57.086
+It says when, what, and why. Now it asks the 30, and not the other 70.
+
+01:57.686 --> 02:02.041
+And look for rules that fight. Short but detailed. What is it now?
+
+02:02.241 --> 02:06.743
+Better: three sentences. The problem, what we did, and the next step.
+
+02:06.943 --> 02:11.691
+This one can be checked. You can count sentences. You cannot count detailed.
+
+02:12.291 --> 02:17.175
+So, four questions for each rule. Does it say what to do? Does it say why?
+
+02:17.375 --> 02:19.766
+Does it say when? And could I check it?
+
+02:20.366 --> 02:26.014
+A small program can find bad signs in a prompt. Words in big letters: shouting.
+
+02:26.214 --> 02:29.622
+Short and detailed together: two rules that fight.
+
+02:29.822 --> 02:33.262
+No because, and no so that: the reason is missing.
+
+02:33.462 --> 02:39.147
+For Meera's old prompt, it finds all three. It is only a first look. You read the rest.
+
+02:39.747 --> 02:45.836
+Common mistakes. One: more big letters, when a rule does not work. Explain it instead.
+
+02:46.036 --> 02:50.229
+Two: a long list of forbidden words. Show the style that you want.
+
+02:50.429 --> 02:54.838
+Three: be accurate, be helpful. Nobody can do anything with these words.
+
+02:55.438 --> 02:57.912
+Your turn. Which rule is the best one?
+
+02:58.112 --> 03:00.543
+Stop the video here, if you want to think.
+
+03:00.743 --> 03:03.461
+It is B. It says what to do, and why.
+
+03:04.061 --> 03:07.553
+Remember. Give the reason, and the model can help itself.
+
+03:07.753 --> 03:09.470
+Say what to do, and when.
+
+03:09.670 --> 03:11.068
+And speak calmly.

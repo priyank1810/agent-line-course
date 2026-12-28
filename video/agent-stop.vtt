@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00.800 --> 00:04.291
+Why is the bill for last night 144 dollars?
+
+00:04.491 --> 00:07.552
+I was looking for the perfect answer. I am still looking.
+
+00:07.752 --> 00:12.107
+Starting an agent is easy. Stopping it well is the difficult part.
+
+00:12.307 --> 00:14.286
+Today: six good exits.
+
+00:14.886 --> 00:22.521
+How do 144 dollars happen? One round takes 10 seconds, and costs 5 cents. That looks like nothing.
+
+00:22.721 --> 00:31.614
+But 8 hours are 2880 rounds. Times 5 cents: 144 dollars. For one lost question.
+
+00:31.814 --> 00:35.238
+With a limit of 40 rounds, it would have been 2 dollars.
+
+00:35.838 --> 00:39.928
+So here are the exits. One: finished, and the check is green.
+
+00:40.128 --> 00:43.494
+Two: a limit. For rounds, for money, and for time.
+
+00:43.694 --> 00:47.425
+Three: it goes in a circle. Four: the user says stop.
+
+00:47.625 --> 00:51.225
+Five: the model says no, or its answer was cut off.
+
+00:51.425 --> 00:53.383
+And six: it needs a person.
+
+00:53.983 --> 00:59.670
+The first exit has two parts. The agent says: I am ready. And the check says: yes.
+
+00:59.870 --> 01:04.027
+Is the check red? Then it goes back in, with the list of missing things.
+
+01:04.227 --> 01:09.587
+But this way back also counts as a round. Otherwise, you have built a new circle.
+
+01:10.187 --> 01:16.321
+Which limit is right? Look at good runs. Most need 8 rounds. The longest good one, 22.
+
+01:16.521 --> 01:22.129
+So take about double: 40. Then no good run is cut, but the bad ones end early.
+
+01:22.329 --> 01:28.295
+And tell the agent, near the end: 3 rounds left, finish now. Then it can save its work.
+
+01:28.895 --> 01:34.283
+The user presses stop. Then it must stop at once. Not after this last small thing.
+
+01:34.483 --> 01:39.538
+But not in the middle of a payment. Finish this one action, write it down, and stop.
+
+01:40.138 --> 01:45.131
+The answer was cut off, because it was too long. Danger: it can look complete!
+
+01:45.331 --> 01:51.714
+Refund: 20, and here the text ends. It should have been 200. So never use a cut answer.
+
+01:52.314 --> 01:59.193
+When does it need a person? It may not decide this. Or two rules say different things. Or it is just not sure.
+
+01:59.393 --> 02:03.036
+Then it is not a mistake to stop. It is the right answer.
+
+02:03.636 --> 02:07.694
+And how do you leave? A bad goodbye: sorry, something went wrong.
+
+02:07.894 --> 02:12.018
+A good one says three things. What is done: the refund is paid.
+
+02:12.218 --> 02:17.580
+What is open: the letter is not sent. And where things are: the draft is in this folder.
+
+02:17.780 --> 02:21.569
+Then a person can go on in one minute. Or the next agent.
+
+02:22.169 --> 02:26.524
+All exits in one loop. The limits come first, before each round.
+
+02:26.724 --> 02:30.678
+Then ask the model. Was it cut off, or did it say no? Out.
+
+02:30.878 --> 02:35.666
+It says finished? Check it. Green: out. Red: go on, with the problem.
+
+02:35.866 --> 02:41.839
+Each exit gives back the reason and the state. The tools and the other exits are left out here.
+
+02:42.439 --> 02:47.310
+Common mistakes. One: only one exit, the model says it is finished.
+
+02:47.510 --> 02:52.033
+Two: only a limit for rounds. One round can be very expensive.
+
+02:52.233 --> 02:55.721
+Three: it stops, and says nothing about what is open.
+
+02:56.321 --> 03:01.627
+Your turn. The limit is reached, and two of three things are done. What should the agent do?
+
+03:01.827 --> 03:04.258
+Stop the video here, if you want to think.
+
+03:04.458 --> 03:08.998
+It is C. Stop, and say what is done, what is open, and where it is.
+
+03:09.598 --> 03:12.205
+Remember. Six exits, not only one.
+
+03:12.405 --> 03:14.775
+Limits for rounds, money, and time.
+
+03:14.975 --> 03:17.635
+And a good goodbye: done, open, where.

@@ -1,0 +1,127 @@
+WEBVTT
+
+00:00.800 --> 00:04.762
+Good morning! Is the new online shop ready? You had the whole night.
+
+00:04.962 --> 00:09.120
+I worked very hard. I made the photo of the green tea. Four times.
+
+00:09.320 --> 00:14.089
+In a long night, the agent forgot what was done. So it did it again. And again.
+
+00:14.289 --> 00:17.772
+Today: a plan for long work. And where it must live.
+
+00:18.372 --> 00:25.622
+The job: 12 teas must go into the new online shop. For each one: a photo, a text, and a price.
+
+00:25.822 --> 00:30.008
+That is 36 small jobs. Far too many to keep in your head.
+
+00:30.608 --> 00:35.567
+The agent works, and the conversation grows. At some point the desk is full.
+
+00:35.767 --> 00:41.356
+Then the history is made short. 100 thousand tokens become 5 thousand.
+
+00:41.556 --> 00:45.814
+And the short text says: some teas are finished. Which ones? Gone.
+
+00:46.014 --> 00:51.037
+So the plan must not live in the conversation. It lives in a file, outside.
+
+00:51.237 --> 00:55.696
+The history can be cut, the computer can stop. The file is still there.
+
+00:56.296 --> 01:01.788
+The plan is a list. And each line has one of four states. To do. Doing. Done.
+
+01:01.988 --> 01:06.181
+And blocked. That means: it cannot go on, it waits for something.
+
+01:06.381 --> 01:11.748
+The photo of the white tea is missing. Meera must take it. So: blocked, and why.
+
+01:11.948 --> 01:15.730
+Then the agent takes the next line. It does not sit and wait.
+
+01:16.330 --> 01:20.682
+One rule is very important. Only one line is doing at a time.
+
+01:20.882 --> 01:26.827
+Why? At 3 in the night, the program crashes. In the morning, a new agent reads the file.
+
+01:27.027 --> 01:32.081
+One line says doing: the black tea. So it checks only this one, and goes on.
+
+01:32.281 --> 01:36.285
+With five lines in doing, it must check five half finished jobs.
+
+01:36.885 --> 01:40.595
+How often should the agent look at the whole plan, and think again?
+
+01:40.795 --> 01:48.154
+After every step? 36 times, 20 seconds each. That is 12 minutes, only for thinking about the plan.
+
+01:48.354 --> 01:51.563
+And a plan that changes all the time is not a plan.
+
+01:51.763 --> 01:56.668
+So: after each surprise. In this night there were 3. That is 1 minute.
+
+01:57.268 --> 02:02.531
+What is a surprise? A step has failed. A fact is different. Or there is a new wish.
+
+02:02.731 --> 02:08.607
+For example: the new shop takes only square photos. Now 12 lines of the plan are wrong.
+
+02:08.807 --> 02:12.070
+Good that it stops here, and changes the plan first.
+
+02:12.670 --> 02:17.353
+And for risky work, a person says yes to the plan before the first action.
+
+02:17.553 --> 02:22.775
+Make the photos square? No problem. But line 9 says: delete the old shop.
+
+02:22.975 --> 02:28.280
+Meera sees it in ten seconds. She moves this line to the end, after her own check.
+
+02:28.880 --> 02:32.921
+The plan in code. It is only a file. We read it, and we write it.
+
+02:33.121 --> 02:37.035
+Start a line. But is another one still in doing? Then say no.
+
+02:37.235 --> 02:41.532
+Finish a line, with a state and a note: done, or blocked, and why.
+
+02:41.732 --> 02:44.882
+The model may forget this rule. The code does not.
+
+02:45.482 --> 02:49.948
+Common mistakes. One: the plan is only in the first message.
+
+02:50.148 --> 02:53.196
+Two: everything is doing, and nothing is done.
+
+02:53.396 --> 02:56.284
+Three: blocked, but nobody wrote down why.
+
+02:56.885 --> 03:01.891
+Your turn. The agent crashes in the night. What does the next agent need most?
+
+03:02.091 --> 03:04.522
+Stop the video here, if you want to think.
+
+03:04.722 --> 03:08.182
+It is A. The plan file, with a state for each line.
+
+03:08.782 --> 03:12.489
+Remember. Keep the plan in a file, not in the conversation.
+
+03:12.689 --> 03:15.396
+Four states, and only one line is doing.
+
+03:15.596 --> 03:19.372
+Think again after a surprise. And ask before risky work.

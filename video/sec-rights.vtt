@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00.800 --> 00:03.772
+A customer saw the orders of all other customers!
+
+00:03.972 --> 00:07.098
+I have one key for everything. It was easier that way.
+
+00:07.298 --> 00:11.992
+The customer had no key. But the agent opened every door for the customer.
+
+00:12.192 --> 00:16.234
+Today: rights and identity. Who may do what, and for how long?
+
+00:16.834 --> 00:21.609
+This is Ben, a customer. Ben cannot open the order book. That is right.
+
+00:21.809 --> 00:25.906
+But Ben can ask the agent. And the agent has the master key.
+
+00:26.106 --> 00:30.156
+So Ben gets, through the agent, what Ben could never get alone.
+
+00:30.356 --> 00:36.614
+This problem is old. It is called the confused deputy: a helper with more power than the asker.
+
+00:37.214 --> 00:42.352
+So here is the rule. The agent works with the rights of the user, or with fewer.
+
+00:42.552 --> 00:49.205
+In practice, ask three questions. May this user do it? May this agent do it? Does the task need it?
+
+00:49.405 --> 00:54.090
+Meera, the user, may do all four things. The mail agent may not delete.
+
+00:54.290 --> 00:58.322
+And this task, answer a letter, only needs reading and sending.
+
+00:58.522 --> 01:03.718
+A right counts only with three times yes. So two are left: read, and send.
+
+01:04.318 --> 01:09.546
+Next question: how long does a key work? Many keys work for a year, or for ever.
+
+01:09.746 --> 01:13.163
+Make a key for one task. It works for 15 minutes.
+
+01:13.363 --> 01:20.721
+One year has 35040 times 15 minutes. So a stolen key is useful for a very short time.
+
+01:20.921 --> 01:26.501
+And write into the key what it is for: order 8812, only reading.
+
+01:27.101 --> 01:32.219
+Where is the key? Never in the prompt. What a model can read, it can also tell.
+
+01:32.419 --> 01:37.126
+Your code adds the key outside. Harness, part 6, shows this doorman.
+
+01:37.726 --> 01:43.099
+Next: names. Meera has three agents, and all use one account. Look at the log.
+
+01:43.299 --> 01:49.367
+Shop agent deleted 12 orders. Which of the three was it, and for whom? Nobody knows.
+
+01:49.567 --> 01:56.433
+Now each agent has its own name. Mail agent, for Meera, task 51. You find it in a minute.
+
+01:56.633 --> 02:00.451
+And you can stop this one agent. The other two go on working.
+
+02:01.051 --> 02:06.931
+Last idea: rights can become fewer during the work. The agent starts with read and send.
+
+02:07.131 --> 02:12.609
+Then it opens a letter from a stranger. From now on, sending needs a yes from Meera.
+
+02:12.809 --> 02:18.295
+And this stays until the end of this conversation. The strange text is still in its head.
+
+02:18.895 --> 02:23.670
+In code. The three lists come together, and only the common part is left.
+
+02:23.870 --> 02:27.213
+And the key gets an end: now, plus 15 minutes.
+
+02:27.414 --> 02:32.222
+Before every action: is the key too old? Is this right not on it? Then no.
+
+02:32.422 --> 02:36.773
+And after a strange text, the dangerous actions go to a person.
+
+02:37.374 --> 02:43.141
+Common mistakes. One: one powerful account for all agents, and all customers.
+
+02:43.341 --> 02:48.116
+Two: a test key that can do everything, and it is still there in the real shop.
+
+02:48.316 --> 02:53.728
+Three: rights only grow. Look at them every month, and take back what nobody used.
+
+02:54.328 --> 02:59.420
+Your turn. An agent answers a customer in the chat. Which rights should it have?
+
+02:59.620 --> 03:02.051
+Stop the video here, if you want to think.
+
+03:02.251 --> 03:08.172
+It is A. The rights of this customer, or fewer. Then nobody gets more through the agent.
+
+03:08.772 --> 03:11.555
+Remember. The rights of the user, or fewer.
+
+03:11.755 --> 03:14.990
+Short keys, for one task, and never in the prompt.
+
+03:15.190 --> 03:19.561
+Every agent has its own name, and fewer rights after strange text.

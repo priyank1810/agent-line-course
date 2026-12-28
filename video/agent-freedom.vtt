@@ -1,0 +1,130 @@
+WEBVTT
+
+00:00.800 --> 00:04.733
+You gave a customer 900 dollars back! Without asking me!
+
+00:04.933 --> 00:08.695
+But yesterday, you were angry because I asked about 3 dollars.
+
+00:08.895 --> 00:13.045
+Both are right. It is not about yes or no. It is about how much.
+
+00:13.245 --> 00:15.941
+Today: how much freedom does an agent get?
+
+00:16.541 --> 00:20.776
+There are five levels. One: it only suggests. A person does it.
+
+00:20.976 --> 00:23.751
+Two: it asks each time, and then it acts.
+
+00:23.951 --> 00:27.365
+Three: small things alone, big things after a yes.
+
+00:27.565 --> 00:30.858
+Four: it acts, and you read a report in the evening.
+
+00:31.058 --> 00:36.871
+Five: it works alone, inside hard limits. And an alarm rings, if something is strange.
+
+00:37.471 --> 00:41.291
+Which level is right? Do not ask: how clever is the model?
+
+00:41.491 --> 00:45.897
+Ask two other questions. How bad is a mistake? And can you undo it?
+
+00:46.097 --> 00:51.543
+Read an order: not bad at all. Alone. Write a draft: you can delete it. Alone.
+
+00:51.743 --> 00:58.397
+Send a letter: you cannot take it back. Ask. Delete a customer: very bad. Always ask, or never.
+
+00:58.997 --> 01:03.516
+Let us calculate. The agent is wrong in 1 of 100 cases.
+
+01:03.716 --> 01:10.806
+A refund of 5 dollars: on average, you lose 5 cents for each case. Asking a person costs more!
+
+01:11.006 --> 01:17.647
+A refund of 900 dollars: on average, 9 dollars for each case. Now asking is cheap.
+
+01:17.847 --> 01:23.023
+So put the border at a sum of money. For example: up to 20 dollars, alone.
+
+01:23.623 --> 01:29.650
+Why not ask always? It sounds safe. But after 50 questions, Meera only clicks yes.
+
+01:29.850 --> 01:33.525
+She does not read any more. So the one bad case goes through.
+
+01:33.725 --> 01:37.266
+Few questions, but good ones. That is safer than many.
+
+01:37.866 --> 01:45.971
+Start low. Then look at the numbers. For small refunds, Meera said yes in 198 of 200 cases.
+
+01:46.171 --> 01:51.303
+And look at the two times that she said no. Were they bad mistakes, or only taste?
+
+01:51.503 --> 01:56.250
+Only taste? Then go one level up. For this one action. Not for all.
+
+01:56.450 --> 02:00.720
+And after a big change, like a new model, go one level down again.
+
+02:01.320 --> 02:07.908
+Freedom needs a fence. 20 dollars for one refund. But 1000 refunds of 20 dollars?
+
+02:08.108 --> 02:11.781
+That is 20 thousand! So you also need a limit for the day.
+
+02:11.981 --> 02:16.631
+And a red button, that stops everything at once. Try it before you need it.
+
+02:17.231 --> 02:21.298
+How does a good question look? Not: may I use the tool refund?
+
+02:21.498 --> 02:32.600
+But: 900 dollars back to Tom, for order 8812, because the machine was broken. The rule says: up to 500. Yes, or no?
+
+02:32.800 --> 02:38.056
+What, how much, why, and what is strange. In five seconds, Meera can decide.
+
+02:38.656 --> 02:43.443
+The fence in code. This is not in the prompt. A prompt can be talked away.
+
+02:43.643 --> 02:47.007
+First the things that never go. The answer is no.
+
+02:47.207 --> 02:52.653
+Reading: alone. Small refunds: alone, as long as the day has money left.
+
+02:52.853 --> 02:57.242
+All the rest: ask. Also for actions that nobody has thought of.
+
+02:57.842 --> 03:01.497
+Common mistakes. One: one level for everything.
+
+03:01.697 --> 03:04.105
+Two: the limit is only in the prompt.
+
+03:04.305 --> 03:07.439
+Three: so many questions that nobody reads them.
+
+03:08.039 --> 03:11.661
+Your turn. What decides how much freedom an action gets?
+
+03:11.861 --> 03:14.291
+Stop the video here, if you want to think.
+
+03:14.491 --> 03:18.237
+It is C. How bad a mistake is, and if you can undo it.
+
+03:18.837 --> 03:21.374
+Remember. One level for each action.
+
+03:21.574 --> 03:24.661
+Limits are in code, for one case and for the day.
+
+03:24.861 --> 03:27.011
+And few questions, but good ones.

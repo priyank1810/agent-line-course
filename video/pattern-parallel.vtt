@@ -1,0 +1,136 @@
+WEBVTT
+
+00:00.800 --> 00:03.927
+Three kettles are ready. Why do you use only one?
+
+00:04.127 --> 00:08.596
+One after the other. So I never lose track. The last guest gets tea at 6.
+
+00:08.796 --> 00:13.509
+Some work must wait for other work. But kettles do not need to wait for kettles.
+
+00:13.709 --> 00:17.617
+Today: work at the same time. For speed, and for safety.
+
+00:18.217 --> 00:24.141
+A wedding order comes in. Four things to check. Is there enough tea? That takes 6 seconds.
+
+00:24.341 --> 00:30.842
+Is the date free? 9 seconds. What does the transport cost? 4. Is the customer known? 5.
+
+00:31.042 --> 00:33.708
+One after the other: 24 seconds.
+
+00:33.908 --> 00:38.259
+But no check needs the result of another. So start all four at once.
+
+00:38.459 --> 00:43.853
+Now it takes 9 seconds. As long as the slowest one. This is called sectioning.
+
+00:44.453 --> 00:50.380
+This has a funny effect. You make the transport check twice as fast: 2 seconds, not 4.
+
+00:50.580 --> 00:53.911
+What do you win? Nothing. You still wait for the date.
+
+00:54.111 --> 00:59.954
+But make the date check faster, 5 seconds, not 9. Then all is ready after 6.
+
+01:00.154 --> 01:06.164
+So always work on the slowest part. And give each part a time limit, or one can block all.
+
+01:06.764 --> 01:11.244
+When is this not possible? When one part needs the result of another.
+
+01:11.444 --> 01:16.389
+Write the offer, and translate the offer. You cannot translate what is not there.
+
+01:16.589 --> 01:20.940
+And one more danger. Four helpers write four parts of one letter.
+
+01:21.140 --> 01:26.767
+Each part is good. But two say hello, and two say goodbye. Somebody must join them.
+
+01:27.367 --> 01:33.784
+Now the second use. Not four different jobs, but the same job, three times. That is voting.
+
+01:33.984 --> 01:39.152
+Three checkers read each review for the website. May it go online? Yes or no.
+
+01:39.352 --> 01:45.979
+One checker alone finds 80 percent of the rude ones. But it also stops 10 percent of the good ones.
+
+01:46.579 --> 01:51.566
+With three, you need a rule. Rule one: one single no is enough to stop it.
+
+01:51.766 --> 01:55.737
+Rule two: the majority decides. Two of three must say no.
+
+01:56.337 --> 02:02.330
+Let us calculate. One no is enough: a rude text gets through only if all three miss it.
+
+02:02.530 --> 02:09.911
+0.2 times 0.2 times 0.2. So we find 99 percent. Wonderful!
+
+02:10.111 --> 02:20.895
+But a good text must pass three times. 0.9 times 0.9 times 0.9. So 27 percent of the good ones are stopped.
+
+02:21.095 --> 02:26.850
+And the majority? It finds 90 percent. And it stops only 3 percent of the good ones.
+
+02:27.450 --> 02:33.932
+What does this mean in real life? 1000 reviews. 980 are good, 20 are rude.
+
+02:34.132 --> 02:40.974
+One no is enough: nothing rude gets through. But 266 friendly customers are blocked.
+
+02:41.174 --> 02:46.594
+Majority: 2 rude ones get through. And only 27 friendly ones are blocked.
+
+02:46.794 --> 02:51.837
+For a tea shop, take the majority. For something dangerous, one no is enough.
+
+02:52.437 --> 02:56.641
+One warning. We calculated as if the three make different mistakes.
+
+02:56.841 --> 03:02.130
+But the same model with the same question often makes the same mistake, three times.
+
+03:02.330 --> 03:05.554
+So ask in different ways, or use different models.
+
+03:06.154 --> 03:10.599
+In code. Gather starts all checks at once, and waits for the last one.
+
+03:10.799 --> 03:14.358
+Rule one: any. One no is enough to stop the text.
+
+03:14.558 --> 03:16.410
+Rule two: more than half.
+
+03:17.010 --> 03:21.500
+Common mistakes. One: working on a part that is not the slowest.
+
+03:21.700 --> 03:25.296
+Two: parts that need each other, started at the same time.
+
+03:25.496 --> 03:30.338
+Three: asking the same model in the same way three times, and calling it safe.
+
+03:30.938 --> 03:37.741
+Your turn. Three parts take 4, 7 and 5 seconds, all at the same time. How long do you wait?
+
+03:37.941 --> 03:40.371
+Stop the video here, if you want to think.
+
+03:40.571 --> 03:44.382
+It is B. 7 seconds. You wait for the slowest one.
+
+03:44.982 --> 03:48.790
+Remember. At the same time: you wait for the slowest part.
+
+03:48.991 --> 03:52.685
+One no is safer. The majority blocks less good work.
+
+03:52.885 --> 03:54.668
+And ask in different ways.

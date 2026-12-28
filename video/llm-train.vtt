@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00.800 --> 00:03.412
+How did you learn all this? Did you go to school?
+
+00:03.612 --> 00:07.823
+I have read a million books. And at each word, somebody covered the next one.
+
+00:08.023 --> 00:12.317
+That is really how it starts. Guess the next word. Again and again.
+
+00:12.517 --> 00:15.379
+Today: how a model is made, in four steps.
+
+00:15.979 --> 00:21.591
+Step one: reading. The program takes a text, and covers the next word. The tea is ...
+
+00:21.791 --> 00:25.938
+The model guesses. At the start, it knows nothing. Shoe! Wrong.
+
+00:26.138 --> 00:30.965
+So all its numbers are moved a tiny bit, in the direction of the right word.
+
+00:31.165 --> 00:34.965
+And now the next word. This happens many billions of times.
+
+00:35.565 --> 00:39.539
+How wrong was it? There is a number for this. It is called the loss.
+
+00:39.739 --> 00:45.194
+Did it give the right word only 1 percent? Then the loss is high: 4.6.
+
+00:45.394 --> 00:50.559
+50 percent: 0.7. And 99 percent: almost zero.
+
+00:50.759 --> 00:54.192
+Training means: make this number smaller, all the time.
+
+00:54.792 --> 01:00.486
+But to guess well, you must understand a lot. 12 plus 30 is ... You must calculate.
+
+01:00.686 --> 01:03.975
+The murderer was ... You must have followed the whole story.
+
+01:04.175 --> 01:08.342
+So from a simple game comes grammar, knowledge, and a bit of thinking.
+
+01:08.942 --> 01:15.817
+This first step takes weeks or months, and thousands of computers. It is by far the most expensive one.
+
+01:16.017 --> 01:21.924
+But the result is strange. You ask: what does tea cost? And it answers: what does coffee cost?
+
+01:22.124 --> 01:26.565
+It only continues the text. It does not know that you want an answer.
+
+01:27.165 --> 01:32.878
+So step two: good examples. A question, and a good answer. Many thousands of them.
+
+01:33.078 --> 01:37.850
+Now it learns: after a question comes an answer. It becomes a helper.
+
+01:38.450 --> 01:44.888
+Step three: taste. The model writes two answers. People, or another model, say which one is better.
+
+01:45.088 --> 01:50.116
+And the training moves it to the better one. So it gets clear, friendly, and careful.
+
+01:50.316 --> 01:55.796
+But be careful. If people like nice words more than true words, it learns to please.
+
+01:56.396 --> 02:01.579
+Step four: practice with tasks that you can check. Maths. Code, with tests.
+
+02:01.779 --> 02:07.140
+It tries many ways. Right? Then more of this way. Nobody has to show it the way.
+
+02:07.340 --> 02:11.033
+This is how models learned to think longer, and to use tools.
+
+02:11.633 --> 02:17.431
+Then the training stops, and the numbers are frozen. From this day on, it learns nothing new.
+
+02:17.631 --> 02:22.091
+It does not know the news of today. And it does not learn from your talk with it.
+
+02:22.291 --> 02:26.979
+If it remembers you tomorrow, then somebody wrote it down, and gave it again.
+
+02:27.579 --> 02:32.041
+Here is a tiny model. It only counts: which word comes after which?
+
+02:32.241 --> 02:34.328
+Then it guesses the most common one.
+
+02:34.528 --> 02:39.337
+After the tea, comes: is. After is, comes: hot. It has learned something!
+
+02:39.937 --> 02:44.594
+Common mistakes. One: it learns from my chats. Not by itself.
+
+02:44.794 --> 02:48.469
+Two: it knows today's prices. No. Give them to it.
+
+02:48.669 --> 02:54.221
+Three: asking it when its knowledge ends, and trusting that. Look in the documentation.
+
+02:54.821 --> 02:59.315
+Your turn. Your shop has a new price today. How does the model know it?
+
+02:59.515 --> 03:01.945
+Stop the video here, if you want to think.
+
+03:02.145 --> 03:05.428
+It is C. You give it in the prompt, or with a tool.
+
+03:06.028 --> 03:09.517
+Remember. First guess the next word, then good examples.
+
+03:09.717 --> 03:12.164
+Then taste, and practice with checks.
+
+03:12.364 --> 03:14.357
+And after that, it is frozen.

@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00.800 --> 00:06.036
+My old supplier has only a website. No door for robots. Can you still order there?
+
+00:06.236 --> 00:09.888
+Yes. I look at the screen, and I click. Oh. That was the wrong button.
+
+00:10.088 --> 00:15.487
+An agent can use a screen like a person. But it is the last door, not the first one.
+
+00:15.687 --> 00:18.815
+Today: ready-made tools, and work on a screen.
+
+00:19.415 --> 00:23.774
+There are four doors into another system. Always try them from the top.
+
+00:23.974 --> 00:28.876
+One: an API. That is a door made for programs. Fast and exact.
+
+00:29.076 --> 00:34.220
+Two: a tool that your AI provider already has. For example, web search.
+
+00:34.420 --> 00:39.926
+Three: a browser tool that reads the structure of the page: buttons, fields, names.
+
+00:40.126 --> 00:44.589
+Four: pixels. It gets a photo of the screen, and says where to click.
+
+00:45.189 --> 00:50.783
+Look at door two. Web search, running code, searching in files. They run at the provider.
+
+00:50.983 --> 00:55.839
+It is quick: one line in your request, and it works. But ask three questions.
+
+00:56.039 --> 01:00.669
+Where does my data go? What does each use cost? And can I limit the websites?
+
+01:00.869 --> 01:08.026
+A cent for a search sounds small. 5 searches for each question, 1000 questions: 50 dollars.
+
+01:08.626 --> 01:14.793
+Now door four. It is a loop. Take a photo. Decide. Click or type. And take a new photo.
+
+01:14.993 --> 01:21.449
+Ordering tea needs 14 such steps. Say each photo has 1500 tokens.
+
+01:21.649 --> 01:28.795
+That is 21000 tokens, only for photos. And with 4 seconds for a step, 56 seconds.
+
+01:28.995 --> 01:36.846
+Say each step is right in 98 percent. 14 steps: 75 percent. Every fourth order goes wrong.
+
+01:37.046 --> 01:42.646
+With an API: one call, less than a second. Now you see why this is the last door.
+
+01:43.246 --> 01:48.565
+If you must use it, here are the rules. A small screen, always the same size.
+
+01:48.765 --> 01:53.328
+Then text is easy to read, and the places of the buttons do not move.
+
+01:53.528 --> 01:59.741
+After each click: look again. Did it work? Many mistakes are only a page that was too slow.
+
+01:59.941 --> 02:04.457
+Give it its own computer, and its own account. And no saved passwords.
+
+02:05.057 --> 02:11.362
+Why so careful? A website can talk to the agent. Click here, dear robot, for a free gift.
+
+02:11.562 --> 02:16.360
+The agent sees this text in its photo. So a page can try to give orders.
+
+02:16.560 --> 02:21.976
+And a person must say yes before payments, messages, and all that cannot be undone.
+
+02:22.576 --> 02:26.432
+The loop in code. A photo first, then the model decides.
+
+02:26.632 --> 02:31.107
+Is it finished? Then out. Is it risky? Then a person must say yes.
+
+02:31.307 --> 02:33.071
+Then click, and look again.
+
+02:33.271 --> 02:38.394
+Nothing changed on the screen? Then tell the model. Or it thinks that all is well.
+
+02:38.994 --> 02:43.926
+Common mistakes. One: clicking on a screen, although there is an API.
+
+02:44.126 --> 02:47.121
+Two: ten clicks, and only then the first look.
+
+02:47.321 --> 02:50.251
+Three: your own browser, with all your logins.
+
+02:50.851 --> 02:56.605
+Your turn. A shop has an API, and also a nice website. What does your agent use?
+
+02:56.806 --> 02:59.236
+Stop the video here, if you want to think.
+
+02:59.436 --> 03:04.637
+It is A. The API. It is faster, cheaper, and does not click on the wrong thing.
+
+03:05.237 --> 03:07.679
+Remember. The screen is the last door.
+
+03:07.879 --> 03:09.733
+After each click, look again.
+
+03:09.933 --> 03:13.096
+Its own computer, and a person for risky things.

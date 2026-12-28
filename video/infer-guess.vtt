@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00.800 --> 00:03.921
+You finish my sentences now? Before I say them?
+
+00:04.121 --> 00:07.956
+I guess the next four words. If they are right, we save a lot of time.
+
+00:08.156 --> 00:12.703
+A good guess is quick. And checking a guess is much faster than writing.
+
+00:12.903 --> 00:17.875
+Today: speculative decoding. A small model guesses, a big one checks.
+
+00:18.475 --> 00:23.451
+Writing is slow, because each token needs one trip through the whole big model.
+
+00:23.651 --> 00:28.599
+But in one trip, the big model can check many tokens at once. Like reading.
+
+00:28.799 --> 00:31.721
+So a small, quick model writes four words first.
+
+00:31.921 --> 00:34.646
+And the big model checks all four in one trip.
+
+00:35.246 --> 00:38.622
+Here is an example. The text so far: our tea is.
+
+00:38.822 --> 00:41.964
+The small model guesses: hot, and, very, cheap.
+
+00:42.164 --> 00:47.200
+The big model checks. Hot, yes. And, yes. Very, no. I would write: sweet.
+
+00:47.400 --> 00:52.602
+So we keep two words, and add the word of the big model. Three words in one trip.
+
+00:52.802 --> 00:56.295
+Cheap is thrown away, because it came after a wrong word.
+
+00:56.895 --> 01:01.950
+What if all four are right? Then we get even five. The big model adds one more.
+
+01:02.150 --> 01:06.598
+And if the first one is wrong? Then we still get one. Like without guessing.
+
+01:07.198 --> 01:11.840
+Does the text get worse? No. The big model decides about every word.
+
+01:12.040 --> 01:17.744
+With the exact method, the answers follow the same chances as before. Only faster.
+
+01:18.344 --> 01:23.321
+How much faster? Say, a guess is right in 80 of 100 cases.
+
+01:23.521 --> 01:26.779
+Then one trip gives 3.4 words on average.
+
+01:26.979 --> 01:33.123
+But guessing also costs time. Four small steps, 5 percent each. Together 20 percent.
+
+01:33.323 --> 01:40.058
+3.36 divided by 1.2 is 2.8. So 2.8 times faster.
+
+01:40.658 --> 01:46.884
+And with bad guesses? If only 30 of 100 are right, it is 1.2 times faster.
+
+01:47.084 --> 01:52.303
+With 10 of 100, it is even slower than before. The guessing was for nothing.
+
+01:52.903 --> 01:56.384
+So where does it work well? With text that is easy to guess.
+
+01:56.584 --> 02:00.865
+Code, lists, forms. And a text that repeats what is in the prompt.
+
+02:01.065 --> 02:04.229
+A poem is hard to guess. There, it helps less.
+
+02:04.829 --> 02:10.359
+There are other ways to guess. The big model gets small extra parts, and guesses itself.
+
+02:10.559 --> 02:14.883
+Or it copies the guess from the prompt. Good when you edit a long text.
+
+02:15.083 --> 02:20.483
+And in a full restaurant, with many users, it helps less. The machine is already busy.
+
+02:21.083 --> 02:25.784
+The calculation in code. First: how many words does one trip give?
+
+02:25.984 --> 02:29.939
+One for sure, and then one more for each guess that is still right.
+
+02:30.139 --> 02:33.859
+Divide by the time: one big trip, and four small ones.
+
+02:34.459 --> 02:40.066
+Common mistakes. One: a small model that is too different. It guesses badly.
+
+02:40.266 --> 02:44.798
+Two: too many guesses. After ten words, almost everything is wrong.
+
+02:44.998 --> 02:48.683
+Three: measuring with one user, and then serving a hundred.
+
+02:49.283 --> 02:53.184
+Your turn. What happens to the quality with the exact method?
+
+02:53.384 --> 02:55.814
+Stop the video here, if you want to think.
+
+02:56.014 --> 03:00.420
+It is A. The small model only suggests. The big one decides.
+
+03:01.020 --> 03:04.330
+Remember. Small model guesses, big model checks.
+
+03:04.530 --> 03:07.877
+Good guesses make it fast. Bad guesses cost time.
+
+03:08.077 --> 03:09.987
+So measure with your own texts.

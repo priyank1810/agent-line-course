@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00.800 --> 00:03.216
+You sent our big bill to the wrong address!
+
+00:03.416 --> 00:07.173
+The address was in the letter. I followed the plan, step by step.
+
+00:07.373 --> 00:11.176
+The plan was right. But a stranger had chosen the address.
+
+00:11.376 --> 00:16.692
+Today: four more designs. They all follow the data: where does this value come from?
+
+00:17.292 --> 00:22.121
+One idea is behind all of them. The agent has read a strange text.
+
+00:22.321 --> 00:26.769
+From now on, this text must not be able to start an important action.
+
+00:27.369 --> 00:32.090
+Design three is map-reduce. Meera has 40 offers from tea sellers.
+
+00:32.290 --> 00:38.337
+40 small readers open one offer each. They have no tools, and they do not see each other.
+
+00:38.537 --> 00:44.470
+Each may give back only a price, and yes or no: is it organic? Your code compares them.
+
+00:44.670 --> 00:49.919
+A bad offer can lie about its own price. But it cannot touch the other 39.
+
+00:50.519 --> 00:56.971
+Design four: two models. One reads, but has no hands. One acts, but does not see the text.
+
+00:57.171 --> 01:03.088
+The second one only says: show value 1 to Meera. It does not know what is in value 1.
+
+01:03.288 --> 01:06.753
+Guardrails, part 4, builds a simple form of this.
+
+01:07.353 --> 01:14.704
+Design five: forget the text. A customer writes a long message about order 8812.
+
+01:14.904 --> 01:22.371
+It becomes a short request: order 8812, status. Then the long message is thrown away.
+
+01:22.571 --> 01:26.611
+The next step never sees it. So a hidden order in it is gone, too.
+
+01:27.211 --> 01:32.554
+Design six is the most exact one. The trusted model writes a small program.
+
+01:32.754 --> 01:38.313
+And every value in it has a label. Who wrote this? Meera, our books, or a stranger?
+
+01:38.513 --> 01:44.278
+Two values come together? Then the label of the stranger stays. Like red ink in water.
+
+01:44.478 --> 01:48.028
+A research system with the name CaMeL works in this way.
+
+01:48.628 --> 01:53.448
+Let us follow a letter. The text comes from outside. Its label: stranger.
+
+01:53.648 --> 01:57.576
+Address one comes from Meera's own books. Label: books.
+
+01:57.776 --> 02:02.565
+May we send? The rule looks only at the address. It is ours. So yes.
+
+02:02.765 --> 02:08.243
+Address two comes from the letter. Label: stranger. So the rule says: ask Meera.
+
+02:08.443 --> 02:14.183
+It does not matter how clever the letter is. The rule does not read it. It reads the label.
+
+02:14.783 --> 02:18.882
+What does this cost? More work for you, and less freedom for the agent.
+
+02:19.082 --> 02:26.302
+On a public test, CaMeL solved 77 percent of the tasks. Without this protection, it was 84.
+
+02:26.502 --> 02:32.685
+So mix. Much freedom for reading and drafts. A strict design for money, data and sending.
+
+02:33.285 --> 02:36.949
+In code, a value has two parts: the data, and the source.
+
+02:37.149 --> 02:42.507
+Put two values together. If one is from a stranger, the result is from a stranger.
+
+02:42.707 --> 02:45.582
+Before sending, look at the source of the address.
+
+02:45.782 --> 02:49.336
+From a stranger? Then ask Meera. Otherwise, send it.
+
+02:49.936 --> 02:56.239
+Common mistakes. One: the small reader gives back free text. Then the order travels with it.
+
+02:56.439 --> 03:01.533
+Two: the label gets lost, because somebody copies the value into a new text.
+
+03:01.733 --> 03:08.095
+Three: one design for everything. A reader for the news needs less than an agent for payments.
+
+03:08.695 --> 03:13.651
+Your turn. The bank account for a payment comes from an email. What should happen?
+
+03:13.851 --> 03:16.281
+Stop the video here, if you want to think.
+
+03:16.481 --> 03:21.133
+It is B. The source is a stranger. So a person must check it first.
+
+03:21.733 --> 03:25.703
+Remember. Strange text must not start an important action.
+
+03:25.903 --> 03:28.332
+Give every value a label, and keep it.
+
+03:28.532 --> 03:32.077
+And use the strict design where a mistake is expensive.

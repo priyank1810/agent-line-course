@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00.800 --> 00:03.514
+I changed the prompt. It feels better now!
+
+00:03.714 --> 00:08.036
+Feels better. That is not proof. Today we learn to measure, properly.
+
+00:08.636 --> 00:12.553
+First some words. One question with a clear goal is a task.
+
+00:12.753 --> 00:17.091
+One try at it is a trial. The thing that gives the mark is a grader.
+
+00:17.291 --> 00:21.310
+And the outcome is what really happened. Not what the agent says.
+
+00:21.510 --> 00:22.865
+Your table is booked!
+
+00:23.065 --> 00:25.463
+Is it in the book? No? Then it failed.
+
+00:26.063 --> 00:30.498
+There are two main kinds of tests. One asks: can it do something new?
+
+00:30.698 --> 00:33.986
+Here a low score is fine. It shows you where to go.
+
+00:34.186 --> 00:38.918
+The other asks: does the old still work? This one should stay near one hundred.
+
+00:39.518 --> 00:43.557
+Start with twenty to fifty tasks, taken from real mistakes.
+
+00:43.757 --> 00:47.443
+Write the goal so clearly that two people would always agree.
+
+00:47.643 --> 00:51.411
+Solve each one yourself first. Then you know that it is possible.
+
+00:51.611 --> 00:55.575
+And test both sides. When it should refund, and when it should not.
+
+00:56.175 --> 01:00.665
+Who gives the marks? Code, if you can. It is fast and never tired.
+
+01:00.865 --> 01:05.364
+A model, when words must be judged. And a person, to check the model.
+
+01:05.564 --> 01:09.143
+Mark the result, not the way. There can be many good ways.
+
+01:09.743 --> 01:12.422
+But a model as a judge has bad habits.
+
+01:12.622 --> 01:17.020
+It likes the first answer. It likes long answers. It is too kind.
+
+01:17.220 --> 01:22.763
+So ask one clear question. Yes, or no. And ask again with the order changed.
+
+01:23.363 --> 01:26.271
+Is the judge any good? Compare it with people.
+
+01:26.471 --> 01:29.525
+Ninety percent the same. Wonderful? Careful.
+
+01:29.725 --> 01:35.540
+If ninety of a hundred answers are good, a judge that always says good gets ninety, too.
+
+01:35.740 --> 01:38.861
+Look at the bad ones. How many did it find? None.
+
+01:39.461 --> 01:44.861
+Next question. Old version, seventy percent. New version, seventy eight. Better?
+
+01:45.061 --> 01:49.856
+With only fifty tries, this can be pure luck. The two ranges overlap.
+
+01:50.056 --> 01:54.990
+With a thousand tries, the ranges get small. Now you can be fairly sure.
+
+01:55.590 --> 02:00.176
+Now the most important question for an agent. How often must it work?
+
+02:00.376 --> 02:05.982
+It passes three of four times. Give it three tries, and one will almost surely be good.
+
+02:06.182 --> 02:10.975
+But three customers, and all must be happy? That works less than half the time.
+
+02:11.175 --> 02:16.995
+The first number is called pass at k. The second is pass hat k. Know which one you need.
+
+02:17.595 --> 02:22.080
+One habit is worth more than any tool. Read what the agent really did.
+
+02:22.280 --> 02:28.336
+If a strong model always fails one task, look at the task first. Maybe the test is wrong.
+
+02:28.936 --> 02:34.835
+Then go to real life in small steps. First it works in the shadow, and nobody sees it.
+
+02:35.035 --> 02:38.219
+Then for one customer in a hundred. Then for all.
+
+02:38.419 --> 02:42.498
+Every new mistake becomes a new task. The circle starts again.
+
+02:43.098 --> 02:46.880
+Remember. Mark what really happened, not what the agent says.
+
+02:47.080 --> 02:50.561
+Test your judge, too, and mostly on the bad answers.
+
+02:50.761 --> 02:53.828
+And do not believe a small difference from a few tries.

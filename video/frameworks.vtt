@@ -1,0 +1,100 @@
+WEBVTT
+
+00:00.800 --> 00:03.697
+Meera wants a second agent, for her new shop.
+
+00:03.897 --> 00:06.462
+Must I build everything again from zero?
+
+00:06.662 --> 00:10.591
+No. There are three ways to build. Let us compare them with cooking.
+
+00:11.191 --> 00:15.715
+One, cook it yourself. You write the code, and you know everything inside.
+
+00:15.915 --> 00:20.085
+Two, buy a cooking kit. The parts are ready. You put them together.
+
+00:20.285 --> 00:24.793
+This is a framework. LangGraph and CrewAI are two examples.
+
+00:24.993 --> 00:28.962
+Three, buy a meal that is almost ready, and add your own spice.
+
+00:29.162 --> 00:33.583
+That is a ready-made harness, such as the Claude Agent SDK.
+
+00:34.183 --> 00:37.020
+Which one is best? It depends on what you need.
+
+00:37.220 --> 00:41.997
+One loop and three tools? Cook it yourself. A kit would only be in your way.
+
+00:42.197 --> 00:47.741
+Must it stop for days, wait for a person, and then go on? Then a kit saves you weeks.
+
+00:48.341 --> 00:51.021
+But a kit can hide things in a closed box.
+
+00:51.221 --> 00:55.103
+So always ask: can I see exactly what is sent to the model?
+
+00:55.303 --> 00:57.800
+If you cannot see it, you cannot fix it.
+
+00:58.400 --> 01:03.853
+Now something different. Your agent is clever. But it does not know your way of working.
+
+01:04.053 --> 01:06.978
+In my shop, we answer refund letters like this.
+
+01:07.178 --> 01:11.938
+You can write it down once, in a small folder. This folder is called a skill.
+
+01:12.138 --> 01:18.224
+Inside is a page called skill dot M D. It says how to do one job, step by step.
+
+01:18.824 --> 01:23.274
+Soon you have forty skills. Must the agent read them all, every time?
+
+01:23.474 --> 01:27.290
+No. At first, it reads only the names on the folders.
+
+01:27.490 --> 01:29.433
+I want my money back!
+
+01:29.633 --> 01:32.624
+This looks like a refund. I will open that folder.
+
+01:32.824 --> 01:37.298
+It reads one folder. The others stay closed, and the desk stays clean.
+
+01:37.898 --> 01:40.811
+So the words on the folder are very important.
+
+01:41.011 --> 01:45.088
+A bad label says: stuff. The agent will never open it.
+
+01:45.288 --> 01:49.275
+A good label says: use this when a customer wants money back.
+
+01:49.875 --> 01:54.093
+People mix up three words. A tool is a hand. It does something.
+
+01:54.293 --> 01:57.594
+M C P is a plug. It connects new tools.
+
+01:57.794 --> 02:02.628
+And a skill is a recipe. It teaches the agent how to do the job well.
+
+02:02.828 --> 02:07.231
+Be careful with a recipe from a stranger. Read it before you use it.
+
+02:07.831 --> 02:11.890
+Remember. Start simple. Use a framework when you really need one.
+
+02:12.090 --> 02:14.677
+Always make sure that you can see inside.
+
+02:14.877 --> 02:16.997
+And write your know-how down as skills.

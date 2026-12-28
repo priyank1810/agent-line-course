@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00.800 --> 00:03.515
+Ana got the 20 dollars back. Twice!
+
+00:03.715 --> 00:07.658
+The first time, no answer came. So I did it again. Just to be sure.
+
+00:07.858 --> 00:12.167
+This happens to every agent, some day. The network is never perfect.
+
+00:12.368 --> 00:15.911
+Today: tools that are safe to run, and safe to repeat.
+
+00:16.511 --> 00:20.935
+First, mark each tool. Does it only read, or does it change something?
+
+00:21.135 --> 00:25.694
+Reading can run freely. Changing needs rules. Here are five of them.
+
+00:26.294 --> 00:32.092
+Rule one: safe to repeat. Look at what happened. The agent sends: pay 20 dollars.
+
+00:32.292 --> 00:35.992
+The bank pays. But the answer gets lost on the way back.
+
+00:36.192 --> 00:42.478
+The agent only sees: no answer. So it asks again, and the bank pays again. 40 dollars.
+
+00:43.078 --> 00:51.492
+The repair is a key. A name for this one job: refund 8812. The agent sends it with the request.
+
+00:51.692 --> 00:57.054
+The bank pays, and writes down the key. Second time, same key? It pays nothing.
+
+00:57.254 --> 01:02.053
+It only sends the old answer again. This is called an idempotency key.
+
+01:02.253 --> 01:08.450
+Your code makes the key, from the job itself. A new random key for each try does not help.
+
+01:08.650 --> 01:14.349
+Where do you need this? For payments, orders and messages. Reading twice is no problem.
+
+01:14.949 --> 01:20.001
+Rule two: a dry run. The tool shows what it would do, and changes nothing.
+
+01:20.201 --> 01:25.686
+I would send 214 emails. Oh! It should be 2. Good that we looked.
+
+01:25.886 --> 01:30.958
+So show the plan to a person, get a yes, and then run exactly this plan.
+
+01:31.558 --> 01:37.518
+Rule three: limits in the tool. A time limit, a size limit, and a limit for each user.
+
+01:37.718 --> 01:45.780
+At most 50 dollars, 3 refunds a day. Then even the worst day costs only 150 dollars for each customer.
+
+01:46.380 --> 01:49.638
+Rule four: the rights of the user, not of the boss.
+
+01:49.838 --> 01:57.679
+Ana asks: show me order 9001. This is the order of Ben. If the tool may see everything, Ana gets it.
+
+01:57.879 --> 02:04.253
+So the tool always asks: whose order is it? And it takes the user from the login, not from the model.
+
+02:04.853 --> 02:10.162
+Rule five: never build commands by joining text. Look at this search for a name.
+
+02:10.362 --> 02:16.845
+Somebody writes as the name: x, or 1 is 1. Now the question means: give me all orders.
+
+02:17.045 --> 02:23.692
+With a parameter, this text stays a text. It looks for a customer with this strange name. Nobody found.
+
+02:24.292 --> 02:30.469
+In code. The question has holes, and the values come separately. The user comes from the login.
+
+02:30.669 --> 02:35.183
+The refund: do we know this key already? Then give back the old answer.
+
+02:35.383 --> 02:38.703
+If not: pay, and write down the key with the answer.
+
+02:38.903 --> 02:44.614
+In real life, the bank must also know the key. Then even a crash in the middle is safe.
+
+02:45.214 --> 02:49.954
+Common mistakes. One: try again after no answer, without a key.
+
+02:50.154 --> 02:52.742
+Two: one super user for all tools.
+
+02:52.942 --> 02:59.006
+Three: the form is right, so the value is safe. No. A right form can hold a bad value.
+
+02:59.606 --> 03:03.845
+Your turn. No answer from the bank. What makes a second try safe?
+
+03:04.045 --> 03:06.475
+Stop the video here, if you want to think.
+
+03:06.675 --> 03:10.999
+It is B. The same key again. Then the bank does not pay twice.
+
+03:11.599 --> 03:15.261
+Remember. Mark what only reads, and what changes something.
+
+03:15.461 --> 03:17.087
+One job, one key.
+
+03:17.287 --> 03:20.109
+The rights of the user, and never join text.

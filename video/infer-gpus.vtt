@@ -1,0 +1,130 @@
+WEBVTT
+
+00:00.800 --> 00:04.746
+The new model does not fit on one machine. Do we cut it in half?
+
+00:04.946 --> 00:06.441
+Yes! But where do we cut?
+
+00:06.641 --> 00:10.695
+There are different ways to cut. And each one solves another problem.
+
+00:10.895 --> 00:14.247
+Today: more than one graphics chip, a GPU.
+
+00:14.848 --> 00:17.874
+Why would you need more than one? There are two reasons.
+
+00:18.074 --> 00:23.318
+One: the model is too big. 140 gigabytes do not fit into 80.
+
+00:23.518 --> 00:27.272
+Two: too many guests. The model fits, but the line is long.
+
+00:27.472 --> 00:29.835
+Two problems, two different answers.
+
+00:30.435 --> 00:34.303
+Start with the easy one: too many guests. Take full copies.
+
+00:34.503 --> 00:39.153
+Each machine has the whole model. Two machines, twice as many guests.
+
+00:39.353 --> 00:42.075
+But one single guest is not served faster.
+
+00:42.675 --> 00:46.858
+Now the model is too big. First way: cut between the layers.
+
+00:47.058 --> 00:52.124
+Machine one has layers 1 to 40. Machine two has 41 to 80.
+
+00:52.324 --> 00:55.631
+The work goes from one to the other, like in a factory.
+
+00:55.831 --> 01:00.621
+It needs little talking. But for one guest, one machine is always waiting.
+
+01:01.221 --> 01:05.932
+Second way: cut through each layer. Both machines work on the same layer.
+
+01:06.132 --> 01:11.099
+Then they put the two halves together. After every layer. So they talk all the time.
+
+01:11.299 --> 01:18.119
+One machine alone needs 10 milliseconds. Two need 5 each, and 1 for talking. Together 6.
+
+01:18.319 --> 01:22.265
+That is 1.7 times faster. Not two times.
+
+01:22.465 --> 01:27.476
+With eight machines, it is 4.4 times. More machines, more talking.
+
+01:28.076 --> 01:33.350
+Third idea: reading and writing are different work. So give them to different machines.
+
+01:33.550 --> 01:36.727
+One group reads the prompts. The other group writes.
+
+01:36.927 --> 01:41.242
+Then a long book does not stop the writers. But the notes must travel.
+
+01:41.842 --> 01:45.520
+With copies, there is a question: who gets the next message?
+
+01:45.720 --> 01:49.185
+Meera's talk was on machine two. Her notes are still there.
+
+01:49.385 --> 01:52.590
+If she goes to machine one, all must be read again.
+
+01:52.790 --> 01:58.015
+So send her back to machine two. But if the line there is too long, take another one.
+
+01:58.615 --> 02:02.039
+So how do you choose? The model fits? Take copies.
+
+02:02.239 --> 02:08.167
+It does not fit in one GPU? Cut the layers in slices, inside one computer.
+
+02:08.367 --> 02:12.725
+It does not even fit in one computer? Then cut between the layers, too.
+
+02:12.925 --> 02:17.350
+And first ask: would fewer bits be enough? Then you need no cut at all.
+
+02:17.950 --> 02:20.780
+Here is the doorman who sends guests to machines.
+
+02:20.980 --> 02:25.092
+The name of the talk always gives the same number, so the same machine.
+
+02:25.292 --> 02:29.590
+Is the line there too long? Then take the machine with the shortest line.
+
+02:30.190 --> 02:36.230
+Common mistakes. One: more machines, and you expect that each answer is much faster.
+
+02:36.430 --> 02:40.873
+Two: slices over a slow network. They wait for each other all day.
+
+02:41.073 --> 02:44.573
+Three: guests go to any machine, and the notes are lost.
+
+02:45.173 --> 02:50.879
+Your turn. The model fits on one GPU. But there are too many users. What do you do?
+
+02:51.079 --> 02:53.510
+Stop the video here, if you want to think.
+
+02:53.710 --> 02:57.572
+It is C. Take full copies. That is the simplest way.
+
+02:58.172 --> 03:00.609
+Remember. Too many users: copies.
+
+03:00.809 --> 03:03.573
+Too big: cut it. And talking costs time.
+
+03:03.773 --> 03:06.177
+And send each talk back to its notes.

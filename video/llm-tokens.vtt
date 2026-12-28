@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00.800 --> 00:03.150
+How many letters R are in strawberry?
+
+00:03.350 --> 00:04.996
+Two! No, wait. Maybe four?
+
+00:05.196 --> 00:09.997
+It is three. The agent is clever, but it cannot see the letters. Why not?
+
+00:10.197 --> 00:13.272
+Today: tokens. How a model really reads.
+
+00:13.872 --> 00:20.731
+A model does not see letters, and not whole words. The text is cut into pieces. A piece is a token.
+
+00:20.931 --> 00:25.543
+Short, common words are one token. A long word can be two, or more.
+
+00:25.743 --> 00:31.447
+So the agent sees two or three pieces. The letters are inside, and it cannot look in.
+
+00:32.047 --> 00:35.550
+Then each piece gets a number, from a long fixed list.
+
+00:35.750 --> 00:42.769
+The list has often 50 thousand to 250 thousand entries. It never changes for this model.
+
+00:42.969 --> 00:46.737
+So for the model, your question is only a row of numbers.
+
+00:47.337 --> 00:51.654
+Who makes this list? Nobody writes it by hand. A program counts.
+
+00:51.854 --> 00:57.202
+Look at many texts. Start with single letters. Which two stand together most often?
+
+00:57.402 --> 01:02.907
+T and H, for example. Make one piece of them. Then count again: TH and E.
+
+01:03.107 --> 01:07.764
+Do this many thousand times. In the end, common words are one piece.
+
+01:08.364 --> 01:13.783
+Why is this important for you? One: money. You pay for tokens, not for words.
+
+01:13.983 --> 01:22.295
+For English, take about 1.3 tokens for each word. So 1000 words are about 1300 tokens.
+
+01:22.495 --> 01:30.400
+Example: 3 dollars for a million tokens. Then 1300 tokens cost 0.4 cents.
+
+01:30.600 --> 01:36.072
+It is little. But with 10000 customers a day, it is 39 dollars a day.
+
+01:36.672 --> 01:40.827
+Two: other languages. The list was made mostly from English.
+
+01:41.027 --> 01:46.218
+The same sentence in Hindi or Thai can need two or three times as many pieces.
+
+01:46.418 --> 01:51.364
+So it costs more, and the memory is full earlier. Measure it for your language.
+
+01:51.964 --> 01:59.375
+Three: numbers. 12345 may be cut into 123 and 45.
+
+01:59.575 --> 02:04.221
+That is a strange way to calculate. So give calculations to a tool.
+
+02:04.821 --> 02:11.140
+Four: small things matter. With a space, or without. A capital letter, or not. Other pieces!
+
+02:11.340 --> 02:16.541
+For normal text, you do not have to think about it. But for exact formats, test it.
+
+02:17.141 --> 02:21.764
+Do not guess the number of tokens. Every provider has a tool that counts.
+
+02:21.964 --> 02:29.519
+And each model has its own list. The same text can be 1000 tokens here, and 1300 there.
+
+02:30.119 --> 02:34.676
+Let us build a tiny one. Find the pair that stands together most often.
+
+02:34.876 --> 02:37.148
+Then make one piece of it, everywhere.
+
+02:37.348 --> 02:42.406
+After three rounds, the word tea is one piece. Nobody told it to do this.
+
+02:43.006 --> 02:48.051
+Common mistakes. One: counting words, and forgetting that tokens are more.
+
+02:48.251 --> 02:52.410
+Two: asking the model to count letters. Let it write code for that.
+
+02:52.610 --> 02:57.293
+Three: comparing prices of two models, but not their number of tokens.
+
+02:57.893 --> 03:04.494
+Your turn. Model A and model B cost the same for a million tokens. Do they cost the same for you?
+
+03:04.694 --> 03:07.125
+Stop the video here, if you want to think.
+
+03:07.325 --> 03:12.883
+It is C. Perhaps not. They can cut the same text into different numbers of pieces.
+
+03:13.483 --> 03:16.495
+Remember. The model sees pieces, not letters.
+
+03:16.695 --> 03:18.298
+You pay for each piece.
+
+03:18.498 --> 03:21.003
+And letters and sums are work for a tool.

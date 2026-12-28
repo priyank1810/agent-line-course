@@ -1,0 +1,109 @@
+WEBVTT
+
+00:00.800 --> 00:06.588
+I have read about frameworks for two weeks. Page one says A is the best. Page two says B.
+
+00:06.788 --> 00:09.819
+I have counted their stars. Both have a lot of stars.
+
+00:10.019 --> 00:13.644
+Stop reading. One afternoon of building will tell you more.
+
+00:13.844 --> 00:16.618
+Today: choose a framework with a small test.
+
+00:17.218 --> 00:22.637
+Step one: write down your hardest real case. One page. Not "hello world".
+
+00:22.837 --> 00:29.587
+For Meera, that is a mail with two orders. One refund is 20 dollars, and the other one is 200.
+
+00:29.787 --> 00:35.635
+And one photo is missing. If a framework can do this case, it can do the easy ones, too.
+
+00:36.235 --> 00:40.116
+Step two: build it in plain code. And write down what hurts.
+
+00:40.316 --> 00:45.180
+Step three: build the same case in one framework. In one. Not in five.
+
+00:45.780 --> 00:53.994
+Step four: compare four things. First: the lines that you wrote. 140 in plain code, 60 in the framework.
+
+00:54.194 --> 01:00.605
+Second: let a friend hide a mistake in both. How long do you search? 6 minutes, and 25 minutes.
+
+01:00.805 --> 01:09.069
+Third: tokens for each request. 1800, and 3100. The framework adds its own text.
+
+01:09.269 --> 01:16.146
+Fourth: can you print the exact request to the model? Here in one line. There, after an hour of searching.
+
+01:16.746 --> 01:24.905
+Is 1300 tokens more a problem? Say 10 thousand requests a day, and 3 dollars per million tokens.
+
+01:25.105 --> 01:33.024
+13 million tokens. 39 dollars each day. In 30 days, that is 1170 dollars.
+
+01:33.224 --> 01:37.551
+And this is for text that you have never read. So print it, and read it.
+
+01:38.151 --> 01:44.712
+So who wins? Fewer lines are nice. But you write them only once. You search for mistakes every week.
+
+01:44.912 --> 01:50.278
+In this test, plain code looks better. But does your case need to wait for three days?
+
+01:50.478 --> 01:55.520
+Then the saved state counts more than all of this. It would take you weeks to build it well.
+
+01:56.120 --> 02:02.977
+Step five: how do you get out again? In one year, it can be too expensive, or nobody works on it any more.
+
+02:03.177 --> 02:09.411
+Keep the prompts in text files. Keep the tools as simple functions. Keep the tests outside.
+
+02:09.611 --> 02:11.844
+Then only the middle must be changed.
+
+02:12.444 --> 02:18.749
+There are four warning signs. You cannot see the final prompt. And a small change needs a deep search.
+
+02:18.949 --> 02:24.900
+Error messages come from five layers down. And the examples only work with an old version.
+
+02:25.500 --> 02:31.148
+In code: this file has your tools. Simple functions. It does not know any framework.
+
+02:31.348 --> 02:36.233
+And only this small part knows the framework. It makes a tool out of a function.
+
+02:36.433 --> 02:41.352
+Another framework? Then you change this part. Four lines, not forty tools.
+
+02:41.952 --> 02:47.429
+Common mistakes. One: you test with "hello world". There, all of them are wonderful.
+
+02:47.629 --> 02:49.671
+Two: you only count the lines.
+
+02:49.871 --> 02:53.462
+Three: your prompts are hidden deep in the code of the framework.
+
+02:54.063 --> 03:00.521
+Your turn. A framework saves you 80 lines. But you cannot print the request. Is this a problem?
+
+03:00.721 --> 03:03.151
+Stop the video here, if you want to think.
+
+03:03.351 --> 03:09.409
+It is A. You do not know what the model gets. So you cannot find mistakes, or save tokens.
+
+03:10.009 --> 03:12.703
+Remember. Your hardest case, on one page.
+
+03:12.903 --> 03:15.454
+Build it twice, and compare four things.
+
+03:15.654 --> 03:17.434
+And keep the way out open.

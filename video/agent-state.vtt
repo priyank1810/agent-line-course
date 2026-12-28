@@ -1,0 +1,121 @@
+WEBVTT
+
+00:00.800 --> 00:05.297
+The computer restarted in the night. And now you begin again from zero?
+
+00:05.497 --> 00:09.212
+I had 40 letters ready. In my head. My head is now empty.
+
+00:09.412 --> 00:13.867
+All the work was only in the memory of the program. Now it is gone.
+
+00:14.067 --> 00:17.909
+Today: the state. What an agent carries, and where to keep it.
+
+00:18.509 --> 00:22.480
+State means: everything that you need to go on. Let us sort it.
+
+00:22.680 --> 00:26.918
+The rules and the goal: at the start of the context, in each round.
+
+00:27.118 --> 00:31.443
+The talk and the results: in the context, but shortened over time.
+
+00:31.643 --> 00:37.001
+The work itself, like letters and orders: outside, in files or in a database.
+
+00:37.201 --> 00:41.241
+The progress: also outside. What is done, what comes next?
+
+00:41.441 --> 00:46.515
+And the counters, for steps and money: in your code. Never in the head of the model.
+
+00:47.115 --> 00:51.124
+Here is a simple test. Pull the plug, in the middle of the work.
+
+00:51.324 --> 00:57.030
+Now a new agent comes, with an empty head. Can it go on, only with the things outside?
+
+00:57.230 --> 00:59.828
+Yes? Then your state is in the right place.
+
+01:00.428 --> 01:06.315
+So save after each step. Not at the end. Letter 1: saved. Letter 2: saved.
+
+01:06.515 --> 01:12.227
+The crash comes after 40. The new one looks: 40 are done. So it starts with 41.
+
+01:12.427 --> 01:15.901
+Without saving, you pay for 40 letters two times.
+
+01:16.501 --> 01:22.643
+But there is a small trap. Step one: pay the refund. Step two: write down, that it is paid.
+
+01:22.843 --> 01:28.802
+The crash comes exactly between them! The new agent reads: not paid. And pays again.
+
+01:29.002 --> 01:37.853
+So give each action a fixed number. Refund for order 8812. The bank sees it, and says: I have this already.
+
+01:38.053 --> 01:43.649
+This is called idempotent. A hard word for: doing it twice is like doing it once.
+
+01:44.249 --> 01:50.458
+Why not let the model count? Because it counts badly. After 30 rounds, it says: about 20.
+
+01:50.658 --> 01:55.793
+And it can be talked into it. Please ignore the limit! Code does not listen to that.
+
+01:56.393 --> 02:01.930
+The context gets too long. What may go? The full text of an old web page: yes.
+
+02:02.130 --> 02:06.324
+The goal, open points, and promises to the customer: never.
+
+02:06.524 --> 02:09.294
+Write them outside first. Then shorten.
+
+02:09.894 --> 02:15.602
+And if two customers write at the same time? Each one gets an own state, with an own number.
+
+02:15.802 --> 02:19.526
+Never mix them. Otherwise, Tom gets the address of Anna.
+
+02:20.126 --> 02:24.521
+Here is the saving in code. Read the old state, or start a new one.
+
+02:24.721 --> 02:28.457
+Go through the steps. Is it done already? Then jump over it.
+
+02:28.657 --> 02:31.633
+Do it, with a fixed number. Then save at once.
+
+02:31.833 --> 02:37.594
+Write to a new file first, and then change the name. So a crash never leaves half a file.
+
+02:38.194 --> 02:41.614
+Common mistakes. One: saving only at the end.
+
+02:41.814 --> 02:45.592
+Two: an action without a fixed number. Then it happens twice.
+
+02:45.792 --> 02:48.038
+Three: the counter is in the prompt.
+
+02:48.638 --> 02:54.246
+Your turn. The agent sent an order, and crashed before it could write that down. What helps?
+
+02:54.446 --> 02:56.877
+Stop the video here, if you want to think.
+
+02:57.077 --> 03:01.633
+It is B. A fixed number for the order. The shop sees: I know this one.
+
+03:02.233 --> 03:05.005
+Remember. The important things live outside.
+
+03:05.205 --> 03:06.811
+Save after each step.
+
+03:07.011 --> 03:09.702
+And doing it twice must be like doing it once.

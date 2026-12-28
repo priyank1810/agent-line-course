@@ -1,0 +1,130 @@
+WEBVTT
+
+00:00.800 --> 00:04.740
+So which pattern is the best one? I want only that one, please.
+
+00:04.940 --> 00:10.003
+I like the free agent. It is so exciting. Nobody knows what I will do next!
+
+00:10.203 --> 00:16.092
+That is exactly why Meera does not want it for refunds. Each job needs its own pattern.
+
+00:16.292 --> 00:19.394
+Today: choose a pattern, and put several together.
+
+00:19.994 --> 00:26.596
+First, all six side by side. The chain: a few fixed calls. An early mistake can travel.
+
+00:26.796 --> 00:30.362
+The router: two calls. The danger is the wrong desk.
+
+00:30.562 --> 00:35.891
+Parallel: many calls, but only the time of the slowest. The parts must fit together.
+
+00:36.091 --> 00:41.996
+Lead and workers: nobody knows before how many calls. Danger: too many workers.
+
+00:42.196 --> 00:47.393
+Write and review: two calls for each round. Danger: polishing without an end.
+
+00:47.593 --> 00:52.216
+And the agent: nothing is known before. It can walk around for hours.
+
+00:52.816 --> 00:57.946
+How do you choose? Three questions. Do you know the steps before? Then build a chain.
+
+00:58.146 --> 01:02.086
+Are there different kinds of messages? Then put a router in front.
+
+01:02.286 --> 01:06.405
+Can nobody write down the steps? Only then, a free agent.
+
+01:07.005 --> 01:13.274
+Now a real system. 1000 messages come to a shop each day. The router sorts them.
+
+01:13.474 --> 01:19.833
+500 want a refund. These steps are known, so they go through a chain, with a gate in code.
+
+01:20.033 --> 01:26.573
+300 have a technical question. My machine makes a noise. Here the steps are free: an agent.
+
+01:26.773 --> 01:30.797
+150 are simple questions. One call is enough.
+
+01:30.997 --> 01:34.655
+And 50 are not clear. They go directly to a person.
+
+01:34.855 --> 01:40.607
+At the end, one check reads every answer. Does it follow our rules? If not: a person.
+
+01:41.207 --> 01:48.812
+What does this cost? The router: 1 dollar for 1000 messages. The refunds: 2 cents each, 10 dollars.
+
+01:49.012 --> 01:57.612
+The agent: 15 cents each. For 300 messages, that is 45 dollars. The simple ones: 1.5 dollars.
+
+01:57.812 --> 02:04.658
+The last check: half a cent for 950 answers. Together, about 62 dollars a day.
+
+02:04.858 --> 02:11.218
+And if the agent did everything? 150 dollars. More than double, and with more surprises.
+
+02:11.818 --> 02:15.089
+The best thing is this: you can test each part alone.
+
+02:15.289 --> 02:19.040
+Last week, 100 answers were wrong. Where did it happen?
+
+02:19.240 --> 02:27.457
+20 at the router. 5 in the refund chain. 60 at the agent. And 15 the last check stopped by mistake.
+
+02:27.657 --> 02:31.628
+So you know where to work: at the agent. You do not touch the rest.
+
+02:31.829 --> 02:35.710
+With one big agent for all, you only know: something is wrong.
+
+02:36.310 --> 02:41.899
+How do you build it? Not all in one day. Begin with the router, and people behind every door.
+
+02:42.099 --> 02:47.281
+Then build the refund chain. It is the biggest group. Test it. Then the next door.
+
+02:47.481 --> 02:50.417
+And behind each door, a person can still help.
+
+02:51.017 --> 02:55.530
+The whole system in code. First the router. Not sure? A person.
+
+02:55.730 --> 03:00.426
+Then three ways: a chain, an agent with a limit, or one simple call.
+
+03:00.626 --> 03:04.925
+And the last check. The answer goes out only if it follows the rules.
+
+03:05.525 --> 03:09.142
+Common mistakes. One: one pattern for everything.
+
+03:09.342 --> 03:14.055
+Two: many patterns, because they look clever. Each one must win in a test.
+
+03:14.255 --> 03:19.154
+Three: testing only the whole system. Then you do not know which part is wrong.
+
+03:19.754 --> 03:24.252
+Your turn. Refunds always need the same four steps. Which pattern?
+
+03:24.452 --> 03:26.882
+Stop the video here, if you want to think.
+
+03:27.082 --> 03:32.069
+It is C. A chain with a gate. The steps are known, so they belong in code.
+
+03:32.669 --> 03:36.865
+Remember. Known steps: a chain. Unknown steps: an agent.
+
+03:37.065 --> 03:39.657
+A router in front, and a check at the end.
+
+03:39.857 --> 03:41.693
+And test each part alone.

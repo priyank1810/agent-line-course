@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00.800 --> 00:05.326
+A customer says that you sent her to Hamburg for a cup of tea. When was that?
+
+00:05.526 --> 00:08.646
+I had 900 talks this week. Which one was it?
+
+00:08.846 --> 00:14.421
+To find this one talk, you need records. There are three kinds, and they show different things.
+
+00:14.621 --> 00:17.268
+Today: logs, metrics, and traces.
+
+00:17.868 --> 00:24.516
+A log is one line about one event. 10:41, refund refused, 200 dollars.
+
+00:24.716 --> 00:30.989
+A log is good if you know what you are looking for. But 40 thousand lines do not tell you a story.
+
+00:31.189 --> 00:37.872
+Write fields, not only nice sentences: time, order, action, amount. Then a program can search them.
+
+00:38.472 --> 00:44.375
+A metric is a number over time. For example: how many customers got help, for each hour.
+
+00:44.575 --> 00:51.803
+On Friday at 2 o'clock, it falls from 92 percent to 71. So something is wrong. But what?
+
+00:52.003 --> 00:57.449
+A metric is cheap. It is one small number for each hour. So you can watch it all day.
+
+00:58.049 --> 01:06.270
+A trace follows one request, through all parts. Here, a customer asks: where is my order 8812?
+
+01:06.470 --> 01:13.838
+The model thinks. A tool opens the order. The model thinks again. A tool tracks the parcel. Then the answer.
+
+01:14.038 --> 01:18.817
+Each of these steps is called a span. It has a name, a start, and an end.
+
+01:19.417 --> 01:30.508
+Now you can see where the time goes. 1.1, and 0.3, and 1.2, and 2.8, and 0.8. Together 6.2 seconds.
+
+01:30.708 --> 01:38.160
+Tracking takes 2.8 of the 6.2. That is 45 percent. A faster model would not help much.
+
+01:38.360 --> 01:42.858
+So first repair what is really slow. Not what everybody talks about.
+
+01:43.458 --> 01:48.672
+And each span knows its parent. That is the step that started it. So you get a tree.
+
+01:48.872 --> 01:55.013
+The agent started a model call, a tool, and a helper. The helper has its own steps below it.
+
+01:55.213 --> 02:01.197
+So you see cause and effect. This search was slow, because the helper asked for 90 days.
+
+02:01.397 --> 02:06.560
+Without parents, you only have six steps in a row. You do not know who asked for what.
+
+02:07.160 --> 02:12.651
+One level higher, there is the session. It holds all traces of one conversation.
+
+02:12.851 --> 02:20.198
+Why do you need it? In trace 3, the customer says: I take the red one. Only trace 1 tells you what that is.
+
+02:20.798 --> 02:25.319
+Use all three together. The metric wakes you up: Friday, 2 o'clock.
+
+02:25.519 --> 02:29.455
+Then you open some bad traces from this hour. They show you why.
+
+02:29.655 --> 02:36.357
+And the logs of the tool give you the last detail. For this, each log line needs the number of its trace.
+
+02:36.957 --> 02:44.295
+The idea is so simple that you can build it in a few lines. A span gets a number, a name, and its parent.
+
+02:44.495 --> 02:49.090
+Then it is open, and the work happens. New spans see it as their parent.
+
+02:49.290 --> 02:54.181
+At the end it is closed, and the time is written down. Even if there was an error.
+
+02:54.381 --> 03:01.476
+Try it: an agent with two tools. The agent gets number 0, and both tools say: my parent is 0.
+
+03:02.076 --> 03:07.229
+Common mistakes. One: only metrics. You see that it burns, but not where.
+
+03:07.429 --> 03:11.061
+Two: many log lines, but no number that connects them.
+
+03:11.261 --> 03:15.479
+Three: spans without a parent. Then you have a list, and not a tree.
+
+03:16.079 --> 03:20.553
+Your turn. The success rate fell on Friday. What shows you the reason?
+
+03:20.753 --> 03:23.184
+Stop the video here, if you want to think.
+
+03:23.384 --> 03:27.928
+It is B. Traces from this hour. They show what happened, step by step.
+
+03:28.528 --> 03:30.807
+Remember. A log is one event.
+
+03:31.007 --> 03:35.342
+A metric is a number over time. It tells you that something is wrong.
+
+03:35.542 --> 03:39.625
+A trace is one request with all its steps. It tells you why.

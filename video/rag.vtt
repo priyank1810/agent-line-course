@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00.800 --> 00:04.839
+A customer walks into Meera's shop, with an opened box of tea.
+
+00:05.039 --> 00:08.045
+Can I return this? I bought it last week.
+
+00:08.245 --> 00:10.782
+Yes! You can return anything, for ninety days.
+
+00:10.982 --> 00:14.379
+It sounds kind. But it is wrong. The agent guessed.
+
+00:14.579 --> 00:18.102
+It never saw the shop's rules. Nobody showed them to it.
+
+00:18.702 --> 00:22.193
+What would a good worker do? Look in the rule book, then answer.
+
+00:22.393 --> 00:27.112
+AI can do the same. First find the right page. Then answer from it.
+
+00:27.312 --> 00:31.921
+This is called retrieval augmented generation. People just say RAG.
+
+00:32.521 --> 00:34.777
+How does it work? Step one, cut.
+
+00:34.977 --> 00:40.023
+A long book is cut into small pieces. Each piece should make sense by itself.
+
+00:40.623 --> 00:42.827
+Step two, make a map of meanings.
+
+00:43.027 --> 00:46.322
+Pieces about similar things are placed close together.
+
+00:46.522 --> 00:50.686
+Refund and money back are neighbours, even though the words are different.
+
+00:50.886 --> 00:54.564
+The computer does this with lists of numbers, called embeddings.
+
+00:55.164 --> 00:59.110
+Step three, find. The question is placed on the same map.
+
+00:59.310 --> 01:02.410
+The nearest pieces are probably the useful ones.
+
+01:02.610 --> 01:08.917
+For exact things, like a product code, a simple word search is better. Many systems use both.
+
+01:09.517 --> 01:13.998
+Step four, answer. The agent gets the question, and the right page.
+
+01:14.198 --> 01:20.236
+Opened tea cannot be returned. Closed boxes can, for thirty days. That is on page twelve.
+
+01:20.436 --> 01:22.431
+Thank you. That is clear.
+
+01:22.631 --> 01:26.371
+Notice the page number. Now anyone can check the answer.
+
+01:26.971 --> 01:32.020
+Sometimes the first search finds the wrong page. A smart agent tries again.
+
+01:32.220 --> 01:36.613
+This page is about delivery. I will search for opened boxes instead.
+
+01:36.813 --> 01:40.381
+That takes more time, but it can answer harder questions.
+
+01:40.981 --> 01:46.114
+And if an answer is wrong? Ask one question first. Did it find the right page?
+
+01:46.314 --> 01:50.563
+If not, fix the search. Changing the instructions will not help.
+
+01:50.763 --> 01:55.404
+If the page was right, but the answer was wrong, then fix the instructions.
+
+01:56.004 --> 01:58.505
+Remember. Look it up first, then answer.
+
+01:58.705 --> 02:00.982
+Always show where the answer came from.
+
+02:01.182 --> 02:03.722
+And when it is wrong, check the page first.

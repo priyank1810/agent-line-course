@@ -1,0 +1,121 @@
+WEBVTT
+
+00:00.800 --> 00:04.580
+Yesterday it worked! Today, the same question, and it is wrong!
+
+00:04.780 --> 00:08.620
+I am right in 90 of 100 cases. Isn't that good?
+
+00:08.820 --> 00:13.367
+It depends. Do you have one try, or many? And who sees the mistakes?
+
+00:13.567 --> 00:18.264
+Today: reliable, or only lucky? Two numbers with almost the same name.
+
+00:18.864 --> 00:25.065
+Two people use an agent. The first one is a programmer. The agent writes code, three times.
+
+00:25.265 --> 00:29.656
+One of the three works. The tests show which one. Great, take that!
+
+00:29.856 --> 00:35.223
+The second one is Meera. Three customers ask, and all three must get the right answer.
+
+00:35.423 --> 00:38.121
+One wrong refund, and she has a problem.
+
+00:38.721 --> 00:44.107
+So we need two numbers. At least once in three tries. This is called pass at 3.
+
+00:44.307 --> 00:48.914
+And every time, in three tries. It is written with a small 3 up here.
+
+00:49.514 --> 00:54.014
+Let us calculate. The agent is right in 90 percent of the tries.
+
+00:54.214 --> 01:04.973
+At least once in three: only bad if all three fail. 0.1 times 0.1 times 0.1. So 99.9 percent.
+
+01:05.173 --> 01:13.744
+Every time in three: 0.9 times 0.9 times 0.9. That is only 73 percent.
+
+01:13.944 --> 01:17.805
+The same agent! Once it looks perfect, and once it looks weak.
+
+01:18.405 --> 01:23.929
+And with more tries, they move apart. Eight customers in a row: 43 percent.
+
+01:24.129 --> 01:27.386
+So for customers, 90 percent is not enough.
+
+01:27.586 --> 01:32.088
+You need 99. Then eight in a row work in 92 percent.
+
+01:32.688 --> 01:38.771
+The same happens inside one task. Ten steps, each one right in 95 percent.
+
+01:38.971 --> 01:43.951
+All ten right: 60 percent. That is why long tasks fail so often.
+
+01:44.151 --> 01:48.703
+Fewer steps, or a check after each step, helps more than a nicer prompt.
+
+01:49.303 --> 01:53.503
+Now a trap. The average of all tries is 65 percent.
+
+01:53.703 --> 02:00.002
+But look at the tasks. Two are right five times of five. One is right three times. One, never.
+
+02:00.202 --> 02:06.858
+These are different problems. Never means: it cannot do this. Three of five means: it is not stable.
+
+02:07.058 --> 02:11.008
+So calculate every task alone. And then take the average.
+
+02:11.608 --> 02:17.219
+What do you do with an unstable task? Read a good run and a bad run, side by side.
+
+02:17.419 --> 02:22.325
+Where do they go different ways? Often, one sentence in the prompt is unclear.
+
+02:22.525 --> 02:26.201
+Or make it a rule in code. Code is right every time.
+
+02:26.801 --> 02:30.436
+The two numbers in code, for one task with n tries.
+
+02:30.636 --> 02:33.718
+All three from the good ones: this is every time.
+
+02:33.918 --> 02:37.724
+All three from the bad ones: the opposite is at least once.
+
+02:37.924 --> 02:40.102
+Then the average over all tasks.
+
+02:40.702 --> 02:44.242
+Common mistakes. One: showing only the best run.
+
+02:44.442 --> 02:49.451
+Two: trying again in secret until it works, and calling it 100 percent.
+
+02:49.651 --> 02:54.042
+Three: one try for each task. Then you never see what is unstable.
+
+02:54.642 --> 02:59.943
+Your turn. Your agent answers customers directly. Which number is important?
+
+03:00.144 --> 03:02.574
+Stop the video here, if you want to think.
+
+03:02.774 --> 03:07.923
+It is A. Each customer has only one try. So it must work every time.
+
+03:08.523 --> 03:11.479
+Remember. At least once: for you, with a check.
+
+03:11.679 --> 03:13.773
+Every time: for customers.
+
+03:13.973 --> 03:15.803
+And look at each task alone.

@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00.800 --> 00:06.027
+A chatbot gave me a nice text about my late parcel. But the parcel is still late!
+
+00:06.227 --> 00:09.165
+A chatbot talks. I can look, and I can do something.
+
+00:09.365 --> 00:14.408
+That is the difference. An agent has hands, and it uses them again and again.
+
+00:14.608 --> 00:17.601
+Today: the loop, the heart of every agent.
+
+00:18.201 --> 00:21.605
+The loop has three steps. Think: what do I need now?
+
+00:21.805 --> 00:23.385
+Act: use one tool.
+
+00:23.585 --> 00:27.251
+Look: what came back? And then think again, with the new knowledge.
+
+00:27.451 --> 00:31.658
+This design is called ReAct. That is short for reason and act.
+
+00:32.258 --> 00:37.784
+Let us watch it. A customer writes: where is my order 8812?
+
+00:37.984 --> 00:46.718
+Think: I need the order. Act: open order 8812. Look: sent on Monday, with number T 55.
+
+00:46.918 --> 00:53.150
+Think: now I need the parcel. Act: track T 55. Look: it is stuck in Hamburg.
+
+00:53.350 --> 00:58.304
+Think: I know enough. Then it writes: your parcel is in Hamburg, and it is late.
+
+00:58.904 --> 01:02.788
+Why step by step, and not a plan for everything at the start?
+
+01:02.988 --> 01:09.425
+Because it did not know the number T 55 before. The first result decides the second step.
+
+01:09.625 --> 01:13.925
+So the agent can react to surprises. A fixed program cannot.
+
+01:14.525 --> 01:19.246
+Now an important question. Who really opens the order? Not the model!
+
+01:19.446 --> 01:26.485
+The model only writes: please use the tool open order, with 8812. That is text.
+
+01:26.685 --> 01:30.384
+Your code reads this, does the work, and gives the result back.
+
+01:30.584 --> 01:35.140
+So your code can also say no. This is your most important safety.
+
+01:35.740 --> 01:41.333
+And with each round, the pile of paper grows. Question, call, result, call, result.
+
+01:41.533 --> 01:44.873
+In each round, the model reads the whole pile again.
+
+01:45.073 --> 01:54.788
+Say 1000 tokens at the start, and 1000 more each round. Five rounds: 1, 2, 3, 4, 5. That makes 15 thousand.
+
+01:54.988 --> 01:58.603
+So a short way is not only faster. It is much cheaper.
+
+01:59.203 --> 02:03.908
+What do you need to build one? A model. A few tools. A list of messages.
+
+02:04.108 --> 02:08.727
+And a loop with a limit. That is all. The first version fits on one page.
+
+02:09.327 --> 02:12.943
+Here it is. Ask the model, with all messages so far.
+
+02:13.143 --> 02:16.015
+No tool wanted? Then this is the answer.
+
+02:16.215 --> 02:20.478
+Otherwise, your code runs the tool, and adds the result to the list.
+
+02:20.678 --> 02:24.987
+And after ten rounds, it is over. Never build a loop without an end.
+
+02:25.587 --> 02:30.259
+Common mistakes. One: a loop without a limit. It can run all night.
+
+02:30.459 --> 02:33.717
+Two: 40 tools at the start. Begin with three.
+
+02:33.917 --> 02:38.571
+Three: results that are too long. A 50 page answer fills the desk.
+
+02:39.171 --> 02:44.113
+Your turn. The model asks for the tool delete customer. Who can stop it?
+
+02:44.313 --> 02:46.744
+Stop the video here, if you want to think.
+
+02:46.944 --> 02:51.048
+It is C. Your code. It runs the tools, so it can refuse.
+
+02:51.648 --> 02:54.519
+Remember. Think, act, look. Again and again.
+
+02:54.719 --> 02:56.968
+The model asks. Your code acts.
+
+02:57.168 --> 02:58.992
+And every loop needs a limit.

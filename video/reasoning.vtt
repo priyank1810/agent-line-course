@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00.800 --> 00:03.350
+Meera asks her agent a small puzzle.
+
+00:03.550 --> 00:08.699
+Tea is three dollars. Cake is five. Someone bought nine things for thirty one dollars.
+
+00:08.899 --> 00:10.290
+How many cakes?
+
+00:10.490 --> 00:11.536
+Four cakes!
+
+00:11.736 --> 00:14.018
+That was fast. It was also wrong.
+
+00:14.618 --> 00:19.204
+You know this feeling from school. You say the first number that comes to your mind.
+
+00:19.404 --> 00:23.631
+But a good student takes a rough sheet of paper, and works step by step.
+
+00:23.831 --> 00:28.059
+Some AI models can do this too. They are called reasoning models.
+
+00:28.659 --> 00:34.160
+Let us watch it think. Nine things. Say they are all tea. That is twenty seven dollars.
+
+00:34.360 --> 00:37.805
+But the bill is thirty one. So four dollars are missing.
+
+00:38.005 --> 00:42.770
+Each cake costs two dollars more than a tea. Four divided by two is two.
+
+00:42.970 --> 00:49.052
+Now it checks. Two cakes, ten dollars. Seven teas, twenty one. Together, thirty one.
+
+00:49.252 --> 00:50.261
+Two cakes.
+
+00:50.861 --> 00:55.534
+Why does this help? Remember, the model only sees what is on its paper.
+
+00:55.734 --> 00:59.434
+By writing the steps first, it puts better facts on the paper.
+
+00:59.634 --> 01:02.187
+So its last guess is a much better guess.
+
+01:02.787 --> 01:06.522
+But thinking is not free. Every thinking word takes time.
+
+01:06.722 --> 01:09.925
+And you usually pay for it, even if you never see it.
+
+01:10.525 --> 01:14.441
+Many models have a knob for this. It is often called effort.
+
+01:14.641 --> 01:19.902
+For a simple question, turn it down. What is the capital of Japan? Just answer.
+
+01:20.102 --> 01:22.991
+For a hard plan with many rules, turn it up.
+
+01:23.191 --> 01:28.204
+How do you find the right place? Test your own jobs. Keep the lowest one that works.
+
+01:28.804 --> 01:32.179
+How many cups did we sell yesterday? Think very hard!
+
+01:32.379 --> 01:34.501
+I am thinking, and thinking, and thinking...
+
+01:34.701 --> 01:38.147
+It will never find out. Nobody gave it the sales book.
+
+01:38.347 --> 01:41.931
+Thinking cannot replace a missing fact. Give it the book.
+
+01:42.531 --> 01:46.988
+One warning. The steps can look clever, and the answer can still be wrong.
+
+01:47.188 --> 01:50.044
+So do not trust the thinking. Check the result.
+
+01:50.644 --> 01:54.674
+Remember. A reasoning model thinks on paper before it answers.
+
+01:54.874 --> 01:58.069
+Use it for hard problems, not for easy ones.
+
+01:58.269 --> 02:01.267
+And always check the answer, not only the steps.

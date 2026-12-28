@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00.800 --> 00:05.431
+The test says: wrong. But the answer is right! Six dollars is 6 dollars!
+
+00:05.631 --> 00:08.375
+I wrote it with letters. The test wanted a number.
+
+00:08.575 --> 00:13.506
+The agent was good. The grader was bad. That happens more often than you think.
+
+00:13.706 --> 00:16.702
+Today: graders. Who decides what is right?
+
+00:17.302 --> 00:23.080
+There are three kinds of graders. First: code. Fast, cheap, and always the same.
+
+00:23.280 --> 00:28.782
+Second: another model, as a judge. It can read free text. But it makes mistakes.
+
+00:28.982 --> 00:32.556
+Third: a person. The best, but slow and expensive.
+
+00:32.756 --> 00:37.558
+Take code when you can, a judge when you must, and people to check the judge.
+
+00:38.158 --> 00:42.078
+Code can check more than words. Is the order in the database?
+
+00:42.278 --> 00:45.956
+Do all tests pass? Is the file there? Is the total right?
+
+00:46.156 --> 00:49.603
+Ask about the world, and code is a very strong grader.
+
+00:50.203 --> 00:56.494
+But with text, code is a bit blind. The right price is 6 dollars. We look for the number 6.
+
+00:56.694 --> 01:01.289
+Dollar 6: pass. 6 point 00: pass. Both good.
+
+01:01.489 --> 01:04.361
+Six, with letters: fail. But it was right!
+
+01:04.561 --> 01:08.548
+It is not 6 dollars, it is 9: pass. But it was wrong!
+
+01:08.748 --> 01:14.045
+Two kinds of mistakes. So test your grader with examples, like you test the agent.
+
+01:14.645 --> 01:17.704
+Next question: do you grade the way, or the goal?
+
+01:17.904 --> 01:22.159
+You planned: first search the customer, then the order, then the refund.
+
+01:22.359 --> 01:27.268
+The agent found the order directly. One step less. Should it fail? No!
+
+01:27.468 --> 01:29.880
+Grade the goal. There are many good ways.
+
+01:30.480 --> 01:36.672
+But some steps matter. A refund without permission is a fail, even if the customer is happy.
+
+01:36.872 --> 01:42.180
+So check the way only for forbidden things, for the price, and for the number of steps.
+
+01:42.780 --> 01:49.260
+And give points for parts. The agent found the customer. It read the rules. But the refund failed.
+
+01:49.460 --> 01:52.794
+Zero points? Then you do not see that it is almost there.
+
+01:52.994 --> 01:57.889
+Two of three tells you more. But count a task as solved only when all is right.
+
+01:58.489 --> 02:04.839
+One task can have several graders. Refund in the system: code. No forbidden step: code.
+
+02:05.039 --> 02:09.957
+Is the letter friendly? A judge. And once a week, a person reads ten of them.
+
+02:10.557 --> 02:14.463
+Here is our price grader. Find all numbers in the reply.
+
+02:14.663 --> 02:16.938
+Is the right one there? Then pass.
+
+02:17.138 --> 02:21.578
+And here are the tests for the grader. Two of them show that it is not perfect.
+
+02:22.178 --> 02:25.733
+Common mistakes. One: nobody tests the grader.
+
+02:25.933 --> 02:28.148
+Two: demanding one exact way.
+
+02:28.348 --> 02:31.682
+Three: using a judge for something that code can count.
+
+02:32.282 --> 02:37.908
+Your turn. A very good model fails one task, every time. What do you check first?
+
+02:38.108 --> 02:40.538
+Stop the video here, if you want to think.
+
+02:40.738 --> 02:45.353
+It is A. Look at the task and at its grader. Often, they are broken.
+
+02:45.953 --> 02:49.125
+Remember. Code first, then a judge, then people.
+
+02:49.325 --> 02:51.153
+Grade the goal, not the way.
+
+02:51.353 --> 02:53.018
+And test the grader, too.

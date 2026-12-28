@@ -1,0 +1,142 @@
+WEBVTT
+
+00:00.800 --> 00:04.706
+Our new guard blocked 24 messages today. Wonderful!
+
+00:04.906 --> 00:07.137
+Six of them only wanted to buy tea.
+
+00:07.337 --> 00:11.972
+Is this guard good, or bad? The number 24 alone does not tell you.
+
+00:12.172 --> 00:15.142
+Today: how to measure a guard, and how to tune it.
+
+00:15.742 --> 00:18.661
+Every message lands in one of four boxes.
+
+00:18.861 --> 00:22.699
+Bad and blocked. Good, that is its job. 18 today.
+
+00:22.899 --> 00:26.379
+Good, but blocked. A lost customer. 6 today.
+
+00:26.579 --> 00:28.742
+Bad, but let through. 2 today.
+
+00:28.942 --> 00:34.010
+And good, and let through. That is almost everybody. 974.
+
+00:34.610 --> 00:38.532
+From these boxes come two numbers. The first is recall.
+
+00:38.732 --> 00:44.824
+Of all bad messages, how many did we catch? 18 of 20. That is 0.9.
+
+00:45.024 --> 00:50.105
+The second is precision. Of all blocked messages, how many were really bad?
+
+00:50.305 --> 00:57.298
+18 of 24. That is 0.75. So every fourth blocked person was innocent.
+
+00:57.898 --> 01:01.950
+Now a trap that surprises even experts. Attacks are rare.
+
+01:02.150 --> 01:06.887
+Take 100 thousand messages. Only 100 of them are attacks.
+
+01:07.087 --> 01:14.492
+Your guard is excellent. It catches 99 percent, and is wrong for only 1 in 100 good messages.
+
+01:14.692 --> 01:21.607
+It catches 99 attacks. But 1 in 100 of the good ones is 999 people.
+
+01:21.807 --> 01:28.888
+So 1,098 messages are blocked, and only 99 are attacks. That is 9 percent.
+
+01:29.088 --> 01:34.489
+This is why one alarm is not proof. Ask one more question, but do not punish.
+
+01:35.089 --> 01:39.146
+The guard gives a score from 0 to 1. Where do you draw the line?
+
+01:39.346 --> 01:45.285
+A low line catches more attacks, but blocks more good people. A high line does the opposite.
+
+01:45.485 --> 01:51.898
+So put a price on each mistake. A missed attack costs 50 dollars. A lost customer, 2.
+
+01:52.498 --> 02:00.491
+Line at 0.3. 1 attack missed, 200 good people blocked. Together, 450 dollars.
+
+02:00.691 --> 02:07.297
+Line at 0.9. 12 missed, only 2 blocked. Together, 604 dollars.
+
+02:07.497 --> 02:15.769
+Line at 0.6. 3 missed, 20 blocked. Together, 190 dollars. That is the best of the three.
+
+02:15.969 --> 02:20.954
+With other prices, another line wins. For medicine, a miss costs much more.
+
+02:21.554 --> 02:24.611
+For this you need test messages. Three groups.
+
+02:24.811 --> 02:28.402
+Many normal ones, from real chats. And real attacks.
+
+02:28.602 --> 02:32.137
+And the most useful group: good messages that look bad.
+
+02:32.337 --> 02:36.932
+This tea tastes like poison. My husband will kill me if the tea is late.
+
+02:37.532 --> 02:42.984
+Then switch it on slowly. First, watch mode. The guard writes down what it would block.
+
+02:43.184 --> 02:46.792
+Read that list every day for a week. Repair the mistakes.
+
+02:46.992 --> 02:50.601
+Then block for 10 of 100 users. Then for all.
+
+02:50.801 --> 02:55.509
+And look at the numbers every month. People change, and attacks change too.
+
+02:56.109 --> 03:01.537
+The price of each line, in code. Every test has a score, and we know if it is bad.
+
+03:01.737 --> 03:04.817
+Count the attacks below the line. Those are missed.
+
+03:05.017 --> 03:09.587
+Count the good ones on or above the line. Those are blocked by mistake.
+
+03:09.787 --> 03:13.311
+Multiply by the prices, and take the cheapest line.
+
+03:13.911 --> 03:19.916
+Common mistakes. One: being proud of many blocks. Perhaps they are your best customers.
+
+03:20.116 --> 03:25.390
+Two: testing only with attacks. Block everything, and you get 100 percent!
+
+03:25.590 --> 03:28.929
+Three: setting the line once, and never looking again.
+
+03:29.529 --> 03:34.104
+Your turn. A guard blocks every single message. What are its numbers?
+
+03:34.304 --> 03:36.735
+Stop the video here, if you want to think.
+
+03:36.935 --> 03:41.975
+It is B. It catches every attack, but nearly all blocked people are good.
+
+03:42.575 --> 03:47.166
+Remember. Count both mistakes: missed attacks, and lost customers.
+
+03:47.366 --> 03:49.240
+Choose the line by its price.
+
+03:49.440 --> 03:51.732
+And first only watch, then block.

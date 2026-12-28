@@ -1,0 +1,109 @@
+WEBVTT
+
+00:00.800 --> 00:04.473
+I have explained to you 20 times how we answer a refund mail.
+
+00:04.673 --> 00:06.740
+Yes! And I enjoyed it 20 times.
+
+00:06.940 --> 00:11.713
+Each conversation begins at zero. So write it down once, in a folder.
+
+00:11.913 --> 00:16.416
+Today: skills. How an agent opens the right book at the right time.
+
+00:17.016 --> 00:21.581
+A skill is a folder. One file must be in it: SKILL.md.
+
+00:21.781 --> 00:26.813
+At the top, it has a name and a description. Below, there are the instructions.
+
+00:27.013 --> 00:31.820
+And next to it, you can put more files. Our refund rules. Some examples.
+
+00:32.020 --> 00:36.384
+And a small script. For example, one that finds an order in a list.
+
+00:36.984 --> 00:43.486
+Why not write all of this into the prompt? Let us count. 20 skills, each with 3000 tokens.
+
+00:43.686 --> 00:49.944
+That is 60 thousand tokens, in every conversation. And today, you need only one of them.
+
+00:50.144 --> 00:55.249
+The rest costs money. And it takes the attention of the model away from the question.
+
+00:55.849 --> 01:04.122
+So a skill opens in three levels. Level one: the name and the description. About 100 tokens. Always there.
+
+01:04.322 --> 01:11.574
+Level two: the instructions. They come only if the task fits. Best with less than 5000 tokens.
+
+01:11.774 --> 01:16.680
+Level three: the other files. They come only if the instructions point to them.
+
+01:17.280 --> 01:25.365
+Watch it. A customer writes: I want my money back. The agent knows 20 descriptions. That is 2000 tokens.
+
+01:25.565 --> 01:30.445
+One of them fits: refund reply. It opens this one. 3000 more.
+
+01:30.645 --> 01:37.265
+The refund is high. So the instructions say: read the policy, too. 1500 more.
+
+01:37.465 --> 01:44.457
+And the script? The agent runs it, and sees only the result. 40 tokens. The code stays outside.
+
+01:44.657 --> 01:48.838
+Together about 6500. Not 60 thousand.
+
+01:49.438 --> 01:54.660
+But who decides to open a skill? The model does. It is a choice, not a law.
+
+01:54.860 --> 02:00.800
+So a skill can stay closed, although you need it. The description is the only thing that it sees.
+
+02:01.000 --> 02:04.763
+That is so important that part 5 is only about writing.
+
+02:05.363 --> 02:12.219
+And the form is an open standard, called Agent Skills. So one folder can work in several products.
+
+02:12.819 --> 02:18.854
+How does this work inside? Level one: go through all folders, and take only the descriptions.
+
+02:19.054 --> 02:21.648
+This list is in the prompt from the start.
+
+02:21.848 --> 02:26.057
+Level two: the model asks for one skill, and gets the whole file.
+
+02:26.257 --> 02:31.760
+Level three needs no new code. The agent simply reads a file, or runs a script.
+
+02:32.360 --> 02:39.362
+Common mistakes. One: all of it in one file, with 40 pages. Then level two is too heavy.
+
+02:39.562 --> 02:44.737
+Two: a skill for things that the model already knows. It can write a polite mail.
+
+02:44.937 --> 02:49.656
+Three: the script is in the folder, but no instruction says when to run it.
+
+02:50.256 --> 02:55.011
+Your turn. 20 skills are installed. What does the agent see at the start?
+
+02:55.211 --> 02:57.642
+Stop the video here, if you want to think.
+
+02:57.842 --> 03:03.785
+It is B. Only the names and the descriptions. About 100 tokens for each one.
+
+03:04.385 --> 03:07.570
+Remember. A skill is a folder with instructions.
+
+03:07.770 --> 03:10.729
+It opens in three levels. So it is cheap.
+
+03:10.929 --> 03:13.578
+And the model decides, with the description.

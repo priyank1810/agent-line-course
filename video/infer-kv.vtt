@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00.800 --> 00:05.923
+The first ten guests were served fast. Now number 62 cannot even start!
+
+00:06.123 --> 00:09.911
+My notes are full. I keep a page for every word of every guest.
+
+00:10.111 --> 00:14.070
+The model fits easily. But the notes for all the talks do not.
+
+00:14.270 --> 00:17.962
+Today: the KV cache, the memory of a conversation.
+
+00:18.562 --> 00:23.068
+When the model writes a new token, it looks back at all tokens before it.
+
+00:23.268 --> 00:27.716
+Without notes, it must work through all of them again, for each new token.
+
+00:27.916 --> 00:34.605
+For token 1000, that means the 999 before it. And then again for the next one.
+
+00:34.805 --> 00:38.695
+So the server keeps notes for each token, and uses them again.
+
+00:39.295 --> 00:43.380
+The notes have two parts. The key says: what is this token about?
+
+00:43.580 --> 00:47.912
+And the value says: what does it tell the others? Key and value, K V.
+
+00:48.112 --> 00:53.394
+In the tea order, the new word asks: what kind of tea? And the key of green answers.
+
+00:53.594 --> 00:58.724
+This saves a lot of time. But it costs memory. How much? Let us calculate.
+
+00:59.324 --> 01:03.501
+Take a model with 8 billion numbers. It has 32 layers.
+
+01:03.701 --> 01:09.240
+In each layer, 8 heads keep notes. Each note is 128 numbers long.
+
+01:09.440 --> 01:13.066
+Two notes, key and value. And 2 bytes for each number.
+
+01:13.266 --> 01:19.077
+Multiply it all: about 131 thousand bytes. For one single token!
+
+01:19.677 --> 01:24.252
+Now a talk with 8000 tokens. That makes about one gigabyte.
+
+01:24.452 --> 01:29.754
+Our chip has 80 gigabytes. The model takes 16. So 64 are free.
+
+01:29.954 --> 01:38.868
+64 divided by 1.05 is 61. So 61 long talks fit, and guest 62 must wait.
+
+01:39.068 --> 01:41.882
+The model is not the problem. The notes are.
+
+01:42.482 --> 01:46.130
+How can we make it smaller? One: heads share their notes.
+
+01:46.330 --> 01:51.834
+Our model has 32 heads that ask, but only 8 that keep notes. Four share one.
+
+01:52.034 --> 01:56.170
+Without sharing, only 15 talks would fit, not 61.
+
+01:56.770 --> 02:02.823
+Two: small blocks. The old way kept space for the longest possible talk, for everybody.
+
+02:03.023 --> 02:07.351
+Most of it stayed empty. Like a table for ten, for one guest.
+
+02:07.551 --> 02:12.687
+The new way gives small blocks, only when they are needed. This is called paging.
+
+02:13.287 --> 02:17.921
+Three: fewer bits for each number. Half the bits, twice as many talks.
+
+02:18.121 --> 02:22.475
+Four: move old notes to the normal memory, and bring them back later.
+
+02:22.675 --> 02:27.188
+And five, the easiest: shorter talks. Take out what nobody needs.
+
+02:27.788 --> 02:32.428
+Here is the calculation in code. First, the bytes for one token.
+
+02:32.628 --> 02:33.961
+Then one talk.
+
+02:34.161 --> 02:38.771
+Then the free memory, divided by one talk. That is the number of guests.
+
+02:39.371 --> 02:45.675
+Common mistakes. One: the model fits, so everything is fine. No, count the talks, too.
+
+02:45.875 --> 02:49.815
+Two: a very long context for everybody, just in case.
+
+02:50.015 --> 02:54.478
+Three: testing with short questions, and then the users send whole books.
+
+02:55.078 --> 02:58.906
+Your turn. All talks get twice as long. How many fit now?
+
+02:59.106 --> 03:01.536
+Stop the video here, if you want to think.
+
+03:01.736 --> 03:05.598
+It is A. Twice the tokens, twice the notes, half the guests.
+
+03:06.198 --> 03:09.989
+Remember. The KV cache saves time, and costs memory.
+
+03:10.189 --> 03:13.083
+It grows with each token, and with each talk.
+
+03:13.283 --> 03:16.043
+Share, use small blocks, and keep talks short.

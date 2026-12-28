@@ -1,0 +1,121 @@
+WEBVTT
+
+00:00.800 --> 00:05.680
+Our agent has a planner, three judges, and five helpers. And it is so slow!
+
+00:05.880 --> 00:08.814
+I wait for the planner. The planner waits for the judge.
+
+00:09.014 --> 00:14.852
+Every part was a good idea, once. But the model got better, and nobody took anything away.
+
+00:15.052 --> 00:19.237
+Today: keep it thin. Which part helps, and which part is only weight?
+
+00:19.837 --> 00:24.924
+Every part of a harness is a guess. We think: the model cannot do this alone.
+
+00:25.124 --> 00:28.790
+A year ago, the model could not plan. So we built a planner.
+
+00:28.990 --> 00:34.218
+Today, the new model plans well by itself. Now the planner only costs time.
+
+00:34.418 --> 00:36.865
+The guess got old. So test it again.
+
+00:37.465 --> 00:44.066
+The test is simple. Take one part away, and run your 50 tasks again. This is called ablation.
+
+00:44.266 --> 00:49.768
+Everything on: 41 of 50 tasks are solved. 90 cents for each task.
+
+00:49.968 --> 00:53.722
+Without the planner: 41, too. But only 60 cents.
+
+00:53.922 --> 00:57.041
+Without the summary: 40. 85 cents.
+
+00:57.241 --> 01:00.812
+Without the tests: 29. Cheaper, but much worse.
+
+01:01.412 --> 01:05.007
+What do we learn? The tests are worth their money. Keep them.
+
+01:05.207 --> 01:08.833
+The planner can go. The same result, a third cheaper.
+
+01:09.033 --> 01:14.542
+And the summary? 40 or 41, that can be luck. Run it again, before you decide.
+
+01:15.142 --> 01:18.982
+But some parts never lose this test, because they are not in it.
+
+01:19.182 --> 01:23.332
+Limits. Permissions. The sandbox. And the records of what happened.
+
+01:23.532 --> 01:27.776
+They do nothing on a good day. You need them on a bad day. So they stay.
+
+01:28.376 --> 01:30.873
+A new model comes out. What do you do?
+
+01:31.073 --> 01:36.210
+Run your tasks with the old harness. Then without the old tricks. Then compare.
+
+01:36.410 --> 01:41.139
+And remember: you always test two things together, the model and the harness.
+
+01:41.339 --> 01:44.844
+A good number with one pair says little about another pair.
+
+01:45.444 --> 01:49.263
+Last question. Should you build all this yourself? Three ways.
+
+01:49.463 --> 01:56.467
+Your own loop. You understand every line. But you build every part. Great for learning, and for small jobs.
+
+01:56.667 --> 02:04.340
+A ready kit, called an agent SDK. Files, commands and permissions are there. But you live with its choices.
+
+02:04.540 --> 02:10.869
+Or a hosted agent. The provider runs everything. No servers for you, but your data is there.
+
+02:11.069 --> 02:16.964
+Start small. One loop, three tools, one test. Add a part only when you see a problem.
+
+02:17.564 --> 02:22.160
+The test in code. First all parts, then each time one part less.
+
+02:22.360 --> 02:25.237
+Run all tasks, and count the solved ones.
+
+02:25.437 --> 02:27.410
+Print the result, with the price.
+
+02:28.010 --> 02:33.744
+Common mistakes. One: adding a part for each problem, and never taking one away.
+
+02:33.944 --> 02:37.675
+Two: taking away the sandbox, because nothing ever happened.
+
+02:37.875 --> 02:42.615
+Three: testing with only five tasks. Then luck decides, not the part.
+
+02:43.215 --> 02:48.245
+Your turn. Without the planner, the result is the same, and cheaper. What do you do?
+
+02:48.445 --> 02:50.875
+Stop the video here, if you want to think.
+
+02:51.075 --> 02:55.603
+It is C. Take it off. If a later model needs it, you can put it back.
+
+02:56.203 --> 02:59.645
+Remember. Every part is a guess, and guesses get old.
+
+02:59.845 --> 03:02.050
+Take one part away, and measure.
+
+03:02.250 --> 03:04.085
+But never take off the brakes.

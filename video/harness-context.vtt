@@ -1,0 +1,121 @@
+WEBVTT
+
+00:00.800 --> 00:05.447
+This morning I said: never use the word cheap. Now it is on every page!
+
+00:05.647 --> 00:08.178
+This morning? I only remember the last hour.
+
+00:08.378 --> 00:12.570
+The context was full, and something had to go. It was the wrong thing.
+
+00:12.770 --> 00:15.506
+Today: what to do when the context gets full.
+
+00:16.106 --> 00:21.188
+The context is like a desk. All papers that the model can see lie on it.
+
+00:21.388 --> 00:25.125
+On this desk there is space for 200 thousand tokens.
+
+00:25.325 --> 00:31.563
+And long before it is full, the work gets worse. The important paper is there, but hard to find.
+
+00:32.163 --> 00:35.655
+So what is on the desk after three hours? Let us look.
+
+00:35.855 --> 00:40.671
+Rules and tools: 10 thousand. The talk with Meera: 30 thousand.
+
+00:40.871 --> 00:47.130
+And results of tools: 130 thousand. Old pages, old logs, old searches.
+
+00:47.330 --> 00:52.535
+Together 170 of 200. The desk is 85 percent full.
+
+00:53.135 --> 00:59.103
+Way one: clear old results. The agent read this page an hour ago. It can read it again.
+
+00:59.303 --> 01:05.132
+Keep the last three. Replace the others with one short line: removed, the file is here.
+
+01:05.332 --> 01:12.326
+130 becomes 15. The desk is now at 55 thousand. That is 28 percent.
+
+01:12.526 --> 01:18.466
+Do it in one big step, not a little each time. Each change of old text breaks the cache.
+
+01:19.066 --> 01:22.634
+Way two: compaction. Now the talk itself is too long.
+
+01:22.834 --> 01:26.627
+A model writes a summary, and the work goes on with the summary.
+
+01:26.827 --> 01:32.147
+55 thousand become about 20. But a summary always loses something.
+
+01:32.347 --> 01:38.075
+So say what must stay. The goal, the decisions, the open jobs, the names of files.
+
+01:38.275 --> 01:42.808
+And rules like: never use the word cheap. Copy those word for word.
+
+01:43.408 --> 01:48.687
+Way three: a reset. Close everything. Write one good page for the next worker.
+
+01:48.887 --> 01:53.830
+Then start with an empty desk, the rules, and this page. About 12 thousand.
+
+01:54.030 --> 01:57.414
+The head is fresh. But what is not on the page is gone.
+
+01:58.014 --> 02:02.599
+Which one? Start with clearing. It is cheap, and almost nothing is lost.
+
+02:02.799 --> 02:05.873
+Then compaction, for one long piece of work.
+
+02:06.073 --> 02:10.702
+And a reset, when a new part begins, or when the agent is confused.
+
+02:10.902 --> 02:16.724
+Best of all: do not let the desk fill up. Save things in files, and send helpers to read.
+
+02:17.324 --> 02:20.553
+Clearing in code. Find all results in the notes.
+
+02:20.753 --> 02:25.118
+Leave the last three alone. Replace the older ones with a short line.
+
+02:25.318 --> 02:30.817
+The line says where the full text is. Without it, the model does not know what is gone.
+
+02:31.017 --> 02:34.677
+And do it only when the desk is more than 70 percent full.
+
+02:35.277 --> 02:42.446
+Common mistakes. One: waiting until 100 percent. Then there is no space left for the summary.
+
+02:42.646 --> 02:48.184
+Two: Meera's rules are only in the talk. Put them in a file, and load them every time.
+
+02:48.384 --> 02:53.436
+Three: a summary of a summary of a summary. Each time, a bit more is lost.
+
+02:54.036 --> 02:58.615
+Your turn. The desk is full of old web pages. What do you do first?
+
+02:58.815 --> 03:01.246
+Stop the video here, if you want to think.
+
+03:01.446 --> 03:06.130
+It is B. Old pages can be read again. The talk with Meera cannot.
+
+03:06.730 --> 03:09.473
+Remember. First clear what you can fetch again.
+
+03:09.673 --> 03:12.811
+In a summary, keep goals, decisions and rules.
+
+03:13.011 --> 03:16.787
+And save important things in files, not only on the desk.

@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00.800 --> 00:05.209
+Where are my three parcels? One is for Ana, one for Ben, one for Cleo.
+
+00:05.409 --> 00:09.945
+I asked for all three. But only two answers came back. Now I am confused.
+
+00:10.145 --> 00:13.595
+One small answer was missing, and the whole talk stopped.
+
+00:13.795 --> 00:16.760
+Today: one tool call, with all its details.
+
+00:17.360 --> 00:21.679
+First, you send two things: the messages, and a list of the tools.
+
+00:21.879 --> 00:27.875
+Each tool has a name, a description, and its fields. The model reads this list every time.
+
+00:28.075 --> 00:36.581
+5 tools with 200 tokens each: 1000 tokens. In 8 rounds, that is 8000. So keep it short.
+
+00:37.181 --> 00:41.742
+Then the model answers. It does not run anything. It writes a request.
+
+00:41.942 --> 00:47.638
+A request has three parts: a number, called id, the name of the tool, and the values.
+
+00:47.838 --> 00:52.449
+And the stop reason says: tool use. That means: I am waiting for you.
+
+00:53.049 --> 00:57.921
+In one answer, there can be many requests. Here are three: 1, 2 and 3.
+
+00:58.121 --> 01:02.261
+They do not need each other. So your code can run them side by side.
+
+01:02.461 --> 01:09.651
+One takes 2 seconds, one 3, one 1. After each other: 6 seconds. Side by side: only 3.
+
+01:09.851 --> 01:15.599
+But if one needs the result of another, it must wait. The model then asks in two rounds.
+
+01:16.199 --> 01:22.150
+Now the way back. Three requests, so three results. In one message, each with its id.
+
+01:22.350 --> 01:27.176
+Is one missing? Many services then give an error, and the talk is over.
+
+01:27.376 --> 01:34.266
+Are two ids mixed up? No error at all. But Ana's parcel is now in Ben's city. That is worse.
+
+01:34.466 --> 01:39.341
+And did a tool fail? Then send the error as the result. Never leave a hole.
+
+01:39.941 --> 01:46.351
+One more trap. The model wants to pay 200 dollars back. And the token limit cuts the text.
+
+01:46.551 --> 01:50.550
+The values say 20. It looks right, but it is only a half.
+
+01:50.750 --> 01:55.666
+So look at the stop reason first. Was it cut? Then do not run anything.
+
+01:56.266 --> 02:00.790
+Can you decide which tool it takes? Often, yes. There are four settings.
+
+02:00.990 --> 02:06.442
+Auto: the model decides. This is the normal one. Any: it must take some tool.
+
+02:06.642 --> 02:11.043
+One certain tool: good for filling a form. And none: only talk.
+
+02:11.243 --> 02:15.962
+Some newer thinking models do not accept force. Then say it in the prompt.
+
+02:16.562 --> 02:22.288
+In code: one request. Unknown tool? Then the answer is a list of the real ones.
+
+02:22.488 --> 02:24.688
+And an error becomes a result, too.
+
+02:24.888 --> 02:29.773
+All requests run side by side. The results come back in the same order.
+
+02:29.973 --> 02:34.881
+And each result gets the id of its own request. All in one message.
+
+02:35.481 --> 02:38.918
+Common mistakes. One: one result is missing.
+
+02:39.118 --> 02:42.772
+Two: three results in three messages. Send them together.
+
+02:42.972 --> 02:45.518
+Three: running a request that was cut off.
+
+02:46.118 --> 02:51.383
+Your turn. Three requests came, and the second tool failed. What do you send back?
+
+02:51.583 --> 02:54.014
+Stop the video here, if you want to think.
+
+02:54.214 --> 02:59.479
+It is C. Three results. The second one is the error text, with its id.
+
+03:00.079 --> 03:03.233
+Remember. The model asks, and your code runs it.
+
+03:03.433 --> 03:06.638
+Every request gets a result, with the right id.
+
+03:06.838 --> 03:09.421
+And nothing runs, if the text was cut.

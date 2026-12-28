@@ -1,0 +1,130 @@
+WEBVTT
+
+00:00.800 --> 00:04.477
+You were only cleaning up. Why is my whole computer empty?
+
+00:04.677 --> 00:07.016
+There was one space too many in my command.
+
+00:07.216 --> 00:12.939
+One small mistake, and everything is gone. Because the agent worked in the open house.
+
+00:13.139 --> 00:17.399
+Today: the sandbox. A closed room, where mistakes stay small.
+
+00:17.999 --> 00:23.364
+A sandbox is a closed room for the agent. Inside, it can do what it wants.
+
+00:23.564 --> 00:29.293
+Outside, it can touch nothing. Even if it makes a mistake. Even if somebody tricks it.
+
+00:29.493 --> 00:36.484
+That is the big difference to a permission. A permission asks before. A sandbox limits the damage after.
+
+00:37.084 --> 00:40.181
+This room has two doors. Both must be closed.
+
+00:40.381 --> 00:44.722
+Door one: files. The agent can write only in its work folder.
+
+00:44.922 --> 00:49.579
+And it cannot even read your secrets. Passwords, keys, private letters.
+
+00:49.779 --> 00:54.929
+Door two: the network. Closed, or open only for a short list of addresses.
+
+00:55.529 --> 01:00.238
+What happens with only one door closed? Files closed, network open.
+
+01:00.438 --> 01:05.487
+The agent sees a customer list in the work folder. It can send it to anybody.
+
+01:05.687 --> 01:11.504
+Now the other way. Network closed, files open. It can damage the whole computer.
+
+01:11.704 --> 01:17.129
+And it can hide a small program that starts later, outside the room. So: both.
+
+01:17.729 --> 01:21.716
+Let us test the room. Four bad ideas, one after the other.
+
+01:21.916 --> 01:25.554
+Read the secret keys. There is no such file in this room.
+
+01:25.754 --> 01:28.936
+Send the customer list away. There is no network.
+
+01:29.136 --> 01:33.705
+Delete everything. Only the work folder is gone, and there is a copy.
+
+01:33.905 --> 01:37.955
+Start a million programs. The room allows only 100.
+
+01:38.555 --> 01:41.650
+There are four kinds of rooms. From light to strong.
+
+01:41.850 --> 01:46.988
+Rules of the operating system. They start at once. Good for your own computer.
+
+01:47.188 --> 01:52.277
+A container. It has its own files, but shares the heart of the system, the kernel.
+
+01:52.477 --> 01:58.177
+A small virtual machine. It has its own kernel. Many use it for code from strangers.
+
+01:58.377 --> 02:03.657
+And a separate computer in the cloud. The strongest wall, but slower, and more work.
+
+02:04.257 --> 02:09.957
+One problem is left. The agent must use the shop's web service, and that needs a key.
+
+02:10.157 --> 02:13.726
+Do not put the key into the room. Put a doorman outside.
+
+02:13.926 --> 02:19.678
+The agent sends its request without a key. The doorman checks the address, and adds the key.
+
+02:19.878 --> 02:24.411
+So the agent can use the service, but it can never tell anybody the key.
+
+02:25.011 --> 02:29.658
+Here is a room with Docker. A container that is deleted after the work.
+
+02:29.858 --> 02:33.802
+No network at all. And the system files cannot be changed.
+
+02:34.002 --> 02:37.028
+Limits for memory, and for the number of programs.
+
+02:37.228 --> 02:39.884
+A normal user, without special rights.
+
+02:40.084 --> 02:44.171
+Only one folder is shared: work. And then the program runs.
+
+02:44.771 --> 02:50.196
+Common mistakes. One: the whole home folder is shared, because it is easier.
+
+02:50.396 --> 02:56.227
+Two: the network is open, only for a moment, to install something. And then it stays open.
+
+02:56.427 --> 03:00.994
+Three: the key is in the room, in a settings file. The agent will read it.
+
+03:01.594 --> 03:06.943
+Your turn. The files are well closed, but the network is open. What can still happen?
+
+03:07.143 --> 03:09.573
+Stop the video here, if you want to think.
+
+03:09.773 --> 03:13.683
+It is B. Everything that the agent can read can travel out.
+
+03:14.283 --> 03:17.664
+Remember. Close both doors: files and network.
+
+03:17.864 --> 03:20.168
+Keep the keys outside, with a doorman.
+
+03:20.368 --> 03:22.823
+And build the room before something happens.

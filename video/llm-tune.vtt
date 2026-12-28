@@ -1,0 +1,136 @@
+WEBVTT
+
+00:00.800 --> 00:04.325
+Our model does not know our teas. Let us train our own!
+
+00:04.525 --> 00:08.062
+That costs 10 million dollars. Or you give me the price list.
+
+00:08.262 --> 00:11.789
+Many people want to train. Most of them do not need it.
+
+00:11.989 --> 00:14.361
+Today: when to train, and when not.
+
+00:14.961 --> 00:20.116
+You have three tools. First: the prompt. You explain the job. Ready in minutes.
+
+00:20.316 --> 00:24.555
+Second: retrieval. You look up the facts, and give them with the question.
+
+00:24.755 --> 00:29.709
+Third: fine tuning. You train a finished model a bit more, with your examples.
+
+00:29.909 --> 00:32.933
+Try them in this order. Stop when it is good enough.
+
+00:33.533 --> 00:38.415
+Why not train facts? Say, you train the price of 6 dollars into the model.
+
+00:38.615 --> 00:44.070
+Next week, it is 7. The old number is still in its head. Now you must train again.
+
+00:44.270 --> 00:48.744
+And it cannot tell you where it has the number from. With a price list, it can.
+
+00:48.944 --> 00:51.434
+Facts change. So keep them outside.
+
+00:52.034 --> 00:57.050
+When is fine tuning good? One: you have one small task, millions of times.
+
+00:57.250 --> 01:01.416
+For example, sort each letter: refund, delivery, or question.
+
+01:01.616 --> 01:06.419
+A small, trained model can do this as well as a big one. For much less money.
+
+01:06.619 --> 01:11.907
+Two: a special form or tone, that you cannot reach with a prompt and examples.
+
+01:12.507 --> 01:18.583
+Let us calculate. A big model: 1 cent for each letter. A small one: a tenth of a cent.
+
+01:18.783 --> 01:22.287
+The training, with all the work, costs 5000 dollars.
+
+01:22.487 --> 01:30.124
+You save 0.9 cents for each letter. So after about 556 thousand letters, it is paid.
+
+01:30.324 --> 01:35.189
+Do you get 1000 letters a day? Then it takes a year and a half. Think again.
+
+01:35.789 --> 01:40.693
+How do you train without a big computer center? With a trick, called LoRA.
+
+01:40.893 --> 01:45.329
+You do not touch the big table of numbers. You put a small one next to it.
+
+01:45.529 --> 01:54.769
+One table can have 16.8 million numbers. The small one: only 65 thousand. That is 0.4 percent.
+
+01:54.969 --> 01:59.403
+So it needs less memory. And you can have one small table for each job.
+
+02:00.003 --> 02:04.837
+Another trick: the big model is the teacher, and the small one is the student.
+
+02:05.037 --> 02:10.135
+The teacher answers 10 thousand questions. The student learns from the answers.
+
+02:10.335 --> 02:14.132
+But read the rules first. Some providers do not allow this.
+
+02:14.732 --> 02:20.371
+What do you need? Good examples. A few hundred very good ones are better than many bad ones.
+
+02:20.571 --> 02:25.432
+If there are mistakes in them, the model learns the mistakes. Very well, even.
+
+02:25.632 --> 02:29.168
+And keep some examples apart. You need them for the test.
+
+02:29.768 --> 02:33.542
+Training has a price, too. The model may forget other things.
+
+02:33.742 --> 02:37.348
+And when a better model comes next year, you must do it all again.
+
+02:37.948 --> 02:42.304
+Here is the decision in code. Do the facts change? Then look them up.
+
+02:42.504 --> 02:44.991
+Have you tried a good prompt, with examples?
+
+02:45.191 --> 02:49.278
+Do you have a test? Without one, you cannot see if training helped.
+
+02:49.478 --> 02:52.305
+And only with many requests, it is worth it.
+
+02:52.905 --> 02:56.390
+Common mistakes. One: training because of facts.
+
+02:56.590 --> 02:59.474
+Two: training without a test before and after.
+
+02:59.674 --> 03:03.201
+Three: training first, and never trying a better prompt.
+
+03:03.801 --> 03:08.372
+Your turn. The rules for refunds change each month. What do you take?
+
+03:08.572 --> 03:11.002
+Stop the video here, if you want to think.
+
+03:11.202 --> 03:14.680
+It is A. Retrieval. Look up the rule when you need it.
+
+03:15.280 --> 03:18.838
+Remember. First the prompt, then retrieval, then training.
+
+03:19.038 --> 03:20.554
+Facts stay outside.
+
+03:20.754 --> 03:22.810
+And no training without a test.

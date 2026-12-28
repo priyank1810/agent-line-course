@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00.800 --> 00:06.044
+The bot told a customer that we are open on Sunday. We are closed! Please repair it.
+
+00:06.244 --> 00:09.611
+I have changed 11 things. One of them was right. I think.
+
+00:09.811 --> 00:14.775
+11 changes at once teach you nothing. And number 12 breaks something else.
+
+00:14.975 --> 00:18.803
+Today: six steps to find a mistake, and to keep it away.
+
+00:19.403 --> 00:25.513
+Step one: repeat it. The same question, five times. It is wrong in two of five runs.
+
+00:25.713 --> 00:29.928
+So it does not happen each time. Then one good run proves nothing.
+
+00:30.128 --> 00:34.005
+Write down the number: 2 of 5. You will compare with it later.
+
+00:34.605 --> 00:40.216
+Step two: find the first wrong step. Its input is right, but its output is wrong.
+
+00:40.416 --> 00:46.281
+Step 5 says: open on Sunday. But its input already says Sunday. So go back.
+
+00:46.481 --> 00:53.372
+Step 4 only passed it on. In step 3, the input is right, and the output is wrong. Here it is!
+
+00:53.572 --> 00:59.703
+Why not simply repair step 5? Because step 3 would make the same mistake again, in other words.
+
+01:00.303 --> 01:06.099
+Step three is the best trick: freeze it. Save exactly what the model saw in step 3.
+
+01:06.299 --> 01:11.265
+You have this in the trace. The full text, the exact model, and all settings.
+
+01:11.465 --> 01:17.114
+Now run only this step, 20 times. No new search, no tools, no customer.
+
+01:17.314 --> 01:26.203
+A whole run takes 5 minutes. 20 of them: 100 minutes. The frozen step takes 2 seconds. 20 times: 40 seconds.
+
+01:26.403 --> 01:32.791
+The result: wrong in 8 of 20. That is 40 percent. Now you have a number that you can improve.
+
+01:32.991 --> 01:37.528
+Without the freezer, you would try it twice, see two good answers, and go home.
+
+01:38.128 --> 01:45.018
+Step four: guess one cause, and change one thing. In the frozen text, there are two tables of opening hours.
+
+01:45.218 --> 01:52.638
+One for summer, one for winter. Take the summer table out. Run it 20 times again. Wrong in 0 of 20.
+
+01:52.838 --> 01:57.521
+What if it was 6 of 20? Then be careful. 8 or 6, that can be luck.
+
+01:57.721 --> 02:03.311
+And 0 of 20 does not mean never. It can still fail in 1 of 10. So watch it.
+
+02:03.511 --> 02:08.054
+How do you guess a good cause? Part 5 gives you five questions for that.
+
+02:08.654 --> 02:14.861
+Step five: now the whole run again. And then all your old tests. Is something else broken now?
+
+02:15.061 --> 02:21.760
+In winter it works. And what about July? Look, one old test is red. So choose the table by date.
+
+02:21.960 --> 02:27.993
+Step six: put this case into your tests, for ever. Then the mistake cannot come back in secret.
+
+02:28.593 --> 02:32.587
+Here is the freezer. Take the input of step 3 from the trace.
+
+02:32.787 --> 02:35.829
+Run it many times, and count the wrong answers.
+
+02:36.029 --> 02:39.419
+Then make a copy, change one thing in it, and count again.
+
+02:39.619 --> 02:43.595
+From 8 to 0. This takes one minute, not one afternoon.
+
+02:44.195 --> 02:50.074
+Common mistakes. One: you change three things at once. Then you do not know which one helped.
+
+02:50.274 --> 02:53.451
+Two: you try it once, it works, and you say: repaired.
+
+02:53.651 --> 02:58.160
+Three: you repair the last step, but the mistake was made in step 3.
+
+02:58.760 --> 03:04.262
+Your turn. You have found the bad step. A whole run takes 5 minutes. What do you do now?
+
+03:04.462 --> 03:06.892
+Stop the video here, if you want to think.
+
+03:07.092 --> 03:11.334
+It is A. Freeze this step, and run only this step, many times.
+
+03:11.934 --> 03:14.333
+Remember. Find the first wrong step.
+
+03:14.533 --> 03:16.973
+Freeze it, change one thing, and count.
+
+03:17.173 --> 03:19.614
+Then test everything, and keep the case.

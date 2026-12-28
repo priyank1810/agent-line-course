@@ -1,0 +1,127 @@
+WEBVTT
+
+00:00.800 --> 00:06.033
+You wrote: our green tea won a prize in 2019. We never won a prize!
+
+00:06.233 --> 00:08.811
+But it sounded so nice. And very likely!
+
+00:09.011 --> 00:14.133
+This is called a hallucination. It is not a lie. The agent does not know it.
+
+00:14.333 --> 00:17.899
+Today: why models invent things, and what really helps.
+
+00:18.499 --> 00:23.354
+Remember how it learned: guess the next word. The likely word, not the true word.
+
+00:23.554 --> 00:28.999
+Paris is the capital of ... Here, likely and true are the same. Read a million times.
+
+00:29.199 --> 00:35.443
+The phone number of Meera's shop is ... It never read this. But a number is likely. So it writes one.
+
+00:35.643 --> 00:38.194
+And it writes both with the same calm voice.
+
+00:38.794 --> 00:45.894
+There is a second reason. Think of an exam. Right gives 1 point. Wrong gives 0. Empty gives 0.
+
+00:46.094 --> 00:50.394
+You do not know the answer. What do you do? You guess! You can only win.
+
+00:50.594 --> 00:54.774
+Many tests for models work like this. So models learned to guess.
+
+00:54.974 --> 01:02.141
+Now a wrong answer costs 1 point. You are right in 25 percent. Then a guess gives minus a half.
+
+01:02.341 --> 01:07.392
+Now it is better to say: I do not know. So count wrong answers in your own tests!
+
+01:07.992 --> 01:14.179
+Where is it weak? Rare things. Exact numbers. Quotes. Links. Names of papers. And news.
+
+01:14.379 --> 01:17.662
+Where is it strong? Things that many people wrote about.
+
+01:18.262 --> 01:21.923
+And your question can push it. Why did our tea win the prize?
+
+01:22.123 --> 01:27.741
+The question says: there was a prize. And the model wants to help. So it finds a reason.
+
+01:27.941 --> 01:32.544
+Ask openly: did our tea win a prize? Say no, if you do not find one.
+
+01:33.144 --> 01:37.655
+What helps? The strongest: ask a tool. A database does not guess.
+
+01:37.855 --> 01:42.218
+Then: give it the text, and say, answer only from this. With a quote.
+
+01:42.418 --> 01:44.827
+Then: allow it to say, I do not know.
+
+01:45.027 --> 01:49.518
+And weak: please be accurate, please do not lie. This does almost nothing.
+
+01:50.118 --> 01:55.552
+The quote is a good trick, because code can check it. Is this sentence really in the text?
+
+01:55.752 --> 02:00.529
+The agent says: refund within 30 days. And the quote is there. Good.
+
+02:00.729 --> 02:05.935
+The agent says: delivery is free. But the quote is not in the text. Stop!
+
+02:06.135 --> 02:10.484
+But careful. A real quote can still be the wrong quote for this question.
+
+02:11.084 --> 02:15.948
+Can you ask it: are you sure? It often says: oh, sorry! Even when it was right.
+
+02:16.148 --> 02:22.210
+Better: ask in a new chat, or ask five times. Five different answers? Then it was guessing.
+
+02:22.810 --> 02:26.543
+How careful must you be? It depends on what a mistake costs.
+
+02:26.743 --> 02:32.961
+A name for a tea: let it invent. A price: check it. A medicine: check, and ask a person.
+
+02:33.561 --> 02:38.962
+Here is the quote check. Small differences in spaces and capital letters are fine.
+
+02:39.162 --> 02:42.771
+Every claim needs a quote, and the quote must be in the source.
+
+02:42.971 --> 02:46.695
+One is good, one is not. So this answer does not go out.
+
+02:47.295 --> 02:50.994
+Common mistakes. One: it sounds sure, so it is true.
+
+02:51.194 --> 02:54.398
+Two: a link in the answer looks real. Open it!
+
+02:54.598 --> 02:57.678
+Three: only writing, do not invent anything.
+
+02:58.278 --> 03:02.108
+Your turn. What is the best protection against a wrong price?
+
+03:02.308 --> 03:04.738
+Stop the video here, if you want to think.
+
+03:04.938 --> 03:07.638
+It is B. Take it from the database.
+
+03:08.238 --> 03:10.958
+Remember. Likely is not the same as true.
+
+03:11.158 --> 03:13.300
+Give it a source, and check the quote.
+
+03:13.500 --> 03:15.519
+And let it say: I do not know.

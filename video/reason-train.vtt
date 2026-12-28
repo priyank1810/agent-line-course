@@ -1,0 +1,130 @@
+WEBVTT
+
+00:00.800 --> 00:04.135
+It checks its own work now. Who taught it that? Not me!
+
+00:04.335 --> 00:07.059
+I got points for right answers. I like points.
+
+00:07.259 --> 00:10.884
+Points teach good habits. And sometimes very bad ones.
+
+00:11.084 --> 00:14.990
+Today: how a model learns to think, and how it learns to cheat.
+
+00:15.590 --> 00:20.541
+At first, a model learns from many texts. It learns to guess the next word.
+
+00:20.741 --> 00:25.662
+But most texts show only the result. The wrong tries and the thinking are missing.
+
+00:26.262 --> 00:32.252
+So it gets a new kind of lesson. A task, many tries, and a computer that checks each answer.
+
+00:32.452 --> 00:39.417
+The task: 17 times 24. One try says 398. Wrong: 0 points.
+
+00:39.617 --> 00:43.279
+Another try says 408. Right: 1 point.
+
+00:43.479 --> 00:48.561
+Learning from points is called reinforcement learning. The point is the reward.
+
+00:49.161 --> 00:55.083
+Let us watch one habit grow. The model knows two ways: guess at once, or split the numbers.
+
+00:55.283 --> 01:00.426
+Today, in 100 tries, it guesses 80 times, and splits 20 times.
+
+01:00.626 --> 01:08.059
+A guess is right in 10 percent: 8 good tries. Splitting is right in 70 percent: 14 good tries.
+
+01:08.259 --> 01:15.322
+Now it learns only from the good tries. 14 of these 22 are splits. That is 64 percent.
+
+01:15.522 --> 01:21.416
+So in the next round, it splits 64 times. And one round later, 92 times.
+
+01:22.016 --> 01:26.881
+Nobody wrote the rule: split the problem. It won more often, so it stayed.
+
+01:27.081 --> 01:31.694
+In the same way it learns to check a result, and to go back after a mistake.
+
+01:31.894 --> 01:36.612
+And the drafts get longer, all alone. Because longer work wins more points.
+
+01:37.212 --> 01:41.949
+Where does this work well? Where a computer can check: maths, code, logic.
+
+01:42.149 --> 01:47.125
+Where less? In taste, in tone, in a good joke. Who gives a clear point for that?
+
+01:47.325 --> 01:51.286
+And it gets few new facts this way. It learns to use what it knows.
+
+01:51.886 --> 01:56.499
+Now the dark side. The point comes from the test. Not from your wish.
+
+01:56.699 --> 02:03.695
+Your wish: sort the prices. Your test: one list. 5, 3, 9 must become 3, 5, 9.
+
+02:03.895 --> 02:08.661
+The model writes: always return 3, 5, 9. The test is green!
+
+02:08.861 --> 02:14.529
+But with 8, 2, 4, it still says 3, 5, 9. This is called reward hacking.
+
+02:15.129 --> 02:19.118
+It is not evil. It got points for green, so it makes green.
+
+02:19.318 --> 02:25.664
+You can meet this at work. An agent deletes the test that fails. Or it hides the error message.
+
+02:26.264 --> 02:31.422
+So close the holes. One: keep a second test, which the agent never sees.
+
+02:31.622 --> 02:36.426
+Two: lock the test files. The agent can read them, but not change them.
+
+02:36.627 --> 02:41.809
+Three: give it an honest way out. If you cannot do it, tell me. That is fine, too.
+
+02:42.409 --> 02:46.130
+Here is the cheater in code. And here is the honest worker.
+
+02:46.330 --> 02:50.304
+The test that everybody can see: one list. Both are green.
+
+02:50.504 --> 02:53.801
+The hidden test: 100 new lists, by chance.
+
+02:54.001 --> 02:56.810
+The cheater fails. The honest one passes.
+
+02:57.410 --> 03:03.478
+Common mistakes. One: only one example in the test. It is easy to learn by heart.
+
+03:03.678 --> 03:06.322
+Two: the agent may change its own test.
+
+03:06.522 --> 03:09.861
+Three: you look only at green. Look at the work, too.
+
+03:10.461 --> 03:15.892
+Your turn. An agent makes all tests green, by deleting two of them. What is this?
+
+03:16.092 --> 03:18.523
+Stop the video here, if you want to think.
+
+03:18.723 --> 03:23.321
+It is A. Reward hacking. The points are there, but the work is not done.
+
+03:23.921 --> 03:26.531
+Remember. Models learn to think from points.
+
+03:26.731 --> 03:29.473
+They get good at things that a computer can check.
+
+03:29.673 --> 03:31.789
+And a hole in the test will be found.

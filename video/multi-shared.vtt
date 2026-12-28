@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00.800 --> 00:05.685
+The new menu says: tea, and again tea, and cake for 0 dollars. Who wrote this?
+
+00:05.885 --> 00:08.544
+Two of us. At the same time. We were very fast.
+
+00:08.744 --> 00:13.663
+Two agents, one file. And the second one destroys the work of the first.
+
+00:13.863 --> 00:17.491
+Today: how agents share things, and nothing gets lost.
+
+00:18.091 --> 00:22.964
+Look closely at one small number. The stock list says: 300 cups.
+
+00:23.164 --> 00:26.654
+Both agents read it: 300, and 300.
+
+00:26.854 --> 00:31.283
+Now agent A: it has bought 100 more. So it writes 400.
+
+00:31.483 --> 00:37.206
+B has bought 50. But it still thinks of 300. So it writes 350.
+
+00:37.406 --> 00:43.001
+Right would be 450. 100 cups are gone, and nobody sees an error.
+
+00:43.601 --> 00:48.456
+Rule one: one writer for each thing. All may read. Only one may write.
+
+00:48.656 --> 00:55.397
+Both only send a note: plus 100, plus 50. The stock agent writes: 450.
+
+00:55.597 --> 00:59.589
+B waits for a moment. That is the price, and it is a small one.
+
+01:00.189 --> 01:05.056
+Rule two, for code: each agent gets its own copy of the project.
+
+01:05.256 --> 01:10.921
+The program git can do this. It is called a worktree: one project, several folders.
+
+01:11.121 --> 01:17.345
+At the end, the copies are joined. Two changes in the same line? Then git stops, and shows it.
+
+01:17.545 --> 01:22.316
+Now one of you decides. And then all tests run again, with the joined code.
+
+01:22.916 --> 01:29.214
+Rule three, for a list of tasks. Both agents look for free work. Both see: order cakes.
+
+01:29.414 --> 01:35.449
+Both think: this is mine! And on Saturday, Meera has 600 cakes for 300 guests.
+
+01:35.649 --> 01:42.279
+So looking and taking must be one single step. This is called atomic. It cannot be cut in two.
+
+01:42.479 --> 01:46.416
+Now only one can win. The other one hears: already taken.
+
+01:47.016 --> 01:50.692
+And if the winner crashes? Then the task is taken, for ever.
+
+01:50.892 --> 01:56.876
+So write down the time, too. After 10 minutes with no sign of life, the task is free again.
+
+01:57.076 --> 02:04.146
+Maybe the first agent was only slow. So before it saves its result, it asks: is this task still mine?
+
+02:04.747 --> 02:11.231
+Rule four: decisions have one home. For example: all prices in dollars, and tea before cake.
+
+02:11.432 --> 02:17.244
+It is one file. Each agent reads it before the work, and each new decision goes in there.
+
+02:17.444 --> 02:21.404
+Not in a message to one agent. Then the others do not know it.
+
+02:22.004 --> 02:27.513
+Here is rule three, with a small database. Take a free task, and write my name on it.
+
+02:27.713 --> 02:31.164
+It is one command. So nobody can come in between.
+
+02:31.364 --> 02:36.182
+Is there a result? Then the task is mine. If not, there is no free work.
+
+02:36.782 --> 02:41.800
+Common mistakes. One: they share a folder, and we hope that all goes well.
+
+02:42.000 --> 02:47.847
+Two: first look, then take, in two steps. It works in the test, and fails on Saturday.
+
+02:48.047 --> 02:51.916
+Three: each part was tested, but never the joined result.
+
+02:52.516 --> 02:57.214
+Your turn. Two agents change the same program. What is the best way?
+
+02:57.414 --> 02:59.845
+Stop the video here, if you want to think.
+
+03:00.045 --> 03:04.592
+It is B. Each one gets its own copy, and you join them at the end.
+
+03:05.192 --> 03:07.433
+Remember. One thing, one writer.
+
+03:07.633 --> 03:09.729
+Looking and taking is one step.
+
+03:09.929 --> 03:12.779
+Decisions have one home, and all can read it.

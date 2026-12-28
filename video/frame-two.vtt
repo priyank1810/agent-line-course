@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00.800 --> 00:04.757
+On Thursday, I said yes to this refund. Where is the money?
+
+00:04.957 --> 00:07.903
+Which refund? On Wednesday, somebody switched me off.
+
+00:08.103 --> 00:13.278
+The program waited in memory. Then the computer started again, and all was gone.
+
+00:13.478 --> 00:17.896
+Today: the same agent, two ways. In plain code, and as a graph.
+
+00:18.496 --> 00:23.778
+Way one: plain code. Ask the model. Does it want a tool? Run it, and ask again.
+
+00:23.978 --> 00:29.336
+That is a loop with a few lines. You see each message, and you can stop at any point.
+
+00:29.536 --> 00:33.169
+If the whole job takes 20 seconds, this is perfect.
+
+00:33.369 --> 00:38.250
+And if something is wrong, you look at one page of code. Not at five layers.
+
+00:38.850 --> 00:42.980
+But now, Meera must approve. And she is away until Thursday.
+
+00:43.180 --> 00:49.242
+The program waits. On Wednesday there is an update, and it starts again. Its memory is empty.
+
+00:49.442 --> 00:55.403
+So the state must go to the disk. Which case is it, what is in the draft, and which step is next?
+
+00:56.003 --> 01:01.006
+Way two: a graph. You do not write a loop. You draw the steps: draft, approve, send.
+
+01:01.206 --> 01:05.495
+Each box is a function of yours. Each arrow says what comes next.
+
+01:05.695 --> 01:11.416
+And one arrow is a question. Did she say yes? Then send. If not, back to the draft.
+
+01:12.016 --> 01:17.924
+Now the important part. After each step, the state is saved. This is called a checkpoint.
+
+01:18.124 --> 01:24.067
+Monday: the draft is ready, and saved. Then the program may end. It does not need to wait.
+
+01:24.267 --> 01:30.164
+Thursday: Meera says yes. The program looks for the number of this case, and reads the checkpoint.
+
+01:30.364 --> 01:36.174
+It goes on at approve. The draft is not written again. So you also do not pay for it again.
+
+01:36.774 --> 01:42.809
+One trap. In LangGraph, for example, the step that waited runs again from its first line.
+
+01:43.009 --> 01:47.521
+So do not pay before the question, in the same step. Or you pay twice.
+
+01:48.121 --> 01:52.166
+Which way is better? A short loop, and nobody waits: plain code.
+
+01:52.366 --> 01:56.588
+Long waiting, and paths that must be the same each time: a graph.
+
+01:56.788 --> 02:02.614
+Plain code can also save its state in a file. But then you slowly build your own framework.
+
+02:03.214 --> 02:06.929
+This is the shape of LangGraph code. First the boxes.
+
+02:07.129 --> 02:09.793
+Then the arrows. And the one with a question.
+
+02:09.993 --> 02:15.030
+And at the end, the place for the checkpoints. That is the line that survives the night.
+
+02:15.630 --> 02:21.759
+What happens inside? Here is a tiny version. Is there a file for this case? Then go on from there.
+
+02:21.959 --> 02:26.733
+Run one step, and save the state. After each step, not only at the end.
+
+02:26.933 --> 02:31.560
+Must it wait for a person? Then leave the program. The file remembers.
+
+02:32.160 --> 02:36.020
+Common mistakes. One: the state is only in memory.
+
+02:36.220 --> 02:40.122
+Two: a graph with 30 boxes, for a job with one loop.
+
+02:40.322 --> 02:43.782
+Three: a payment before the question, in the same step.
+
+02:44.382 --> 02:48.681
+Your turn. A job waits three days for a yes. What do you need?
+
+02:48.881 --> 02:51.312
+Stop the video here, if you want to think.
+
+02:51.512 --> 02:55.364
+It is C. State that is saved, and survives a new start.
+
+02:55.964 --> 02:58.464
+Remember. For a short loop, plain code.
+
+02:58.664 --> 03:01.280
+For long waiting and fixed paths, a graph.
+
+03:01.480 --> 03:03.622
+And save the state after each step.

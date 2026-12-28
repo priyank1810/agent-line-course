@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00.800 --> 00:04.898
+I wrote everything into the prompt. One long page, without a break.
+
+00:05.098 --> 00:10.183
+I read it. The question was in line 31, between the opening times and the cake.
+
+00:10.383 --> 00:15.395
+All the right words, in a bad order. That is hard to read, also for a model.
+
+00:15.595 --> 00:18.434
+Today: a structure that works, in eight parts.
+
+00:19.034 --> 00:25.172
+Our example: a customer is angry, because a cup came broken. The agent writes the answer.
+
+00:25.772 --> 00:32.019
+Part one: who and why. You answer for a small tea shop. The reader is angry and has little time.
+
+00:32.219 --> 00:38.736
+Part two: the task, and what good looks like. Say sorry, say what happens now, in four sentences.
+
+00:38.936 --> 00:45.419
+Part three: the rules, each with its reason. No excuses, because they make people more angry.
+
+00:45.619 --> 00:50.843
+Part four: what to do when it is not sure. No photo of the cup? Then ask for one.
+
+00:51.443 --> 00:55.858
+Part five: the documents. Here, the refund rules of the shop.
+
+00:56.058 --> 00:59.319
+Part six: one or two examples of good answers.
+
+00:59.519 --> 01:04.454
+Part seven: the form of the output. Only the text of the email, no heading.
+
+01:04.654 --> 01:08.856
+And part eight, at the end: the message of the customer, and the question.
+
+01:09.456 --> 01:14.278
+Why is the question at the end? The model writes the answer directly after it.
+
+01:14.478 --> 01:20.331
+With long documents, this really helps. In tests, answers got up to 30 percent better.
+
+01:20.531 --> 01:25.901
+And there is a second reason: the price. The first seven parts are always the same.
+
+01:26.501 --> 01:33.551
+They have 6000 tokens. The message has only 100. And you get 1000 messages a day.
+
+01:33.751 --> 01:38.246
+Without a cache, that is 18 dollars a day, only for the fixed part.
+
+01:38.446 --> 01:45.341
+With a cache, reading again costs a tenth. So about 2 dollars. But only if the fixed part comes first.
+
+01:45.941 --> 01:51.269
+Now, how does the model see where a part begins? You mark it. For example with tags.
+
+01:51.469 --> 01:57.172
+This one opens the refund rules, and this one closes them. The names are your choice.
+
+01:57.372 --> 02:02.303
+It also helps you. In one look, you see what is a rule, and what is only data.
+
+02:02.903 --> 02:08.197
+Do you always need all eight? No. For, translate this sentence, one line is enough.
+
+02:08.397 --> 02:12.756
+A part that says nothing only costs money. Take what the task needs.
+
+02:12.956 --> 02:17.793
+Not sure? Give your prompt to a friend. Could they do the job without a question?
+
+02:18.393 --> 02:22.275
+In code, keep the parts separate, and put the order in one list.
+
+02:22.475 --> 02:26.603
+Is a part missing? Then stop, before you send a prompt with a hole.
+
+02:26.803 --> 02:29.686
+Then put a tag around each part, and join them.
+
+02:29.886 --> 02:34.204
+The question is the last one in the list. So it is always at the end.
+
+02:34.804 --> 02:40.723
+Common mistakes. One: the question stands in the middle, and 20 pages come after it.
+
+02:40.923 --> 02:46.557
+Two: rules and documents are mixed. Then a sentence from a document looks like a rule.
+
+02:46.757 --> 02:51.688
+Three: the output form is not described. Then it is different every time.
+
+02:52.288 --> 02:57.983
+Your turn. You have a contract of 40 pages, and one question. Where do you put the question?
+
+02:58.183 --> 03:00.613
+Stop the video here, if you want to think.
+
+03:00.813 --> 03:03.705
+It is A. At the end, after the contract.
+
+03:04.305 --> 03:07.838
+Remember. Who, task, rules, and what to do when not sure.
+
+03:08.038 --> 03:11.855
+Then documents, examples, form, and the question last.
+
+03:12.055 --> 03:13.599
+And mark each part.

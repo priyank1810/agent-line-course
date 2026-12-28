@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00.800 --> 00:06.082
+The tests went well. Tomorrow, the agent will serve real customers, every day.
+
+00:06.282 --> 00:07.767
+What could go wrong?
+
+00:07.967 --> 00:11.012
+Let us talk about money, watching, and mistakes.
+
+00:11.612 --> 00:15.786
+First, money. You pay for every word the AI reads and writes.
+
+00:15.986 --> 00:20.063
+And remember, it reads the whole conversation again at every step.
+
+00:20.263 --> 00:25.587
+Step one, one page. Step two, two pages. Step three, three pages.
+
+00:25.787 --> 00:29.956
+After ten steps, that is not ten pages. It is fifty five.
+
+00:30.156 --> 00:33.325
+So long conversations get expensive quickly.
+
+00:33.925 --> 00:37.972
+How do you save money? The first pages are the same every time.
+
+00:38.172 --> 00:43.877
+Many AI services remember them, and charge much less. This is called caching.
+
+00:44.077 --> 00:47.568
+So put the fixed things first, and add new things at the end.
+
+00:47.768 --> 00:51.117
+And keep the conversation short, as we learned before.
+
+00:51.717 --> 00:55.299
+But the cheapest answer is not always the cheapest job.
+
+00:55.499 --> 01:00.980
+If a cheap agent fails, someone must do it again. Count the cost of finished jobs.
+
+01:01.580 --> 01:05.187
+Second, watching. Imagine a camera over the counter.
+
+01:05.387 --> 01:09.822
+Write down each step. What it thought, which tool it used, what came back.
+
+01:10.022 --> 01:14.594
+How long it took, and how much it cost. This record is called a trace.
+
+01:14.794 --> 01:18.267
+So when something goes wrong, you can look back and see where.
+
+01:18.867 --> 01:23.679
+Third, mistakes. The agent pays the milk seller, but the internet stops.
+
+01:23.879 --> 01:26.156
+Did my payment work? I will try again.
+
+01:26.356 --> 01:28.481
+Thank you! You paid me twice.
+
+01:28.681 --> 01:32.125
+The fix is simple. Give each payment its own number.
+
+01:32.325 --> 01:36.494
+I already have payment number seven. I will not take it again.
+
+01:36.694 --> 01:38.477
+Now trying again is safe.
+
+01:39.077 --> 01:43.446
+Add a few more safety nets. A limit on steps. A limit on money.
+
+01:43.646 --> 01:47.225
+Save the progress, so that it can continue after a crash.
+
+01:47.425 --> 01:50.145
+Start with a few customers, not all of them.
+
+01:50.345 --> 01:52.138
+And always have an off switch.
+
+01:52.738 --> 01:56.784
+Remember. Long conversations cost more, so keep them short.
+
+01:56.984 --> 02:00.082
+Record every step, so that you can see what happened.
+
+02:00.282 --> 02:03.162
+And make mistakes small, and safe to repeat.

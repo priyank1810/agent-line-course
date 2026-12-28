@@ -1,0 +1,121 @@
+WEBVTT
+
+00:00.800 --> 00:03.646
+Can I still return the kettle from my last order?
+
+00:03.846 --> 00:06.183
+You can return things within 30 days.
+
+00:06.383 --> 00:08.793
+But is mine still within 30 days?
+
+00:08.993 --> 00:15.217
+One search is not enough here. Today: agentic RAG, where the agent decides the steps.
+
+00:15.817 --> 00:19.612
+Normal RAG is a fixed line. Search once, then answer.
+
+00:19.812 --> 00:25.442
+Agentic RAG is a loop. Think, use a tool, look at the result, and decide again.
+
+00:25.642 --> 00:29.286
+The agent chooses what to search, where, and when to stop.
+
+00:29.886 --> 00:35.207
+Give it a few clear tools. Search the pages. Read a whole page. Look up an order.
+
+00:35.407 --> 00:40.744
+The words that describe a tool matter a lot. That is all the agent knows about it.
+
+00:41.344 --> 00:46.460
+Now watch it work on Meera's question. Step one: it looks up the last order.
+
+00:46.660 --> 00:51.556
+The kettle came on the 1st of October. Today is the 25th of November.
+
+00:51.756 --> 00:54.940
+Step two: it counts. That is 55 days.
+
+00:55.140 --> 01:00.770
+Step three: it searches the return rules. 30 days. So a return is not possible.
+
+01:00.970 --> 01:05.763
+A simple system would stop here. But the agent asks: is there another way?
+
+01:05.963 --> 01:11.168
+Step four: it searches for the warranty. Broken kettles are repaired for two years.
+
+01:11.368 --> 01:15.412
+The 30 days are over. But if it is broken, we repair it for free.
+
+01:16.012 --> 01:21.785
+What if a search brings bad pages? Then grade them first. This is called corrective RAG.
+
+01:21.985 --> 01:27.522
+Good pages stay. If all are bad, it changes the question, or looks in another place.
+
+01:27.722 --> 01:32.787
+Self RAG adds one more look, at the end. Is my answer really in the pages?
+
+01:33.387 --> 01:38.469
+The biggest danger is a loop that never ends. Search, search, and search again.
+
+01:38.669 --> 01:43.230
+So set limits. At most 6 steps. And a limit for time and money.
+
+01:43.430 --> 01:48.136
+And tell it what enough means: stop when each part of the question has a source.
+
+01:48.336 --> 01:51.786
+At the limit, it says what it found, and what is still missing.
+
+01:52.386 --> 01:56.987
+What does this freedom cost? One normal question: one call to the model.
+
+01:57.187 --> 02:02.035
+Our kettle question: five calls. And the text gets longer with each step.
+
+02:02.235 --> 02:06.851
+So let easy questions take the short way, and only difficult ones the loop.
+
+02:07.451 --> 02:10.241
+The loop in code. The limit comes first.
+
+02:10.441 --> 02:15.000
+In each step, the model sees everything so far, and picks what to do.
+
+02:15.200 --> 02:18.073
+No tool wanted? Then this is the answer.
+
+02:18.273 --> 02:21.618
+Otherwise run the tool, and add the result to the notes.
+
+02:21.818 --> 02:25.074
+And after the last step, give an honest half answer.
+
+02:25.674 --> 02:31.442
+Common mistakes. One: an agent for simple questions. Slower, and not better.
+
+02:31.642 --> 02:35.326
+Two: tools that sound the same. Then it takes the wrong one.
+
+02:35.526 --> 02:41.116
+Three: letting it act without asking. Searching is fine. A refund needs a person.
+
+02:41.716 --> 02:45.267
+Your turn. Which question really needs agentic RAG?
+
+02:45.467 --> 02:47.898
+Stop the video here, if you want to think.
+
+02:48.098 --> 02:53.073
+It is B. It needs several searches, and each one depends on the one before.
+
+02:53.673 --> 02:57.917
+Remember. The agent plans, searches, checks, and searches again.
+
+02:58.117 --> 03:01.111
+Always with a limit for steps, time and money.
+
+03:01.311 --> 03:03.569
+And only for questions that need it.

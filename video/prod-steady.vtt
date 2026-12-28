@@ -1,0 +1,121 @@
+WEBVTT
+
+00:00.800 --> 00:04.956
+The parcel service was down for an hour. So why was everything down?
+
+00:05.156 --> 00:08.508
+I kept asking. Hello? Hello? Hello? It was very quiet.
+
+00:08.708 --> 00:12.549
+One small tool was broken, and the whole shop waited for it.
+
+00:12.749 --> 00:16.100
+Today: how an agent stays useful when something breaks.
+
+00:16.700 --> 00:22.349
+What happened? 100 customers ask about their parcels. The tool does not answer.
+
+00:22.549 --> 00:30.380
+Each time, the agent waits for 30 seconds. 100 times 30 seconds is 50 minutes of waiting, for nothing.
+
+00:30.580 --> 00:36.182
+And all these waiting runs block the workers. So even simple questions stand in the line.
+
+00:36.782 --> 00:41.746
+The repair is an old idea from electricity. It is called a circuit breaker.
+
+00:41.946 --> 00:48.777
+After 3 failures in a row, stop calling this tool. For one minute, the answer comes at once: it is down.
+
+00:48.977 --> 00:55.623
+After this minute, one call may try again. It works? Then everything is normal. If not, one more minute.
+
+00:55.823 --> 01:02.599
+So we wait 3 times 30 seconds at the start. Together, a minute and a half. And not 50 minutes.
+
+01:03.199 --> 01:10.203
+And now the important part for agents: tell the model. The parcel service is down until 10:15.
+
+01:10.403 --> 01:15.190
+Then it can say: I cannot see your parcel now, but I can write to you later.
+
+01:15.390 --> 01:20.092
+Without this sentence, it may try other tools, or even invent an answer.
+
+01:20.692 --> 01:24.938
+Next: limits. One is not enough. You need them on every level.
+
+01:25.138 --> 01:29.697
+One step: 30 seconds. One run: 40 rounds, or 1 dollar.
+
+01:29.897 --> 01:34.899
+One user: 50 runs a day. And the whole shop: 100 dollars a day.
+
+01:35.099 --> 01:41.072
+Each limit catches something else. The small ones catch a circle. The big ones catch an attack.
+
+01:41.672 --> 01:46.465
+And if the model itself is down? Then a smaller service is better than none.
+
+01:46.665 --> 01:51.931
+First, a second model. But your prompts must be tested with it, before the bad day.
+
+01:52.131 --> 01:57.166
+Then normal search in your help pages. Then a simple form: we call you back.
+
+01:57.366 --> 02:02.106
+Each step is less comfortable. But the customer never sees an empty page.
+
+02:02.706 --> 02:08.210
+How good is good enough? You need a goal with numbers. The server is online: this says nothing.
+
+02:08.410 --> 02:14.634
+Better: 95 percent of refund questions are solved, or with a person, within 2 minutes.
+
+02:14.834 --> 02:21.510
+This also gives you a budget for mistakes. 1000 questions a week, so 50 may miss the goal.
+
+02:21.710 --> 02:27.643
+It is Thursday, and 48 have missed it. So: no new version this week. First, repair.
+
+02:27.843 --> 02:31.022
+Only 10? Then you have space to try something new.
+
+02:31.622 --> 02:35.620
+The breaker in code. Is there a pause now? Then answer at once.
+
+02:35.820 --> 02:40.385
+Otherwise, call the tool. It works? Then the counter goes back to zero.
+
+02:40.585 --> 02:45.139
+It fails? Count. With 3 in a row, make a pause of 60 seconds.
+
+02:45.339 --> 02:48.791
+And every answer is a sentence that the model can use.
+
+02:49.391 --> 02:55.545
+Common mistakes. One: a breaker that nobody sees. It must also ring at your side.
+
+02:55.745 --> 02:59.432
+Two: a second model that was never tested with your prompts.
+
+02:59.632 --> 03:05.232
+Three: only watching if the server is online. An agent can be online, and wrong.
+
+03:05.832 --> 03:10.460
+Your turn. A tool fails for the tenth time in one minute. What is best?
+
+03:10.660 --> 03:13.091
+Stop the video here, if you want to think.
+
+03:13.291 --> 03:18.006
+It is A. Make a pause, and tell the model. Then it can help in another way.
+
+03:18.606 --> 03:22.788
+Remember. After some failures, stop calling, and tell the model.
+
+03:22.988 --> 03:26.331
+Limits on every level: step, run, user, day.
+
+03:26.531 --> 03:29.722
+And a goal with numbers, from the view of the customer.

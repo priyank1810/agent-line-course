@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00.800 --> 00:05.260
+All tests were green. And now 1000 customers got the wrong price!
+
+00:05.460 --> 00:08.505
+In my tests, nobody asked for the price in rupees.
+
+00:08.705 --> 00:12.299
+Tests show what you have thought of. Real life shows the rest.
+
+00:12.499 --> 00:16.725
+Today: the way from the test to real customers, step by step.
+
+00:17.325 --> 00:21.505
+Think of stairs. On each step, a few more people see the new version.
+
+00:21.705 --> 00:26.257
+Step one: a small, fast test, after every change. A few minutes.
+
+00:26.457 --> 00:31.461
+Step two: the full test, before a release. Every task, several times.
+
+00:31.661 --> 00:36.236
+Step three: the shadow. Step four: the canary. And then: everybody.
+
+00:36.836 --> 00:42.905
+What is a shadow? The new version gets the real questions, too. But nobody sees its answers.
+
+00:43.105 --> 00:46.807
+The customer still gets the old answer. And you compare both.
+
+00:47.007 --> 00:51.978
+But careful: the shadow must not really do anything. Or you send two parcels.
+
+00:52.578 --> 00:57.687
+Then the canary. Miners took this small bird with them. It showed danger early.
+
+00:57.887 --> 01:03.120
+Here, 5 percent of your customers get the new version. 50 of 1000.
+
+01:03.320 --> 01:08.409
+Is one answer of ten wrong? Then 5 people have a problem, not 100.
+
+01:08.609 --> 01:13.275
+And there is a button: back to the old version. Try the button before you need it.
+
+01:13.875 --> 01:18.394
+When is a version good enough? Write the rule down before you see the result.
+
+01:18.594 --> 01:24.289
+No safety task may fail. Of the old tasks, 97 percent must still work.
+
+01:24.489 --> 01:27.840
+And a solved task may cost at most 10 percent more.
+
+01:28.040 --> 01:32.889
+If you make the rule after the result, you will always find a reason to say yes.
+
+01:33.489 --> 01:37.256
+Now it is live. Are you finished? No. You keep watching.
+
+01:37.456 --> 01:42.283
+A judge reads a small part of the talks. 2 of 100, for example.
+
+01:42.483 --> 01:47.705
+And look at the signs. The same question again. Give me a person. A thumb down.
+
+01:47.905 --> 01:52.341
+A customer who asks the same thing three times did not get an answer.
+
+01:52.941 --> 01:57.582
+And now the most important part. Each new mistake becomes a new task.
+
+01:57.782 --> 02:02.567
+The price in rupees? Into the test. It will never surprise you again.
+
+02:02.767 --> 02:06.859
+So your test grows with your shop. This is worth more than any tool.
+
+02:07.459 --> 02:14.862
+And even if you change nothing, something changes. New products. New customers. A new model behind the same name.
+
+02:15.062 --> 02:17.406
+So run the full test every week, too.
+
+02:18.006 --> 02:22.889
+The release rule in code. It gets the numbers of the new and the old version.
+
+02:23.089 --> 02:26.189
+Safety first. One fail is enough for a no.
+
+02:26.389 --> 02:28.811
+Then the old tasks. Then the price.
+
+02:29.011 --> 02:32.543
+Only then: yes, to 5 percent of the customers.
+
+02:33.143 --> 02:37.347
+Common mistakes. One: from the test directly to everybody.
+
+02:37.547 --> 02:40.082
+Two: a shadow that really sends letters.
+
+02:40.282 --> 02:44.174
+Three: the mistake is repaired, but no new task is written.
+
+02:44.774 --> 02:49.551
+Your turn. A customer finds a new mistake. You repair it. What comes next?
+
+02:49.751 --> 02:52.182
+Stop the video here, if you want to think.
+
+02:52.382 --> 02:55.999
+It is C. Make a task from it. So it never comes back.
+
+02:56.599 --> 02:59.321
+Remember. Go up the stairs, step by step.
+
+02:59.521 --> 03:01.568
+Write the rule before the result.
+
+03:01.768 --> 03:04.231
+And turn each mistake into a task.

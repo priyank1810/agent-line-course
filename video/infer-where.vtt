@@ -1,0 +1,121 @@
+WEBVTT
+
+00:00.800 --> 00:04.239
+Why do we pay for each word? We could buy our own machine!
+
+00:04.439 --> 00:08.735
+Good idea. It costs three dollars an hour. Also at night, when I sleep.
+
+00:08.935 --> 00:14.702
+Rent or buy? The answer is a small calculation, and one question: how busy are you?
+
+00:14.902 --> 00:18.213
+Today: where to run your model, and what it really costs.
+
+00:18.813 --> 00:24.935
+There are four places. One: the web service of a provider. The best models, no servers.
+
+00:25.135 --> 00:30.059
+Two: a big cloud. One contract, one bill, and you can choose the country.
+
+00:30.259 --> 00:34.889
+Three: your own graphics chips, with a model server. You decide everything.
+
+00:35.089 --> 00:40.302
+Four: your own computer. Private, works without the internet, but smaller models.
+
+00:40.902 --> 00:45.259
+Let us calculate number three. One machine: 3 dollars an hour.
+
+00:45.459 --> 00:52.226
+If it is full of work, it makes 1000 tokens a second. That is 3.6 million in one hour.
+
+00:52.426 --> 00:58.443
+3 dollars divided by 3.6: that is 83 cents for a million tokens.
+
+00:58.643 --> 01:02.877
+The provider wants 2 dollars for a million. So our machine is cheaper!
+
+01:03.477 --> 01:09.919
+But wait. At night, nobody is there. On Sunday, too. On average, it is busy for 10 percent.
+
+01:10.119 --> 01:15.993
+The machine costs the same. But it makes only 360 thousand tokens in an hour.
+
+01:16.193 --> 01:22.627
+Now a million tokens cost 8 dollars and 33 cents. Four times more than the provider!
+
+01:23.227 --> 01:30.028
+So where is the line? 3 dollars divided by 2 is 1.5 million tokens in an hour.
+
+01:30.228 --> 01:34.472
+That is 42 percent of the full load. Day and night, every day.
+
+01:34.672 --> 01:38.504
+Below that, the provider is cheaper. Above that, your own machine.
+
+01:39.104 --> 01:44.222
+And one price is missing: people. Who gets up at night, when the machine is down?
+
+01:44.422 --> 01:50.185
+Updates, security, a second machine for bad days. This is often the biggest price.
+
+01:50.785 --> 01:54.502
+So money alone is rarely the reason. There are better ones.
+
+01:54.702 --> 01:58.775
+Your data must not leave the house. Or you have trained your own model.
+
+01:58.975 --> 02:03.445
+Or you have steady work, every hour, like reading a million old letters.
+
+02:04.045 --> 02:09.074
+By the way: work that can wait is cheaper. Many providers have a batch service.
+
+02:09.274 --> 02:14.957
+You send a thousand tasks, and get them back some hours later. Often for half the price.
+
+02:15.557 --> 02:20.506
+You can also mix. Easy work goes to a small model, on your own computer.
+
+02:20.706 --> 02:23.758
+Hard work goes to the big model of a provider.
+
+02:23.958 --> 02:28.306
+Keep one small layer in your code, so that you can change the place later.
+
+02:28.906 --> 02:33.444
+The calculation in code. How many million tokens does it really make?
+
+02:33.644 --> 02:36.472
+The price of one hour, divided by that.
+
+02:36.672 --> 02:39.985
+And the line: from which load is your own machine cheaper?
+
+02:40.585 --> 02:45.754
+Common mistakes. One: calculating with full load. Nobody has full load.
+
+02:45.954 --> 02:50.239
+Two: buying machines before you have users. Start with a provider.
+
+02:50.439 --> 02:55.794
+Three: comparing prices of different models. Compare the price of a solved task.
+
+02:56.394 --> 03:01.460
+Your turn. Your machine is busy for only 10 percent of the time. What is true?
+
+03:01.660 --> 03:04.091
+Stop the video here, if you want to think.
+
+03:04.291 --> 03:08.449
+It is B. Each token costs ten times more than at full load.
+
+03:09.049 --> 03:12.785
+Remember. An empty machine costs the same as a full one.
+
+03:12.985 --> 03:14.482
+Count the people, too.
+
+03:14.682 --> 03:17.664
+Start with a provider, measure, and then decide.

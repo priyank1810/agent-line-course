@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00.800 --> 00:05.007
+One answer costs 67 cents? The tea costs 3 dollars!
+
+00:05.207 --> 00:08.809
+I am a very careful reader. I read everything ten times.
+
+00:09.009 --> 00:14.629
+Nobody knows where the 67 cents went. So let us write the bill, line by line.
+
+00:14.829 --> 00:18.586
+Today: what one run costs, and which line you repair first.
+
+00:19.186 --> 00:24.410
+You pay for tokens, the small pieces of text. And there are four different prices.
+
+00:24.610 --> 00:30.517
+Fresh text that goes in. Text that is written into the cache. Text that is read from the cache.
+
+00:30.717 --> 00:35.935
+And text that comes out. That is the most expensive one. Thinking counts here, too.
+
+00:36.135 --> 00:40.191
+Then come the tools: a paid search, or time in a closed room.
+
+00:40.791 --> 00:47.580
+Here is a real run. 10 calls. The first one reads 10 thousand tokens: rules and tools.
+
+00:47.780 --> 00:52.724
+Each call adds 2 thousand, and the agent always reads the whole pile again.
+
+00:52.924 --> 01:00.572
+10, 12, 14, and so on, up to 28. Together, that makes 190 thousand tokens.
+
+01:01.172 --> 01:07.811
+The bill without a cache. 190 thousand in, 3 dollars for a million: 57 cents.
+
+01:08.011 --> 01:16.727
+5 thousand out, 15 dollars for a million: 7.5 cents. Two searches: 2 cents. Together, 67.
+
+01:16.927 --> 01:22.167
+So 86 percent of the bill is reading. And most of it is the same text again.
+
+01:22.767 --> 01:27.970
+Now with a cache. Only 28 thousand tokens are new. They are written once.
+
+01:28.170 --> 01:33.307
+The other 162 thousand come from the cache, for a tenth of the price.
+
+01:33.507 --> 01:39.340
+Reading now costs 15 cents, not 57. And the whole run costs 25.
+
+01:39.540 --> 01:45.810
+The quality is the same. So this is always your first repair. Inference, part 4, shows how.
+
+01:46.410 --> 01:52.354
+What comes next? Shorter tool results. Each token there is read again in every later call.
+
+01:52.554 --> 01:58.285
+1000 tokens less in call 1 are 9000 tokens less until the end.
+
+01:58.485 --> 02:04.155
+Then fewer steps, with better tools. And less thinking for easy work. But test the quality.
+
+02:04.355 --> 02:09.245
+And work that can wait? Many providers have a batch price. It is often half.
+
+02:09.845 --> 02:13.381
+But a cheap run is not the goal. Count the good results.
+
+02:13.581 --> 02:20.832
+100 runs cost 25 dollars. 80 of them are good. So one good result costs 31 cents.
+
+02:21.032 --> 02:26.544
+A cheaper version costs only 15 cents for one run. But only 40 are good.
+
+02:26.744 --> 02:32.244
+That makes 38 cents for one good result. The cheap version is the expensive one.
+
+02:32.844 --> 02:36.243
+In code. The four prices, for a million tokens.
+
+02:36.443 --> 02:41.709
+Every answer of the model tells you how many tokens it used. Multiply, and add.
+
+02:41.909 --> 02:45.893
+Our run with the cache. With the two searches, 25 cents.
+
+02:46.093 --> 02:50.457
+And then the number that counts: all costs, divided by the good results.
+
+02:51.057 --> 02:55.614
+Common mistakes. One: looking at the bill only at the end of the month.
+
+02:55.814 --> 03:00.852
+Two: no budget for one run. One circle in the night, and the money is gone.
+
+03:01.052 --> 03:05.229
+Three: saving on the model first, when the cache does not even work.
+
+03:05.829 --> 03:11.198
+Your turn. An agent makes 40 calls. The bill is too high. Where do you look first?
+
+03:11.398 --> 03:13.828
+Stop the video here, if you want to think.
+
+03:14.028 --> 03:19.011
+It is A. In long runs, most money goes into reading the same text again.
+
+03:19.611 --> 03:22.034
+Remember. Write the bill line by line.
+
+03:22.235 --> 03:25.610
+First the cache, then short results, then fewer steps.
+
+03:25.810 --> 03:28.121
+And count the cost of one good result.

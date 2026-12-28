@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00.800 --> 00:05.231
+40 seconds for one answer! My customer is already at the bus stop.
+
+00:05.431 --> 00:08.076
+I worked all the time! I think. Or did I wait?
+
+00:08.276 --> 00:13.015
+Nobody knows where the 40 seconds went. So let us look, step by step.
+
+00:13.215 --> 00:16.353
+Today: a slow agent, and how to make it fast.
+
+00:16.953 --> 00:21.316
+First rule: measure, before you change something. Here is one run.
+
+00:21.516 --> 00:26.905
+2 seconds in the waiting line. 4 seconds of reading. 12 seconds of writing.
+
+00:27.105 --> 00:32.069
+And 22 seconds of tools! More than half. The model was not the problem.
+
+00:32.669 --> 00:39.185
+So first, the tools. The agent looks at three websites, one after the other. 6 seconds each.
+
+00:39.385 --> 00:42.967
+But they do not need each other. So start all three together.
+
+00:43.167 --> 00:48.000
+18 seconds become 6. We save 12. Now we are at 28.
+
+00:48.600 --> 00:54.627
+Next, the writing. The agent explains everything in long sentences. Nobody reads it.
+
+00:54.827 --> 01:00.168
+Half as many words, half the time. 12 become 6. Now we are at 22.
+
+01:00.368 --> 01:04.896
+And easy steps need less thinking. Many models let you choose how much.
+
+01:05.496 --> 01:10.202
+Then the reading. The cache from part 4 helps. 4 seconds become 2.
+
+01:10.402 --> 01:15.082
+Now we are at 20. Half of the old time, and the model is still the same.
+
+01:15.682 --> 01:20.150
+What else? Easy steps can go to a smaller model. But check the result.
+
+01:20.350 --> 01:25.205
+Is it wrong too often? Then the big model must do it again, and you lose time.
+
+01:25.805 --> 01:28.810
+And there is a second kind of fast: how it feels.
+
+01:29.010 --> 01:32.325
+20 seconds with an empty screen feel very long.
+
+01:32.525 --> 01:37.373
+Show the words when they come. And say what you are doing: I look at the prices.
+
+01:37.573 --> 01:40.727
+The same 20 seconds, but nobody runs away.
+
+01:41.327 --> 01:45.540
+Some things do not help. A bigger machine, when the tools are slow.
+
+01:45.740 --> 01:48.830
+Or two agents, when one agent only waits.
+
+01:49.030 --> 01:52.757
+Always repair the longest bar first. Then measure again.
+
+01:53.357 --> 01:57.625
+Why the longest one? Take the waiting line: 2 of 40 seconds.
+
+01:57.825 --> 02:01.600
+Even if it is gone completely, you save only 5 percent.
+
+02:01.800 --> 02:05.307
+The tools were 55 percent. There, you can win.
+
+02:05.907 --> 02:10.243
+Here are the three websites in code. The slow way: one, then the next.
+
+02:10.443 --> 02:14.380
+The fast way: gather starts them all, and waits for the last one.
+
+02:14.580 --> 02:19.020
+With a time limit. So one dead website does not stop everything.
+
+02:19.620 --> 02:24.132
+Common mistakes. One: changing the model first, without measuring.
+
+02:24.332 --> 02:29.925
+Two: starting things together that need each other. First find the customer, then the order.
+
+02:30.125 --> 02:34.057
+Three: fast, but wrong. Check the quality after each change.
+
+02:34.657 --> 02:40.820
+Your turn. 30 seconds: 25 for tools, 5 for the model. What do you do first?
+
+02:41.020 --> 02:43.450
+Stop the video here, if you want to think.
+
+02:43.650 --> 02:47.208
+It is C. The tools are the longest bar. Start there.
+
+02:47.808 --> 02:51.935
+Remember. Measure first. The tools are often the slow part.
+
+02:52.135 --> 02:55.362
+Write less, use the cache, and start things together.
+
+02:55.562 --> 02:58.416
+And show what happens. Then waiting is easier.

@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00.800 --> 00:04.791
+I asked for a warm drink. You showed me tea. But I never said tea!
+
+00:04.991 --> 00:09.046
+Tea lives very close to warm drink. In my head, they are neighbours.
+
+00:09.246 --> 00:14.061
+In its head, there is a map. Words with a similar meaning are close together.
+
+00:14.261 --> 00:17.693
+Today: embeddings. How numbers can carry a meaning.
+
+00:18.293 --> 00:23.493
+Imagine a map. Not of cities, but of words. Tea is here. Coffee is next to it.
+
+00:23.693 --> 00:27.827
+Milk is near, too. But a car is far away, next to a bus.
+
+00:28.027 --> 00:33.512
+Each word has a place. And a place is only two numbers: how far right, how far up.
+
+00:34.112 --> 00:39.770
+Two numbers are not enough for all meanings. So a real model uses hundreds or thousands.
+
+00:39.970 --> 00:43.977
+Nobody can draw this. But calculating works in the same way.
+
+00:44.177 --> 00:46.923
+This list of numbers is called an embedding.
+
+00:47.523 --> 00:52.784
+Who decides where tea lives? Nobody. At the start, all places are random.
+
+00:52.984 --> 00:58.637
+Then the model reads. I drink a cup of tea. I drink a cup of coffee. The same neighbours!
+
+00:58.837 --> 01:02.716
+So tea and coffee are pushed together, a small step each time.
+
+01:03.316 --> 01:06.919
+How do you measure near? Look at the angle between two arrows.
+
+01:07.119 --> 01:12.501
+The same direction: 1. A right angle: 0. That means: nothing in common.
+
+01:12.701 --> 01:17.935
+Tea and coffee: 0.99. Tea and car: 0.43.
+
+01:18.535 --> 01:23.012
+Let us calculate one. Tea is 4 and 1. Coffee is 5 and 2.
+
+01:23.212 --> 01:28.764
+Multiply and add: 4 times 5, plus 1 times 2. That is 22.
+
+01:28.964 --> 01:37.455
+Divide by the two lengths: 4.12 times 5.39. The result is 0.99. Very close.
+
+01:38.055 --> 01:43.408
+You can also give a place to a whole sentence. My parcel is late. Where is my order?
+
+01:43.608 --> 01:49.231
+No word is the same. But the places are close. That is how search by meaning works.
+
+01:49.431 --> 01:53.080
+You know it from RAG: find the text that is near the question.
+
+01:53.680 --> 01:58.628
+But one word can have two meanings. A bank for money. Or the bank of a river.
+
+01:58.828 --> 02:03.580
+At the start, both have the same place. Then the model looks at the other words.
+
+02:03.780 --> 02:09.200
+River pulls it here. Money pulls it there. How it does that, you see in the next part.
+
+02:09.800 --> 02:15.089
+One more thing. The dog bites the man. The man bites the dog. The same words!
+
+02:15.289 --> 02:20.519
+So the model also gets the position of each piece. First, second, third.
+
+02:21.119 --> 02:26.080
+And near does not mean true. Tea is good, and tea is not good, are very close.
+
+02:26.280 --> 02:31.051
+Both are about the same thing. So a search by meaning can miss a small not.
+
+02:31.651 --> 02:34.599
+The angle in code. Multiply and add.
+
+02:34.799 --> 02:36.551
+Divide by both lengths.
+
+02:36.751 --> 02:38.347
+And compare three words.
+
+02:38.947 --> 02:45.421
+Common mistakes. One: comparing places from two different models. Each one has its own map.
+
+02:45.621 --> 02:47.972
+Two: near is not the same as right.
+
+02:48.172 --> 02:52.123
+Three: for order numbers and names, use a normal search, too.
+
+02:52.723 --> 02:58.156
+Your turn. You change the embedding model. What must you do with the old saved texts?
+
+02:58.356 --> 03:00.786
+Stop the video here, if you want to think.
+
+03:00.986 --> 03:05.679
+It is A. Calculate all of them again. The new model has another map.
+
+03:06.279 --> 03:08.859
+Remember. A meaning is a place on a map.
+
+03:09.059 --> 03:11.115
+Near means similar, not true.
+
+03:11.315 --> 03:13.549
+And each model has its own map.

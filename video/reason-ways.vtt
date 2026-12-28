@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00.800 --> 00:05.960
+What is my change? Agent one says 8 dollars. Agent two says 10.20.
+
+00:06.160 --> 00:09.047
+I was the first one. I needed only one second!
+
+00:09.247 --> 00:14.016
+First, and wrong. The other one worked longer. And longer work can be bought.
+
+00:14.216 --> 00:16.577
+Today: four ways to get better thinking.
+
+00:17.177 --> 00:25.081
+The task: 3 teas, 4 dollars each. 2 cakes, 5 dollars each. 10 percent off. You pay with 30 dollars.
+
+00:25.281 --> 00:29.149
+The quick answer is 8 dollars. It forgot the 10 percent.
+
+00:29.349 --> 00:37.699
+Now step by step. 12 plus 10 is 22. Minus 10 percent: 19.80. So the change is 10.20.
+
+00:38.299 --> 00:43.860
+Way one: ask a normal model to write down its steps. This is called chain of thought.
+
+00:44.060 --> 00:49.357
+Why does it help? A model writes word by word, and it does a little work for each word.
+
+00:49.557 --> 00:54.517
+More words before the answer: more work. And it can read its own steps again.
+
+00:55.117 --> 01:00.890
+Way two: a reasoning model. It was trained to write a long draft first, and then the answer.
+
+01:01.090 --> 01:04.900
+You do not have to ask for steps. But you pay for the draft, too.
+
+01:05.500 --> 01:10.181
+Way three: ask five times, and take the answer that comes most often.
+
+01:10.381 --> 01:17.782
+10.20, 8, 10.20, 10.20, 11. So 10.20 wins. This is called self-consistency.
+
+01:17.982 --> 01:24.562
+The five tries must be a little different. Five equal copies make the same mistake five times.
+
+01:25.162 --> 01:29.407
+How much does a vote help? Say one try is right in 60 percent.
+
+01:29.607 --> 01:36.628
+A vote of 5 tries is right in 68 percent. A vote of 21 tries: 83 percent.
+
+01:36.828 --> 01:43.408
+But if one try is right in only 40 percent, a vote of 5 is right in 32. It gets worse!
+
+01:43.608 --> 01:49.069
+So a vote makes a good model better. It does not repair a model that is mostly wrong.
+
+01:49.669 --> 01:54.944
+Way four: make five answers, and let a test choose. Now one good answer is enough.
+
+01:55.144 --> 01:59.854
+All five are wrong in only 1 percent. So you win in 99 percent.
+
+02:00.054 --> 02:05.937
+But you need a real test. For code or sums, that is easy. For a nice poem, there is none.
+
+02:06.537 --> 02:11.693
+What does it cost? A quick answer: say 50 tokens. With steps: 200.
+
+02:11.893 --> 02:17.319
+Five tries with steps: 1000. And a long draft: maybe 2000.
+
+02:17.520 --> 02:23.108
+All four buy the same thing: more work while answering. The name is test-time compute.
+
+02:23.308 --> 02:28.102
+The other way is a larger model. Try both on your own tasks, and compare.
+
+02:28.702 --> 02:32.885
+The vote in code. Ask five times, and keep all the answers.
+
+02:33.085 --> 02:38.573
+Take the most common one. And say how many agreed. Only 2 of 5? Then be careful.
+
+02:38.773 --> 02:42.681
+With a test: try, check, and stop at the first good answer.
+
+02:42.881 --> 02:46.473
+No good answer? Then say so. Never send a bad one.
+
+02:47.073 --> 02:54.248
+Common mistakes. One: voting on long texts. No two letters are the same. Vote on short answers.
+
+02:54.448 --> 02:59.335
+Two: five tries for an easy question. You pay five times for nothing.
+
+02:59.535 --> 03:03.790
+Three: a vote, although you have a test. The test is much stronger.
+
+03:04.390 --> 03:09.479
+Your turn. The agent writes code, and you have good tests. What is the best way?
+
+03:09.679 --> 03:12.109
+Stop the video here, if you want to think.
+
+03:12.309 --> 03:17.212
+It is B. Several tries, and the tests choose. One good try is enough.
+
+03:17.812 --> 03:21.385
+Remember. More work while answering can give better answers.
+
+03:21.585 --> 03:24.474
+A vote helps, if the model is mostly right.
+
+03:24.674 --> 03:27.026
+And a real test is the best judge.

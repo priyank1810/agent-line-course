@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00.800 --> 00:05.970
+I wrote it down: always make a copy before you delete. And today, there is no copy!
+
+00:06.170 --> 00:10.713
+I made one 19 times. The 20th time, I was thinking about something else.
+
+00:10.913 --> 00:14.014
+It was a good sentence. But it was in the wrong place.
+
+00:14.214 --> 00:18.951
+Today: skill, tool, MCP, helper, file, or hook? What goes where?
+
+00:19.551 --> 00:23.861
+There are six places for a wish. A skill teaches a way of working.
+
+00:24.061 --> 00:28.727
+A tool lets the agent do something new. For example: pay money back.
+
+00:28.927 --> 00:32.251
+An MCP server shares tools with many apps.
+
+00:32.451 --> 00:37.477
+A helper agent does a big job outside, and brings back only the result.
+
+00:37.677 --> 00:43.904
+An instruction file, like AGENTS.md, says what is always true. It is read each time.
+
+00:44.104 --> 00:49.295
+And a hook is code that runs each time, by itself. The model cannot forget it.
+
+00:49.895 --> 00:54.463
+Let us sort Meera's wishes. Answer refunds the way we do it: a skill.
+
+00:54.663 --> 01:00.954
+Look into the stock list: a tool. The same list for the chat, the editor and the phone: MCP.
+
+01:01.154 --> 01:06.802
+Read 80 reviews, and give me 5 points: a helper. The 80 texts stay outside.
+
+01:07.002 --> 01:10.855
+We write dates like 31 December: the instruction file.
+
+01:11.055 --> 01:13.928
+Always a copy before deleting: a hook.
+
+01:14.528 --> 01:22.105
+Look at the last one again. The sentence worked 19 of 20 times. That is 95 percent. It sounds good.
+
+01:22.305 --> 01:26.146
+But with 1000 deletions, there are 50 without a copy.
+
+01:26.346 --> 01:31.824
+The hook makes the copy, each time. And if the copy fails, it stops the deletion.
+
+01:32.024 --> 01:37.036
+So ask: may this go wrong once? If not, it must be code. Not a sentence.
+
+01:37.636 --> 01:42.628
+And why not put everything into the instruction file? Because it is read in every call.
+
+01:42.828 --> 01:50.530
+2000 tokens, 100 tasks a day, 10 calls each. That is 2 million tokens. 6 dollars a day.
+
+01:50.730 --> 01:56.124
+And the more it holds, the less each line counts. So put in only what is always true.
+
+01:56.724 --> 02:00.919
+Often they work together. A refund: the skill knows the steps.
+
+02:01.119 --> 02:05.441
+The tool pays. And the hook looks at the amount, before the tool runs.
+
+02:05.641 --> 02:07.711
+Each one does what it can do best.
+
+02:08.311 --> 02:14.869
+Now a warning. You can get skills from other people. They hold text that your agent follows, and code.
+
+02:15.069 --> 02:21.649
+So a strange skill is like a strange program. Read all of it. Also the scripts, and the hidden files.
+
+02:21.849 --> 02:27.899
+Does it send something to the internet? Why? And fix the version, so that it cannot change overnight.
+
+02:28.499 --> 02:33.150
+A small helper for the first look. It goes through all files in the folder.
+
+02:33.350 --> 02:35.581
+Is the name hidden? Then tell me.
+
+02:35.781 --> 02:40.056
+Is there a web address, or a command that loads something? Tell me this, too.
+
+02:40.256 --> 02:45.675
+But this is only a first look. A clever thief hides better. So read it yourself, too.
+
+02:46.275 --> 02:51.974
+Common mistakes. One: a rule that must never fail, as a sentence in a prompt.
+
+02:52.174 --> 02:55.088
+Two: an instruction file with 20 pages.
+
+02:55.289 --> 02:59.193
+Three: installing a skill from a stranger, without reading it.
+
+02:59.793 --> 03:05.602
+Your turn. After each change of a file, the tests must run. Each time. Where does this go?
+
+03:05.802 --> 03:08.232
+Stop the video here, if you want to think.
+
+03:08.432 --> 03:13.117
+It is C. A hook. It is run by code. So it cannot be forgotten.
+
+03:13.717 --> 03:17.994
+Remember. A way of working: a skill. Something new to do: a tool.
+
+03:18.194 --> 03:20.856
+Each time, without exception: a hook.
+
+03:21.056 --> 03:26.129
+And read strange skills before you install them. Goodbye, and enjoy your tea!

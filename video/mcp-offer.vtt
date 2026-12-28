@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00.800 --> 00:04.943
+Why did you read our whole price list again? Nobody asked for a price!
+
+00:05.143 --> 00:08.715
+It was there. I found it interesting. All 600 lines.
+
+00:08.915 --> 00:13.809
+The price list was built as a tool. So the model decided when to read it.
+
+00:14.009 --> 00:17.106
+Today: what a server can offer. And who decides.
+
+00:17.706 --> 00:22.581
+A server can offer three kinds of things. Tools, resources, and prompts.
+
+00:22.781 --> 00:27.393
+They look similar. The difference is one question: who decides to use it?
+
+00:27.993 --> 00:33.021
+A tool does something, and the model decides when. For example: find order.
+
+00:33.221 --> 00:41.888
+The customer asks: where is 8812? The model thinks: I need the tool find order. Nobody presses a button.
+
+00:42.088 --> 00:46.388
+So a tool needs a good description. The model reads it, and chooses.
+
+00:46.988 --> 00:52.113
+A resource is something to read. A file, a list, a page. It has an address.
+
+00:52.313 --> 00:57.632
+Here the app decides, or the user. Meera clicks: add the price list to this chat.
+
+00:57.832 --> 01:02.529
+It comes in once, when she needs it. Not each time when the model is curious.
+
+01:03.129 --> 01:08.005
+A prompt is a ready text, and only the user picks it. Often from a menu.
+
+01:08.205 --> 01:14.134
+Meera chooses: write the weekly report. The server sends the full text, with all its rules.
+
+01:14.334 --> 01:18.116
+So the good wording is written once, by somebody who knows how.
+
+01:18.716 --> 01:25.270
+Let us build the tea shop server. Check the stock: the model needs it in the middle of a chat. A tool.
+
+01:25.470 --> 01:30.087
+The price list: Meera adds it, when prices are the topic. A resource.
+
+01:30.287 --> 01:34.787
+Check this week for problems: Meera starts it on Friday. A prompt.
+
+01:34.987 --> 01:40.737
+And send a new pot? That changes something. A tool, but with a question before: may I?
+
+01:41.337 --> 01:45.915
+The choice also costs money. The price list has 6000 tokens.
+
+01:46.115 --> 01:53.603
+As a tool, the model reads it in 30 of 100 chats, to be safe. 180 thousand tokens.
+
+01:53.803 --> 02:00.318
+As a resource, Meera adds it in 5 chats. 30 thousand. The same list, a sixth of the price.
+
+02:00.918 --> 02:05.764
+Sometimes, the server needs something from you. Which of the two shops do you mean?
+
+02:05.964 --> 02:11.770
+For this, there is elicitation. The host shows you a small form, with the name of the server.
+
+02:11.970 --> 02:17.415
+You can answer, you can say no, or you can close it. The server must live with all three.
+
+02:17.615 --> 02:23.973
+But never type a password into such a form. For secrets, the server must send you to a web page.
+
+02:24.573 --> 02:29.773
+In code, it is one line for each kind. This is a tool. The model picks it.
+
+02:29.973 --> 02:34.481
+This is a resource. It has an address, and the app or the user picks it.
+
+02:34.681 --> 02:38.835
+And this is a prompt. It gives back a text, and the user picks it.
+
+02:39.435 --> 02:45.350
+Common mistakes. One: everything is a tool. Then the model has too much to choose from.
+
+02:45.550 --> 02:48.077
+Two: asking for a password in a form.
+
+02:48.277 --> 02:53.805
+Three: thinking every app shows all three. Many support tools first. So check your app.
+
+02:54.405 --> 03:00.220
+Your turn. Meera wants to start a ready text, review this offer, from a menu. What is it?
+
+03:00.420 --> 03:02.851
+Stop the video here, if you want to think.
+
+03:03.051 --> 03:06.052
+It is B. A prompt. The user picks it.
+
+03:06.652 --> 03:09.428
+Remember. Tools: the model decides.
+
+03:09.628 --> 03:13.231
+Resources: the app or the user. Prompts: the user.
+
+03:13.431 --> 03:15.320
+And no passwords in forms.

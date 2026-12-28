@@ -1,0 +1,127 @@
+WEBVTT
+
+00:00.800 --> 00:05.069
+Your judge is right in 90 of 100 cases? Wonderful!
+
+00:05.269 --> 00:07.788
+Yes! My trick is easy. I always say: good.
+
+00:07.988 --> 00:12.402
+90 percent right, and completely useless. How is this possible?
+
+00:12.602 --> 00:16.106
+Today: how to test a judge, and a number called kappa.
+
+00:16.706 --> 00:22.746
+Here are 100 replies. People have marked them by hand. 90 are good, 10 are bad.
+
+00:22.946 --> 00:27.262
+The bad ones are what we want to find. That is the job of the judge.
+
+00:27.862 --> 00:31.462
+Judge one is lazy. It says good, 100 times.
+
+00:31.662 --> 00:37.308
+It is right in 90 cases. But it finds none of the bad replies. Zero of ten.
+
+00:37.908 --> 00:41.795
+Judge two really looks. It finds 8 of the 10 bad ones.
+
+00:41.995 --> 00:46.824
+But it also calls 8 good ones bad. So it is wrong in 10 cases, too.
+
+00:47.024 --> 00:51.695
+Also 90 percent right! The same number. But this judge is useful.
+
+00:52.295 --> 00:56.285
+So the simple number cannot see the difference. We need a better one.
+
+00:56.485 --> 01:01.041
+The idea: how often would they agree only by luck? Take that away.
+
+01:01.641 --> 01:08.782
+Judge one: people say good in 90 percent, and it says good in 100. By luck, they agree in 90.
+
+01:08.982 --> 01:13.897
+And it really agrees in 90. So it is not better than luck. Kappa is zero.
+
+01:14.497 --> 01:18.631
+Judge two says good in 84 cases, and bad in 16.
+
+01:18.831 --> 01:30.964
+Both good by luck: 0.9 times 0.84. Both bad by luck: 0.1 times 0.16. Together 0.77.
+
+01:31.164 --> 01:35.924
+It really agrees in 0.90. The best possible is 1.
+
+01:36.124 --> 01:43.384
+So it has won 0.13 of 0.23. That makes a kappa of 0.56.
+
+01:43.984 --> 01:53.743
+What is a good kappa? Below 0.4 is weak. 0.6 to 0.8 is good. More than 0.8 is very good.
+
+01:53.943 --> 01:56.913
+So judge two is not bad, but not ready.
+
+01:57.113 --> 02:04.674
+And let two people mark the same replies. Often, they only reach 0.6 to 0.8 themselves.
+
+02:04.874 --> 02:09.881
+If people do not agree, the question is not clear. Repair the question first.
+
+02:10.481 --> 02:14.221
+How do you make the judge better? Read the cases where it was wrong.
+
+02:14.421 --> 02:19.268
+It did not know that a gift card is not a refund. So write that into the prompt.
+
+02:19.468 --> 02:24.891
+Then test with new replies. Not with the same ones, or you only learn them by heart.
+
+02:25.491 --> 02:30.566
+And always look at two more numbers. How many bad ones did it find? 8 of 10.
+
+02:30.766 --> 02:36.242
+And how often was its alarm right? 8 of 16. Every second alarm was false.
+
+02:36.442 --> 02:42.169
+What is worse for you? A bad reply that nobody sees, or a false alarm? You decide.
+
+02:42.769 --> 02:47.043
+Kappa in code. Two lists: what people say, and what the judge says.
+
+02:47.243 --> 02:49.251
+How often do they really agree?
+
+02:49.451 --> 02:51.566
+How often would they agree by luck?
+
+02:51.766 --> 02:55.250
+And then: what is won, divided by what was possible.
+
+02:55.850 --> 02:59.590
+Common mistakes. One: only looking at percent right.
+
+02:59.790 --> 03:04.208
+Two: only three bad examples. Then you know nothing about bad ones.
+
+03:04.408 --> 03:07.347
+Three: testing the judge once, and never again.
+
+03:07.947 --> 03:15.722
+Your turn. 95 of 100 replies are good. A judge is right in 95 percent. Is it good?
+
+03:15.922 --> 03:18.353
+Stop the video here, if you want to think.
+
+03:18.553 --> 03:22.202
+It is C. You cannot know. Maybe it always says good.
+
+03:22.802 --> 03:24.940
+Remember. Percent right can lie.
+
+03:25.140 --> 03:26.904
+Kappa takes the luck away.
+
+03:27.104 --> 03:30.380
+And look at the bad ones: found, and false alarms.

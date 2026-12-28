@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00.800 --> 00:04.763
+The new tools are perfect. I tested every one of them. All green!
+
+00:04.963 --> 00:08.090
+Yes, they work. I just do not know when to take which one.
+
+00:08.290 --> 00:13.235
+A tool can work, and still be hard to use. You must test it together with the model.
+
+00:13.435 --> 00:15.439
+Today: how to test your tools.
+
+00:16.039 --> 00:22.036
+Write 20 requests, the way real people write. Not: call track with T 55.
+
+00:22.236 --> 00:27.145
+But: my aunt still has no tea, it was sent on Monday. That is a real one.
+
+00:27.345 --> 00:31.475
+And for each request, write down the right tool, and the right values.
+
+00:32.075 --> 00:36.469
+Then let the agent work, and look at four things. Was it the right tool?
+
+00:36.669 --> 00:41.623
+Were the values right? How many calls did it need? And how many tokens came back?
+
+00:42.223 --> 00:48.725
+Here is the first result. The right tool: 12 of 20. The right values: 11 of 20.
+
+00:48.925 --> 00:55.539
+4.5 calls for each request, and 9000 tokens of results. That is not good.
+
+00:56.139 --> 01:00.126
+But the total does not help you to repair it. Look where it goes wrong.
+
+01:00.326 --> 01:06.914
+8 wrong choices. In 5 of them, it took find orders, and not search orders. The twins again!
+
+01:07.114 --> 01:11.683
+2 times it took no tool at all. And one time it took another wrong one.
+
+01:12.283 --> 01:18.924
+So repair the largest group first. Put the twins together. Change only this, and run all 20 again.
+
+01:19.124 --> 01:26.681
+Now 17 of 20. Then the description of track: use it also when a parcel is late. 19 of 20.
+
+01:26.881 --> 01:35.491
+Then shorter results. The tokens fall from 9000 to 2100. And the calls from 4.5 to 2.
+
+01:36.091 --> 01:40.800
+A nice trick: ask a model. Give it the talk that failed, and the tool list.
+
+01:41.000 --> 01:45.718
+What was not clear to you? Which text would have helped? The ideas are often good.
+
+01:45.918 --> 01:49.072
+But they are only ideas. The test decides.
+
+01:49.672 --> 01:55.911
+One trap. After ten changes, your tools fit these 20 requests. But do they fit new ones?
+
+01:56.111 --> 02:00.403
+So keep 10 more requests in a drawer. You use them only at the end.
+
+02:00.603 --> 02:07.830
+19 of 20 with the old ones, and 9 of 10 with the new ones: good. 5 of 10: you have fooled yourself.
+
+02:08.430 --> 02:13.864
+And when do you test again? With each new tool. A new tool can steal work from an old one.
+
+02:14.064 --> 02:18.111
+And with each new model. It reads your descriptions in its own way.
+
+02:18.711 --> 02:24.275
+The test in code. For each case, let the agent work, and take the log of its calls.
+
+02:24.475 --> 02:28.904
+Was the right tool in there? If not, write down: wanted, and taken.
+
+02:29.104 --> 02:32.363
+Were the values right, too? And how many calls was it?
+
+02:32.563 --> 02:37.574
+At the end: three numbers, and the most common mix-ups. Begin with the first one.
+
+02:38.174 --> 02:43.260
+Common mistakes. One: you test if the tool works, but not if it is chosen.
+
+02:43.460 --> 02:47.775
+Two: requests that already contain the name of the tool. Too easy!
+
+02:47.975 --> 02:51.995
+Three: five changes at once. What helped? Nobody knows.
+
+02:52.595 --> 02:58.669
+Your turn. In 5 of 8 mistakes, it mixes up the same two tools. What do you do first?
+
+02:58.869 --> 03:01.299
+Stop the video here, if you want to think.
+
+03:01.499 --> 03:04.852
+It is C. Put the two together, and test all again.
+
+03:05.452 --> 03:08.903
+Remember. Real requests, and the right tool for each.
+
+03:09.103 --> 03:11.467
+Look for the largest group of mistakes.
+
+03:11.667 --> 03:13.760
+And keep some new requests for the end.

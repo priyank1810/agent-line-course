@@ -1,0 +1,121 @@
+WEBVTT
+
+00:00.800 --> 00:04.843
+I want to test our agent. But I have no tasks. Where do I start?
+
+00:05.043 --> 00:07.604
+Should I invent 500 questions for you?
+
+00:07.804 --> 00:13.266
+Please not. Invented questions are clean and easy. Real customers are not.
+
+00:13.466 --> 00:16.116
+Today: your first test suite, in one day.
+
+00:16.716 --> 00:21.486
+Good tasks are already there. In your emails: where did a customer complain?
+
+00:21.686 --> 00:25.177
+In your head: what do you try by hand after each change?
+
+00:25.377 --> 00:29.317
+And in the logs: where did the agent stop, or ask three times?
+
+00:29.517 --> 00:33.148
+Take 20 to 50 of them. That is enough for the start.
+
+00:33.748 --> 00:38.914
+Now write down what right means. Bad: the agent should handle the refund well.
+
+00:39.114 --> 00:43.258
+Two people will read this, and one says pass, the other says fail.
+
+00:43.458 --> 00:49.104
+Better: no refund was paid. One request waits for Meera. And the customer knows it.
+
+00:49.304 --> 00:53.931
+Here is the test for your test: two experts give the same answer, alone.
+
+00:54.531 --> 00:59.157
+Next, solve each task yourself, one time. Does your own solution pass?
+
+00:59.357 --> 01:03.346
+If not, the task is broken, or the grader. Not the agent.
+
+01:03.546 --> 01:05.858
+This finds more mistakes than you think.
+
+01:06.458 --> 01:11.325
+Then add the opposite. You test: it asks before a big refund. Good.
+
+01:11.525 --> 01:15.930
+But an agent that always asks would pass, too! Even for 2 dollars.
+
+01:16.130 --> 01:21.908
+So add a small refund, where it must not ask. Now only a smart agent passes.
+
+01:22.508 --> 01:28.652
+Each try starts in a clean world. Why? In try one, the agent makes a file with the answer.
+
+01:28.852 --> 01:33.470
+In try two, it finds this file. And passes! But it has learned nothing.
+
+01:33.670 --> 01:39.660
+So reset the test shop before every try. The same orders, the same money, empty notes.
+
+01:40.260 --> 01:44.691
+Run each task three times or more. Because luck is part of the game.
+
+01:44.891 --> 01:52.300
+3 of 3 is good. 0 of 3 is a clear problem. And 1 of 3? That is the most interesting one.
+
+01:52.900 --> 01:56.648
+And then the step that everybody forgets. Read the transcripts.
+
+01:56.848 --> 02:01.163
+This one failed, but the answer was fine. The grader was too strict.
+
+02:01.363 --> 02:06.057
+This one passed, but only by luck. The agent never looked at the rules.
+
+02:06.257 --> 02:09.600
+Do not trust the number before you have read 20 of them.
+
+02:10.200 --> 02:14.179
+Here is a small test runner. For each task, and for each try:
+
+02:14.379 --> 02:17.041
+build a fresh world, let the agent work,
+
+02:17.241 --> 02:19.421
+and then check the world and the answer.
+
+02:19.621 --> 02:22.596
+At the end, you see how often each task passed.
+
+02:23.196 --> 02:27.510
+Common mistakes. One: only invented, easy questions.
+
+02:27.710 --> 02:30.248
+Two: all tries share the same files.
+
+02:30.448 --> 02:34.533
+Three: the tests are in a drawer. Run them after every change.
+
+02:35.133 --> 02:41.353
+Your turn. An agent asks a person before every single step. Which task finds the problem?
+
+02:41.553 --> 02:43.983
+Stop the video here, if you want to think.
+
+02:44.183 --> 02:47.392
+It is B. A small case, where asking is wrong.
+
+02:47.992 --> 02:50.713
+Remember. Start with 20 real cases.
+
+02:50.913 --> 02:53.742
+Right must be so clear that two people agree.
+
+02:53.942 --> 02:55.691
+And read what really happened.

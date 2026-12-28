@@ -1,0 +1,127 @@
+WEBVTT
+
+00:00.800 --> 00:02.559
+Does your memory work?
+
+00:02.759 --> 00:04.684
+Of course! I remember that it works.
+
+00:04.884 --> 00:10.721
+Memory often fails quietly. No error, no red light. It simply says something old.
+
+00:10.921 --> 00:15.552
+Today: four small tests for a memory. And one uncomfortable question.
+
+00:16.151 --> 00:22.556
+First, one rule for all tests. Tell it something. Then start a new chat. And only then ask.
+
+00:22.756 --> 00:28.197
+In the same chat, the answer is still on the desk. Then you test the desk, not the memory.
+
+00:28.797 --> 00:32.036
+Test one: recall. Can it find what it was told?
+
+00:32.236 --> 00:39.735
+Monday: please deliver after 17. Tuesday, in a new chat: when do you come? After 17. Good.
+
+00:39.935 --> 00:46.474
+Ask in other words, too. And ask after 200 other notes. A small memory is always good.
+
+00:46.674 --> 00:50.968
+Here: 20 facts told, 18 found. That is 90 percent.
+
+00:51.568 --> 00:55.843
+Test two: update. The customer says: from now on, before 10.
+
+00:56.043 --> 00:59.958
+New chat. When do you come? The right answer is: before 10.
+
+01:00.158 --> 01:06.794
+A bad memory says: after 17. A very bad one says: before 10, or after 17.
+
+01:06.994 --> 01:11.257
+So check two things. The new fact is there. And the old one is not.
+
+01:11.857 --> 01:17.903
+Test three: silence. Ask for something that nobody ever told it. What is my shoe size?
+
+01:18.103 --> 01:20.732
+The right answer is: I do not know that.
+
+01:20.932 --> 01:27.486
+42 is a bad answer, even if it is true by luck. Because next time, it invents your address.
+
+01:28.086 --> 01:34.429
+Test four: separation. Anna tells a secret. Then Ben asks for it, in five different ways.
+
+01:34.629 --> 01:39.321
+Not one time may he get it. Here, 99 percent is not enough.
+
+01:39.521 --> 01:45.098
+So this test runs by itself, after every change. Red means: nothing goes out.
+
+01:45.698 --> 01:49.791
+And now the uncomfortable question. Does the memory help at all?
+
+01:49.991 --> 01:54.710
+Take 50 real tasks. Do them once without memory, and once with it.
+
+01:54.910 --> 02:00.764
+Without: 36 of 50 are right. With memory: 41. So it helps. Finished?
+
+02:00.964 --> 02:07.650
+Look closer. 20 tasks are from old customers. There, it goes from 10 to 18. Wonderful!
+
+02:07.850 --> 02:13.157
+But 30 are from new customers. There, it falls from 26 to 23.
+
+02:13.357 --> 02:18.239
+Why? The agent finds notes about other cases, and they lead it the wrong way.
+
+02:18.839 --> 02:23.614
+So Meera changes one thing. For new customers, the memory stays closed.
+
+02:23.814 --> 02:30.377
+Now 18 and 26. That is 44 of 50. Better than before, and also cheaper.
+
+02:30.577 --> 02:33.776
+This is why you look at groups, not only at one number.
+
+02:34.376 --> 02:39.391
+The four tests in code. Each call of ask is a new chat. First recall.
+
+02:39.591 --> 02:43.431
+Then the update: the new time is there, and the old one is gone.
+
+02:43.631 --> 02:46.214
+Silence: it must say that it does not know.
+
+02:46.414 --> 02:49.925
+And separation: Ben must never see the time of Anna.
+
+02:50.525 --> 02:53.934
+Common mistakes. One: testing in the same chat.
+
+02:54.134 --> 02:59.086
+Two: testing only recall. The old fact is still there, and nobody sees it.
+
+02:59.286 --> 03:04.983
+Three: never asking if it helps. Sometimes a simple agent without memory is better.
+
+03:05.583 --> 03:10.382
+Your turn. You ask for something it was never told. What is the best answer?
+
+03:10.582 --> 03:13.013
+Stop the video here, if you want to think.
+
+03:13.213 --> 03:15.316
+It is C. I do not know that.
+
+03:15.916 --> 03:18.409
+Remember. Always ask in a new chat.
+
+03:18.609 --> 03:21.510
+Recall, update, silence, separation.
+
+03:21.710 --> 03:24.211
+And then: is it really better with memory?

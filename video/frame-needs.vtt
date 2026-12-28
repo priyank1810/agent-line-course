@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00.800 --> 00:04.948
+Look, I have bought a big toolbox. 300 tools, in gold!
+
+00:05.148 --> 00:07.423
+Very nice. And what do we want to repair?
+
+00:07.623 --> 00:11.581
+This question comes first. Not: which box is the best?
+
+00:11.781 --> 00:15.770
+Today: what can a framework do for you, and which kind do you need?
+
+00:16.370 --> 00:22.693
+A framework is code that other people have written. It does the parts that are the same in many agents.
+
+00:22.893 --> 00:28.701
+It can give you one way to talk to many models. The agent loop. And steps, as a graph.
+
+00:28.901 --> 00:34.166
+Saved state, so that it can stop and go on. And a person, who approves in the middle.
+
+00:34.366 --> 00:39.848
+Helpers and hand-overs. Memory. Traces and tests. And a place where it runs.
+
+00:40.048 --> 00:43.874
+That is a list of nine. And almost nobody needs all nine.
+
+00:44.474 --> 00:50.741
+So write your own list. Meera wants an agent for refunds. It is money, so she must say yes.
+
+00:50.941 --> 00:55.352
+Sometimes she answers after three days. And she wants to see what happened.
+
+00:55.552 --> 01:01.269
+So we need four things: the loop, saved state, approval, and traces. Not nine.
+
+01:01.469 --> 01:08.446
+Write jobs, not product words. Not: we need a graph. But: it must be able to wait for three days.
+
+01:09.046 --> 01:16.762
+Now the families. One: graphs, for example LangGraph. Steps and paths, for long processes with approval.
+
+01:16.962 --> 01:26.118
+Two: an agent in little code. LangChain, Pydantic AI, or the OpenAI Agents SDK. For product features.
+
+01:26.318 --> 01:34.190
+Three: teams with roles. CrewAI, or Microsoft Agent Framework. For business processes, and first tries.
+
+01:34.390 --> 01:40.980
+Four: a ready harness, the Claude Agent SDK. For agents that work with files and a shell.
+
+01:41.580 --> 01:48.118
+Five: data first. LlamaIndex, or Haystack. They load, index and search your documents.
+
+01:48.318 --> 01:55.603
+Six: for a chat in a web app, the Vercel AI SDK. It sends the text to the page, word by word.
+
+01:55.803 --> 02:03.189
+Seven: durable workflows. Temporal, or Inngest. Their steps survive a crash. They are not only for AI.
+
+02:03.389 --> 02:10.889
+Eight: low code. n8n, or Dify. You connect boxes with the mouse. For quick tools in the office.
+
+02:11.489 --> 02:17.992
+Back to our list. Approval, and three days of waiting. So look at the graphs, or the durable workflows.
+
+02:18.192 --> 02:21.703
+You see: the list has chosen. Not the advertisement.
+
+02:21.903 --> 02:27.709
+But the borders are not sharp. Many products can do more than one thing. And they change often.
+
+02:28.309 --> 02:34.471
+And a framework has a price, even if it is free. You learn new words. Updates can break your code.
+
+02:34.671 --> 02:40.797
+And there is one more layer between you and the model. So if you need only one thing, use plain code.
+
+02:41.397 --> 02:45.143
+You can even let code compare. Here is our list, as a set.
+
+02:45.343 --> 02:51.363
+And here is what each kind can do. These are examples. Fill it in from the documents of today.
+
+02:51.563 --> 02:55.251
+What is missing? And what comes with it, that you never asked for?
+
+02:55.851 --> 03:01.922
+Common mistakes. One: you take the one with the most stars, and look for a job for it later.
+
+03:02.122 --> 03:04.763
+Two: a big framework for one small loop.
+
+03:04.963 --> 03:07.832
+Three: you trust a comparison from last year.
+
+03:08.432 --> 03:12.570
+Your turn. What is the first question, before you choose a framework?
+
+03:12.770 --> 03:15.201
+Stop the video here, if you want to think.
+
+03:15.401 --> 03:20.879
+It is B. Which jobs must it do for us? Without a list, every box looks good.
+
+03:21.479 --> 03:24.185
+Remember. First your list, then the products.
+
+03:24.385 --> 03:26.967
+Each family is good at one kind of work.
+
+03:27.167 --> 03:29.889
+And for a small need, plain code is enough.

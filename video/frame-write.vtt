@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00.800 --> 00:05.590
+I wrote a perfect skill for refunds. Three evenings! Why did you never open it?
+
+00:05.790 --> 00:10.693
+Its description says: helps with customers. I thought it was a book about being friendly.
+
+00:10.893 --> 00:16.564
+The agent sees only this one line. If the line is bad, the best book stays closed.
+
+00:16.764 --> 00:20.341
+Today: how to write a skill that is found, and then followed.
+
+00:20.941 --> 00:25.373
+At the start, the agent sees the name and the description. Nothing else.
+
+00:25.573 --> 00:30.806
+So the description must answer two questions. What does it do? And when do I need it?
+
+00:31.007 --> 00:35.384
+The second one is mostly missing. And it is the more important one.
+
+00:35.984 --> 00:42.309
+Let us repair the line. What: writes the answer to a refund request, with the rules of the shop.
+
+00:42.509 --> 00:47.437
+When: use it when a message is about a refund, a return, or money back.
+
+00:47.637 --> 00:53.177
+And take the words that people really write. Nobody writes: I request a reimbursement.
+
+00:53.777 --> 00:59.163
+Does it work? Test it. Take 4 messages that need the skill. And 2 that do not.
+
+00:59.363 --> 01:04.200
+The old line: opened 0 of 4 times. The new line: 4 of 4.
+
+01:04.400 --> 01:10.448
+But look at the other two. Do you take paper money? The word money is there. So it opens, for nothing.
+
+01:10.648 --> 01:16.122
+Always test both sides. Does it open when it should? And does it stay closed when it should?
+
+01:16.722 --> 01:22.668
+Now the inside. Write only what the model does not know. Your rules, your order, your traps.
+
+01:22.868 --> 01:30.260
+Meera's first text had 4800 tokens. 3000 of them explained what a polite letter is.
+
+01:30.460 --> 01:35.183
+The model knows that. So take it out. 1800 are left.
+
+01:35.383 --> 01:43.314
+Is this worth it? 100 letters a day, 10 calls for each. The 3000 tokens are read 1000 times.
+
+01:43.514 --> 01:49.626
+3 million tokens. With 3 dollars for a million, that is 9 dollars a day, for nothing.
+
+01:50.226 --> 01:56.611
+Some work must be exact. Adding 40 prices, for example. Do not explain it. Give a script.
+
+01:56.811 --> 02:02.980
+The model runs it, and gets one number. It is right each time, and it needs almost no tokens.
+
+02:03.580 --> 02:08.686
+How exact should the instructions be? Look at the risk. A letter: give some freedom.
+
+02:08.886 --> 02:14.311
+A change in the database: exact steps, one after the other. And no other way.
+
+02:14.511 --> 02:20.410
+Think of a path. Over a meadow, walk as you like. Over a small bridge, there is one way only.
+
+02:21.010 --> 02:27.431
+And if you have more files? Name each one directly in SKILL.md. And say when to read it.
+
+02:27.631 --> 02:34.447
+Not a chain: this file sends you to the next one, and this one again to another. On the way, it gets lost.
+
+02:35.047 --> 02:39.928
+Here is the small test. Two lists of messages: needed, and not needed.
+
+02:40.128 --> 02:47.068
+This toy only looks for words. A real model reads the meaning. So for the real test, ask your agent.
+
+02:47.268 --> 02:52.427
+And count both numbers: how often was it opened, and how often was that wrong?
+
+02:53.028 --> 02:57.445
+Common mistakes. One: the description says what, but not when.
+
+02:57.645 --> 03:01.185
+Two: a long lesson about things that every model knows.
+
+03:01.385 --> 03:05.270
+Three: you only test if it opens. Not if it stays closed.
+
+03:05.870 --> 03:10.086
+Your turn. A good skill is never opened. What do you look at first?
+
+03:10.286 --> 03:12.717
+Stop the video here, if you want to think.
+
+03:12.917 --> 03:18.591
+It is A. The description. It is the only thing that the agent sees before opening.
+
+03:19.191 --> 03:21.379
+Remember. Say what it does, and when.
+
+03:21.579 --> 03:23.854
+Write only what is new for the model.
+
+03:24.054 --> 03:26.582
+And test both: open, and closed.

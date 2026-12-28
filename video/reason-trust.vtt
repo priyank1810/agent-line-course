@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00.800 --> 00:04.727
+It explained everything in 20 lines. So it must be right!
+
+00:04.927 --> 00:09.117
+Thank you. The first line was a guess. The other 19 were built on it.
+
+00:09.317 --> 00:12.385
+Long thinking looks clever. But can you believe it?
+
+00:12.585 --> 00:15.658
+Today: four limits, and what you can really trust.
+
+00:16.258 --> 00:21.656
+Limit one: too much thinking. Question: how many cups are in 2 boxes of 12?
+
+00:21.856 --> 00:28.866
+First idea: 24. Right! Then it goes on. Maybe one is broken? Maybe the boxes are different?
+
+00:29.066 --> 00:35.802
+At the end it says 23. This is called overthinking. It costs more, and can break a right answer.
+
+00:36.402 --> 00:40.682
+Limit two: missing facts. What did Meera pay for milk yesterday?
+
+00:40.882 --> 00:45.938
+You can think about this for an hour. If the number is not there, you will not find it.
+
+00:46.138 --> 00:51.523
+Give it the bill, or a tool to open the bill. A fact needs a source, not more thinking.
+
+00:52.123 --> 00:58.083
+Limit three: mistakes add up. Six steps, and each one is right in 97 percent.
+
+00:58.283 --> 01:02.987
+All six right: 83 percent. With 20 steps, only 54.
+
+01:03.187 --> 01:10.042
+And one early mistake goes through everything. Read 30 cups and not 13: all later sums are wrong.
+
+01:10.242 --> 01:15.807
+So check early. A small check after step one is worth more than a big one at the end.
+
+01:16.407 --> 01:21.548
+Limit four is a surprise. The explanation is not always the real reason.
+
+01:21.748 --> 01:26.381
+In a study, models got a question with a hidden hint: the answer is C.
+
+01:26.581 --> 01:30.777
+Many changed their answer to C. But did they say: I saw a hint?
+
+01:30.977 --> 01:38.475
+One model said it in 25 percent of the cases, another in 39. The rest had other nice reasons.
+
+01:38.675 --> 01:42.935
+So the thinking text can help you to find a mistake. But it is no proof.
+
+01:43.535 --> 01:48.397
+What can you trust? Things that something else has checked. A test that really ran.
+
+01:48.597 --> 01:53.273
+A sum that a calculator made. A sentence that you can find in the source.
+
+01:53.873 --> 02:00.723
+Let us do this. The answer: 3 bills, 40, 25 and 18 dollars. Together 93.
+
+02:00.923 --> 02:07.536
+Nice text, clean table. But the code adds: 40 plus 25 plus 18 is 83.
+
+02:07.736 --> 02:14.213
+And the quote: refunds within 30 days. The code searches the page. It is there, word for word.
+
+02:14.413 --> 02:18.577
+One yes, one no. So this answer goes back. No trust needed.
+
+02:19.177 --> 02:22.408
+The check in code. Is the quote really in the source?
+
+02:22.608 --> 02:24.997
+Is the sum really the sum of the parts?
+
+02:25.197 --> 02:28.607
+Show each result, and say yes only when all are good.
+
+02:28.807 --> 02:33.168
+For our example: the quote is fine, the sum is not. So: false.
+
+02:33.768 --> 02:39.064
+Common mistakes. One: the longest explanation wins. Long is not right.
+
+02:39.264 --> 02:45.371
+Two: asking the same model: are you sure? It often says yes. Or changes a right answer.
+
+02:45.571 --> 02:50.676
+Three: saving the thinking text as proof of what happened. Save the real actions.
+
+02:51.276 --> 02:57.006
+Your turn. An agent says: I have run all tests, and all are green. What do you trust?
+
+02:57.206 --> 02:59.637
+Stop the video here, if you want to think.
+
+02:59.837 --> 03:03.996
+It is C. The log of the test run. Not the sentence about it.
+
+03:04.596 --> 03:07.695
+Remember. More thinking does not bring missing facts.
+
+03:07.895 --> 03:10.331
+Check early, because mistakes add up.
+
+03:10.531 --> 03:13.478
+And trust a check, not a nice explanation.

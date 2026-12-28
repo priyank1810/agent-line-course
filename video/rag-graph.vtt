@@ -1,0 +1,127 @@
+WEBVTT
+
+00:00.800 --> 00:03.649
+What do my 500 reviews complain about?
+
+00:03.849 --> 00:06.313
+One customer says that the box came late.
+
+00:06.513 --> 00:11.507
+That is one review. She asked about all of them. Normal RAG cannot do that.
+
+00:11.707 --> 00:17.088
+Today: GraphRAG, and other ways to answer questions about the whole collection.
+
+00:17.688 --> 00:22.864
+Why does normal RAG fail here? It picks the 8 pieces that look most like the question.
+
+00:23.064 --> 00:28.460
+But no single piece holds the answer. The answer is spread over 500 reviews.
+
+00:28.660 --> 00:34.017
+Could we send all of them? Maybe, if they fit. But it is slow, and you pay each time.
+
+00:34.617 --> 00:41.078
+GraphRAG does the reading before anyone asks. Step one: a model reads every piece.
+
+00:41.278 --> 00:44.317
+It writes down things, and how they belong together.
+
+00:44.517 --> 00:50.102
+Rapid brought the box late. So: Rapid, delivers, box. And box, was, late.
+
+00:50.302 --> 00:55.559
+Another review: Rapid left my box in the rain. So: box, was, wet.
+
+00:56.159 --> 01:02.347
+Step two: join them. Rapid in both reviews is the same courier, so it becomes one point.
+
+01:02.547 --> 01:07.205
+Now there is a map. Reviews that never knew about each other are connected.
+
+01:07.405 --> 01:12.626
+Be careful: Rapid, and Rapid Express, may be the same company. Clean the names.
+
+01:13.226 --> 01:18.089
+Step three: find groups. Points with many links between them belong together.
+
+01:18.289 --> 01:22.539
+Here is one group about delivery, and here is one about cold tea.
+
+01:22.739 --> 01:26.279
+Step four: a model writes a short summary for each group.
+
+01:26.879 --> 01:30.144
+Now ask again: what do people complain about?
+
+01:30.344 --> 01:35.121
+We do not search the reviews. We read the summaries of all groups, and join them.
+
+01:35.321 --> 01:40.807
+Two main problems. Boxes come late or wet with Rapid, and tea near the door is cold.
+
+01:41.407 --> 01:46.097
+The map also helps with questions about one thing. What do we know about Rapid?
+
+01:46.297 --> 01:51.541
+Go to the point Rapid, and follow its links. Everything near it is part of the answer.
+
+01:52.141 --> 01:57.238
+Now the price. A model must read everything once, before the first question.
+
+01:57.438 --> 02:02.091
+And when reviews change, parts of the map and the summaries must be made again.
+
+02:02.291 --> 02:06.619
+So use it when questions about the whole collection really come often.
+
+02:07.219 --> 02:11.020
+There are simpler ways too. A tree of summaries, called RAPTOR.
+
+02:11.220 --> 02:15.688
+It groups similar pieces, sums them up, and then sums up the summaries.
+
+02:15.888 --> 02:21.236
+And for counting, do not use text search at all. How many orders came late in March?
+
+02:21.436 --> 02:26.473
+That is a question for the database. It is exact, and it costs almost nothing.
+
+02:27.073 --> 02:31.643
+Here is the heart of it in code. A map is only a list of connections.
+
+02:31.843 --> 02:35.907
+The model gives us three things for each fact: from, link, to.
+
+02:36.107 --> 02:39.984
+We clean the names, and store the fact with the number of the review.
+
+02:40.184 --> 02:44.992
+That number is important. Later, you can show where each fact comes from.
+
+02:45.592 --> 02:51.874
+Common mistakes. One: building a graph, because it sounds modern. Try hybrid search first.
+
+02:52.074 --> 02:56.236
+Two: not cleaning names. Then one courier becomes five points.
+
+02:56.436 --> 03:00.327
+Three: forgetting the source. Then nobody can check the summary.
+
+03:00.927 --> 03:04.991
+Your turn. How much is express delivery? Which way do you choose?
+
+03:05.191 --> 03:07.622
+Stop the video here, if you want to think.
+
+03:07.822 --> 03:12.707
+It is A. One page holds the answer. A graph would only cost more.
+
+03:13.307 --> 03:16.764
+Remember. One fact on one page: normal search.
+
+03:16.964 --> 03:21.253
+Themes over the whole collection: summaries, or GraphRAG.
+
+03:21.453 --> 03:24.296
+And counting: always ask the database.

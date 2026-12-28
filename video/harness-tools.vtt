@@ -1,0 +1,121 @@
+WEBVTT
+
+00:00.800 --> 00:03.980
+Please find out why the shop computer stopped yesterday.
+
+00:04.180 --> 00:08.783
+I opened the log. It has 300 pages. Now I forgot what you asked.
+
+00:08.983 --> 00:12.665
+The tool did its job. But nobody looked at what came back.
+
+00:12.865 --> 00:17.864
+Today: the tool runner. The careful hands between the model and the real world.
+
+00:18.464 --> 00:22.415
+The model only writes: please run this tool, with these values.
+
+00:22.615 --> 00:26.161
+Then the tool runner does four things. It checks the values.
+
+00:26.361 --> 00:28.789
+It runs the tool, with a time limit.
+
+00:28.989 --> 00:30.649
+It makes the result short.
+
+00:30.849 --> 00:33.765
+And it turns every problem into a clear message.
+
+00:34.365 --> 00:39.014
+Step one, check. The model wants to order tea. The number is: a lot.
+
+00:39.214 --> 00:43.243
+Without a check, the program crashes, and the whole work is lost.
+
+00:43.443 --> 00:48.849
+With a check, the model gets a sentence: boxes must be a number from 1 to 50.
+
+00:49.049 --> 00:52.670
+It reads that, and tries again with 12. Now it works.
+
+00:53.270 --> 00:58.071
+Step two, a time limit. A website does not answer. How long do you wait?
+
+00:58.271 --> 01:02.540
+Without a limit, for ever. The agent looks alive, but it only waits.
+
+01:02.740 --> 01:08.291
+So stop the tool after 30 seconds, and say so. Then the model can go another way.
+
+01:08.891 --> 01:15.945
+Step three, make it short. The log has 200 thousand tokens. The useful part is 40 lines.
+
+01:16.145 --> 01:20.653
+Keep the start and the end. In a log, the error is often at the end.
+
+01:20.853 --> 01:24.596
+Save the full text in a file, and tell the model where it is.
+
+01:24.796 --> 01:30.100
+Then it can search there. It sees 2 thousand tokens instead of 200 thousand.
+
+01:30.700 --> 01:34.858
+Step four, errors. This is a letter to the model, so write it well.
+
+01:35.058 --> 01:38.004
+Bad: error 17. What should it do now?
+
+01:38.204 --> 01:45.959
+Good: no file prices.txt. In this folder there are prices.csv and menu.csv.
+
+01:46.159 --> 01:49.246
+One good error message saves three more tries.
+
+01:49.846 --> 01:56.418
+Can tools run at the same time? Reading, yes. Three pages at once are three times faster.
+
+01:56.618 --> 02:01.495
+Writing, no. Two tools change the same file, and one change is lost.
+
+02:01.695 --> 02:05.292
+So mark each tool: only reads, or changes something.
+
+02:05.892 --> 02:11.040
+The runner in code. First, does this tool exist? If not, list the real ones.
+
+02:11.240 --> 02:14.351
+Then check the values, and run it with a time limit.
+
+02:14.551 --> 02:18.178
+Any problem becomes a message. The loop does not break.
+
+02:18.378 --> 02:24.110
+A long result is saved in a file. The model gets the start, the end, and the path.
+
+02:24.710 --> 02:29.477
+Common mistakes. One: a problem in one tool ends the whole work.
+
+02:29.677 --> 02:34.743
+Two: the tool says okay, but nothing happened. Then the model builds on a lie.
+
+02:34.943 --> 02:40.669
+Three: a cut result, without saying that it was cut. The model believes it saw everything.
+
+02:41.269 --> 02:46.106
+Your turn. The model asks for a tool that does not exist. What is best?
+
+02:46.306 --> 02:48.736
+Stop the video here, if you want to think.
+
+02:48.936 --> 02:53.563
+It is A. With the list of real tools, it can repair its own mistake.
+
+02:54.163 --> 02:57.219
+Remember. Check the values before you run anything.
+
+02:57.419 --> 02:59.833
+Short results, and the rest in a file.
+
+03:00.033 --> 03:02.099
+And write errors that show the way.

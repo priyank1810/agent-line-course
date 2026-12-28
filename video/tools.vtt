@@ -1,0 +1,100 @@
+WEBVTT
+
+00:00.800 --> 00:04.537
+Here is a strange fact. The AI model has no hands.
+
+00:04.737 --> 00:06.606
+How much milk do we have?
+
+00:06.806 --> 00:09.665
+I cannot see your fridge. I can only write words.
+
+00:09.865 --> 00:13.328
+So how can an agent check a fridge, or send an email?
+
+00:13.928 --> 00:17.478
+Think of a waiter and a kitchen. The waiter does not cook.
+
+00:17.678 --> 00:21.023
+The waiter writes a slip, and passes it to the kitchen.
+
+00:21.223 --> 00:24.213
+The kitchen does the work, and sends back the food.
+
+00:24.813 --> 00:28.544
+An agent works in the same way. The model writes a slip.
+
+00:28.744 --> 00:30.759
+Please run check stock, for milk.
+
+00:30.959 --> 00:35.331
+Your code is the kitchen. First it checks the slip. Is this allowed?
+
+00:35.531 --> 00:38.172
+Then your code opens the fridge, and counts.
+
+00:38.372 --> 00:41.152
+And it sends the result back. One litre.
+
+00:41.352 --> 00:43.235
+We have one litre of milk left.
+
+00:43.435 --> 00:47.365
+This is called tool calling. The model asks. Your code acts.
+
+00:47.965 --> 00:51.626
+That small gap, between asking and doing, is very useful.
+
+00:51.826 --> 00:53.927
+It is where you can check the request,
+
+00:54.127 --> 00:55.919
+stop anything dangerous,
+
+00:56.119 --> 00:57.896
+and write down what happened.
+
+00:58.496 --> 01:02.198
+How does the model know which tools it has? You give it a menu.
+
+01:02.398 --> 01:06.567
+Each tool has three parts. First, a clear name. Check stock.
+
+01:06.767 --> 01:10.384
+Second, a description. What it does, and when to use it.
+
+01:10.584 --> 01:14.780
+Third, the inputs. What must be written on the slip. Here, the item.
+
+01:15.380 --> 01:18.769
+Now look at a bad menu. A tool called: do thing.
+
+01:18.969 --> 01:21.114
+Do thing? Which thing? I will just try it.
+
+01:21.314 --> 01:26.770
+Unclear names lead to wrong choices. Write menus that a new worker would understand.
+
+01:27.370 --> 01:31.298
+And what if something goes wrong? The agent makes a spelling mistake.
+
+01:31.498 --> 01:35.760
+A bad reply is: error five hundred. The agent learns nothing.
+
+01:35.960 --> 01:40.404
+A good reply is: there is no item called mlik. Did you mean milk?
+
+01:40.604 --> 01:42.209
+Ah, milk! Let me try again.
+
+01:42.409 --> 01:45.941
+A helpful error lets the agent fix its own mistake.
+
+01:46.541 --> 01:49.843
+So remember. The model asks, and your code acts.
+
+01:50.043 --> 01:52.679
+Give every tool a clear name and description.
+
+01:52.879 --> 01:54.988
+And make your error messages helpful.

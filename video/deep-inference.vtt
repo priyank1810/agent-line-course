@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00.800 --> 00:04.948
+Why is one AI service fast and cheap, and another one slow?
+
+00:05.148 --> 00:09.478
+Often the model is not the reason. It is how the computer serves it.
+
+00:09.678 --> 00:11.569
+Let us look inside the kitchen.
+
+00:12.169 --> 00:15.482
+First, what do we measure? How long until the first word?
+
+00:15.682 --> 00:17.925
+And how fast do the next words follow?
+
+00:18.125 --> 00:21.012
+Two different numbers, with two different reasons.
+
+00:21.212 --> 00:25.287
+And do not trust the average. Look at the slowest five in a hundred.
+
+00:25.887 --> 00:30.619
+Reading your prompt is heavy thinking. All words at once. Fast chips help.
+
+00:30.819 --> 00:36.490
+Writing is different. For every new word, the computer carries the whole model from memory.
+
+00:36.690 --> 00:40.195
+So writing is limited by carrying, not by thinking.
+
+00:40.795 --> 00:44.165
+Each new word must look back at all the words before it.
+
+00:44.365 --> 00:49.312
+The computer does not work them out again. It keeps notes, called the KV cache.
+
+00:49.512 --> 00:53.099
+But the notes grow with every word, and for every customer.
+
+00:53.299 --> 00:57.973
+With many long talks, the notes can need more memory than the model itself.
+
+00:58.573 --> 01:03.179
+One cook, one customer? That is a waste. Serve many at the same time.
+
+01:03.379 --> 01:08.524
+The old way: start together, and wait for the slowest one. See the empty places?
+
+01:08.724 --> 01:14.171
+The new way is called continuous batching. When one is finished, the next one sits down.
+
+01:14.371 --> 01:16.460
+More customers for the same money.
+
+01:17.060 --> 01:22.371
+Next trick. Many requests start with the same words. Your instructions, your tools.
+
+01:22.571 --> 01:27.010
+Keep the notes for that part, and use them again. This is prompt caching.
+
+01:27.210 --> 01:32.371
+But the start must be exactly the same. One changed letter, and it is lost.
+
+01:32.571 --> 01:35.332
+So never put the time or the date at the top.
+
+01:35.932 --> 01:39.912
+Another trick. A small, quick model guesses the next four words.
+
+01:40.112 --> 01:42.724
+The big model checks all four in one trip.
+
+01:42.924 --> 01:48.091
+Right guesses are kept. At the first wrong one, the big model writes its own word.
+
+01:48.291 --> 01:52.325
+Same quality, fewer trips. This is speculative decoding.
+
+01:52.925 --> 01:56.604
+You can also make the numbers shorter. This is quantization.
+
+01:56.804 --> 02:02.244
+Half the size is usually almost as good. A quarter is often fine, but test it.
+
+02:02.444 --> 02:05.912
+Test with your own tasks. The hard ones suffer first.
+
+02:06.512 --> 02:11.166
+What if the model is too big for one chip? Cut every layer, and share the work.
+
+02:11.366 --> 02:14.158
+Or make full copies, and serve more people.
+
+02:14.358 --> 02:19.247
+Some big services use one group of machines for reading, and another for writing.
+
+02:19.847 --> 02:21.922
+Should I buy my own machine?
+
+02:22.122 --> 02:26.837
+Count how busy it would be. A machine that sleeps all night still costs money.
+
+02:27.037 --> 02:30.588
+For little or uneven work, renting is usually better.
+
+02:31.188 --> 02:35.453
+Remember. The first word and the next words are two different problems.
+
+02:35.653 --> 02:39.349
+Memory is the bottleneck: for the model, and for the notes.
+
+02:39.549 --> 02:43.366
+Keep the start of your prompt the same. It is the easiest win.

@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00.800 --> 00:03.862
+Meera has one guard at the door. Is that enough?
+
+00:04.062 --> 00:06.194
+One guard cannot see everything.
+
+00:06.394 --> 00:10.609
+Right. So let us build several layers, and look at each one closely.
+
+00:11.209 --> 00:14.522
+Where can we check? In five places. What comes in,
+
+00:14.722 --> 00:17.879
+what the search finds, what the agent wants to do,
+
+00:18.079 --> 00:21.287
+what goes out, and later, a sample of everything.
+
+00:21.887 --> 00:27.141
+And what can do the checking? A rule in code. Very fast, but easy to go around.
+
+00:27.341 --> 00:32.038
+A small classifier. It has seen many attacks, and it knows the usual ones.
+
+00:32.237 --> 00:37.765
+A big model as a judge. It understands your rules, but it is slow and costs money.
+
+00:37.965 --> 00:40.946
+And a person. The best judge, and the slowest.
+
+00:41.546 --> 00:45.224
+My card is four one one one, one one one one.
+
+00:45.424 --> 00:48.916
+Do not simply delete it. Replace it with a name tag.
+
+00:49.116 --> 00:53.270
+The agent works with the tag. The real number stays in your safe.
+
+00:53.470 --> 00:56.449
+Only at the very end, your code puts it back.
+
+00:57.049 --> 01:00.975
+Now the most important guard. It stands in front of the tools.
+
+01:01.175 --> 01:03.343
+I want to refund two hundred dollars.
+
+01:03.543 --> 01:07.783
+The gate does not believe the agent. It looks in the shop's own books.
+
+01:07.983 --> 01:12.619
+Is it this customer's order? Was so much really paid? Is it over the limit?
+
+01:12.819 --> 01:18.246
+No answer means no. Unknown tool means no. Closed is the normal state.
+
+01:18.846 --> 01:22.717
+What about a letter from a stranger? It can hide an order inside.
+
+01:22.917 --> 01:27.285
+Use two models. The first one reads the letter, but it has no tools.
+
+01:27.485 --> 01:31.727
+The second one has the tools, but never sees the letter. Only a label.
+
+01:31.927 --> 01:35.843
+So the hidden order can shout, but nobody with hands can hear it.
+
+01:36.443 --> 01:40.108
+Now put the layers together. One thousand attacks arrive.
+
+01:40.308 --> 01:45.003
+The rules stop some. The classifier stops more. A few still come through.
+
+01:45.203 --> 01:48.794
+Then a limit on the tool itself stops almost all of them.
+
+01:48.994 --> 01:52.043
+What the tool cannot do, no trick can make it do.
+
+01:52.643 --> 01:57.363
+Now a surprise with numbers. One message in a thousand is an attack.
+
+01:57.563 --> 02:03.895
+Your guard is very good. It catches ninety nine percent, and is wrong only one time in a hundred.
+
+02:04.095 --> 02:09.001
+But good messages are so many! Out of eleven blocked, ten are good people.
+
+02:09.201 --> 02:14.240
+So one alarm is not proof. Ask again, or give fewer rights. Do not punish.
+
+02:14.840 --> 02:16.899
+And if the guard itself breaks?
+
+02:17.099 --> 02:20.523
+Decide before. For money, the door stays closed.
+
+02:20.723 --> 02:24.356
+For a small thing, like tone, let it pass, and write it down.
+
+02:24.956 --> 02:30.010
+Start softly. First, only watch. The guard writes down what it would block.
+
+02:30.210 --> 02:33.619
+Read that list. Repair the mistakes. Then switch it on.
+
+02:34.219 --> 02:37.686
+Remember. Many thin layers are better than one thick wall.
+
+02:37.886 --> 02:41.477
+The strongest layer is a limit on what the tools can do.
+
+02:41.677 --> 02:44.302
+And count the good people you send away, too.

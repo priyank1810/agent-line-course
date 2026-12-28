@@ -1,0 +1,127 @@
+WEBVTT
+
+00:00.800 --> 00:05.479
+I told you at the start: I am allergic to nuts! And now you offer me nut tea?
+
+00:05.679 --> 00:08.917
+That was 200 messages ago. My desk is full.
+
+00:09.117 --> 00:15.274
+The agent has a desk. It is big, but not endless. And not every place on it is equal.
+
+00:15.474 --> 00:18.420
+Today: the context window, and long texts.
+
+00:19.020 --> 00:24.351
+Everything that the model can see at one time is called the context. Think of a desk.
+
+00:24.551 --> 00:30.405
+On it lie: the rules, the tools, your talk, the documents. And the answer needs space, too.
+
+00:30.605 --> 00:33.590
+What is not on the desk does not exist for the model.
+
+00:34.190 --> 00:38.941
+An example. This desk has space for 128 thousand tokens.
+
+00:39.141 --> 00:45.942
+Rules and tools: 6 thousand. The talk: 20. Documents: 100. The answer: 8.
+
+00:46.142 --> 00:50.835
+Together 134. It does not fit! 6 thousand too much.
+
+00:51.035 --> 00:53.821
+So always plan the space for the answer first.
+
+00:54.421 --> 00:59.368
+Now a surprise. The model has no memory between two questions. None.
+
+00:59.568 --> 01:04.325
+Your app sends the whole talk again, each time. So it only looks like a memory.
+
+01:04.525 --> 01:11.832
+Say, each round is 1000 tokens. Round one sends 1000. Round ten sends 10 thousand.
+
+01:12.032 --> 01:17.372
+After ten rounds, you have paid for 55 thousand tokens. Not for 10.
+
+01:17.972 --> 01:23.155
+Next: not every place is equal. Researchers hid one fact in a long text.
+
+01:23.355 --> 01:27.748
+At the start: found. At the end: found. In the middle: often missed.
+
+01:27.948 --> 01:32.085
+New models are much better at this. But test it with your own texts.
+
+01:32.685 --> 01:37.282
+What does this mean for you? The long document first. The question at the end.
+
+01:37.482 --> 01:42.383
+And important rules at the start. If a talk is very long, say them again.
+
+01:42.983 --> 01:46.159
+And the most important tip: put less on the desk.
+
+01:46.359 --> 01:52.199
+100 pages, and one is the right one. Then 99 pages only disturb.
+
+01:52.399 --> 01:58.404
+Search first, then give the three best pages. That is cheaper, faster, and often better.
+
+01:59.004 --> 02:05.608
+What do you do when the desk is full? One: throw the oldest things away. Easy, but the nuts are gone.
+
+02:05.808 --> 02:09.323
+Two: write a summary. But a summary forgets details.
+
+02:09.523 --> 02:14.056
+Three: write important facts in a notebook, and always put it on the desk.
+
+02:14.256 --> 02:16.095
+Good agents use all three.
+
+02:16.695 --> 02:22.992
+One more trick for long texts. First, let it copy the important sentences. Then answer.
+
+02:23.192 --> 02:27.981
+So the important things move from the middle to the end. Very near to the answer.
+
+02:28.581 --> 02:33.726
+Here is a small desk in code. The notes and the space for the answer come first.
+
+02:33.926 --> 02:37.189
+Then go back, from the newest message to the oldest.
+
+02:37.389 --> 02:39.483
+As long as there is space, keep it.
+
+02:39.683 --> 02:43.154
+Old small talk falls out. The nuts stay, in the notes.
+
+02:43.754 --> 02:49.368
+Common mistakes. One: it fits, so it is good. No. More text, more distraction.
+
+02:49.568 --> 02:54.092
+Two: forgetting the space for the answer. Then it stops in the middle of a word.
+
+02:54.292 --> 02:58.077
+Three: important facts only in the talk. Write them down.
+
+02:58.677 --> 03:04.255
+Your turn. A document with 80 pages, and one question. Where do you put the question?
+
+03:04.455 --> 03:06.885
+Stop the video here, if you want to think.
+
+03:07.085 --> 03:10.076
+It is C. At the end, after the document.
+
+03:10.676 --> 03:13.693
+Remember. What is not on the desk does not exist.
+
+03:13.893 --> 03:15.484
+Less is often better.
+
+03:15.684 --> 03:18.853
+And the important things go to the start or to the end.

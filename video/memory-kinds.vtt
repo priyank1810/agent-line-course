@@ -1,0 +1,127 @@
+WEBVTT
+
+00:00.800 --> 00:05.431
+Yesterday I told you how we pack a glass pot. Today I must tell you again?
+
+00:05.631 --> 00:09.199
+Yesterday? I know nothing about a yesterday. Nice to meet you!
+
+00:09.399 --> 00:15.147
+A model starts every conversation with an empty head. What it must know, we have to give it.
+
+00:15.347 --> 00:18.724
+Today: four kinds of memory. And what belongs where.
+
+00:19.324 --> 00:24.701
+Think of a kitchen. On the table is the work of this moment. That is working memory.
+
+00:24.901 --> 00:31.931
+On the shelf is a diary: what happened, and when. That is episodic memory. An episode is an event.
+
+00:32.131 --> 00:37.548
+Next to it, an address book: facts about people and things. That is semantic memory.
+
+00:37.748 --> 00:42.970
+And a cook book: how to do something, step by step. That is procedural memory.
+
+00:43.570 --> 00:47.657
+In the evening, the table is cleaned. The working memory is gone.
+
+00:47.857 --> 00:52.159
+The three books stay on the shelf. But only if somebody has written in them.
+
+00:52.759 --> 00:57.600
+Now an example. Anna writes: my glass pot arrived broken. Again!
+
+00:57.800 --> 01:04.383
+On the table: her message, order 8812, and the answer that we are writing now.
+
+01:04.583 --> 01:09.981
+In the diary: on 3 May, a pot for Anna broke on the way, too. We sent a new one.
+
+01:10.181 --> 01:14.839
+In the address book: Anna likes email, and she is at home after 17.
+
+01:15.039 --> 01:18.366
+In the cook book: how to send a new pot, in four steps.
+
+01:18.566 --> 01:26.378
+Together, they make a good answer. A new pot comes on Friday after 17. And we are sorry, it is the second time.
+
+01:26.978 --> 01:33.430
+Where do these books live in a computer? The table is the context window. It is small and expensive.
+
+01:33.630 --> 01:39.102
+The diary is a list with dates. Facts are in a database, or in a short profile.
+
+01:39.302 --> 01:43.820
+And the cook book is a text file with steps. Many tools call this a skill.
+
+01:44.420 --> 01:50.272
+They also come to the table at different times. A short profile of the customer: always.
+
+01:50.472 --> 01:55.734
+The diary: only the lines that fit to the question. The agent searches for them.
+
+01:55.934 --> 01:58.775
+The recipe: only when this job begins.
+
+01:59.375 --> 02:02.878
+Now the best part. A diary can become a recipe.
+
+02:03.078 --> 02:08.705
+40 glass pots were sent in May. 6 arrived broken. That is 15 percent.
+
+02:08.905 --> 02:15.134
+The agent reads these 6 lines. All six were in the big box, with only one sheet of paper.
+
+02:15.334 --> 02:21.085
+So it writes a new step: glass goes in the small box, with three sheets. Meera says yes.
+
+02:21.285 --> 02:25.615
+In June: 40 pots, 1 broken. Events became knowledge.
+
+02:26.215 --> 02:32.784
+And do not mix them up. Anna wants one tin today. This is work for the table, not a fact for ever.
+
+02:32.984 --> 02:37.066
+Otherwise, next year the agent says: you always want one tin.
+
+02:37.666 --> 02:43.424
+In code. We set the table for one message. First the profile: facts, always there.
+
+02:43.624 --> 02:45.984
+Then the recipe for this kind of job.
+
+02:46.184 --> 02:51.182
+Then the diary: only this customer and this topic, and the last three entries.
+
+02:51.382 --> 02:55.841
+And now the message itself. This is the working memory for this task.
+
+02:56.441 --> 03:01.568
+Common mistakes. One: thinking the model remembers yesterday by itself.
+
+03:01.768 --> 03:04.796
+Two: saving the whole conversation as a fact.
+
+03:04.996 --> 03:08.951
+Three: a diary without dates. Then you do not know what is old.
+
+03:09.551 --> 03:14.368
+Your turn. A release needs these six steps. Which kind of memory is this?
+
+03:14.568 --> 03:16.999
+Stop the video here, if you want to think.
+
+03:17.199 --> 03:20.722
+It is C. Procedural. It says how to do something.
+
+03:21.322 --> 03:24.225
+Remember. The table is cleaned every evening.
+
+03:24.425 --> 03:27.550
+Diary, address book, cook book: these three stay.
+
+03:27.750 --> 03:30.288
+And many events can become one good rule.

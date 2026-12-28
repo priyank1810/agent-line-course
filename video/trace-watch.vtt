@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00.800 --> 00:05.020
+One agent worked on one question all night. Did nobody see this?
+
+00:05.220 --> 00:07.169
+I saw it. But nobody asked me.
+
+00:07.369 --> 00:12.739
+Nobody can look at 900 runs a day. So let the numbers watch, and ring a bell.
+
+00:12.939 --> 00:15.547
+Today: what do you watch, and when does it ring?
+
+00:16.147 --> 00:22.884
+First, the most important number. How many customers got help? It rings if this falls against last week.
+
+00:23.084 --> 00:28.052
+Second: steps and tokens for each run. A jump often means: a loop.
+
+00:28.252 --> 00:33.802
+Third: tool errors, for each tool alone. And the cost, for each user and each day.
+
+00:34.002 --> 00:39.895
+Fourth: how often a person must take over, and how often a customer asks the same thing again.
+
+00:40.495 --> 00:47.584
+Now a trap: the average. We have 100 runs. 93 of them need 6 steps. 7 need 80.
+
+00:47.784 --> 00:52.388
+The average is 11 steps. A bit high. Nobody wakes up for this.
+
+00:52.588 --> 00:59.688
+So put the runs in a line, from short to long. Take number 95. This value is called P 95.
+
+00:59.888 --> 01:02.707
+Here it is 80. Now you see the loop at once.
+
+01:02.907 --> 01:09.119
+It works for time, too. Most customers wait 3 seconds. But one in twenty waits for a minute.
+
+01:09.719 --> 01:16.121
+Another quiet problem. After the new version, the cache hits fall from 85 percent to 10.
+
+01:16.321 --> 01:22.051
+The answers are still right. But look at the price. Tokens from the cache cost only a tenth.
+
+01:22.251 --> 01:31.443
+Before: 15 full tokens and 85 cheap ones, that is like 24. Now it is like 91. Almost 4 times more.
+
+01:31.643 --> 01:37.127
+What was it? Somebody wrote the time of day at the top of the prompt. So each prompt is new.
+
+01:37.727 --> 01:45.578
+Now the guardrail. It stops about 40 bad messages a day. If it jumps to 400, ring: maybe an attack.
+
+01:45.778 --> 01:50.857
+And if it falls to zero? Ring, too! People do not become nice in one night.
+
+01:51.057 --> 01:55.209
+The check is broken. A silent check is a reason for an alarm.
+
+01:55.809 --> 02:02.001
+And sometimes, you changed nothing, but it still gets worse, week after week. This is called drift.
+
+02:02.201 --> 02:08.700
+Users ask new things. Documents get old. Or the company behind the model has changed something.
+
+02:08.900 --> 02:15.691
+So fix the version of the model, if you can. And run a small test each morning: 20 fixed questions.
+
+02:15.891 --> 02:22.664
+Does this test fall, too? Then look at the model and the documents. If not, the users ask new things.
+
+02:23.264 --> 02:29.365
+How many bells do you need? Not many. 50 alarms a day, and after a week, nobody looks.
+
+02:29.565 --> 02:36.587
+Each alarm needs a name and a first step. For example: cost doubled. Tom looks at the longest runs.
+
+02:37.187 --> 02:42.599
+In code. P 95: sort the numbers, and take the one at 95 percent.
+
+02:42.799 --> 02:47.501
+Then compare today with a normal day. Did help fall? Are there more steps?
+
+02:47.701 --> 02:52.516
+Is the cache down? And is the guardrail silent, although it normally has work?
+
+02:53.116 --> 02:58.222
+Common mistakes. One: only the average. It hides the few terrible runs.
+
+02:58.422 --> 03:02.657
+Two: it only rings if a number goes up. Zero can be bad, too.
+
+03:02.857 --> 03:07.900
+Three: alarms with no name on them. Then all of you hear it, and nobody goes.
+
+03:08.500 --> 03:14.637
+Your turn. The guardrail stopped 40 messages yesterday. Today, zero. What do you think?
+
+03:14.837 --> 03:17.268
+Stop the video here, if you want to think.
+
+03:17.468 --> 03:21.457
+It is A. The check is probably broken. So look at it at once.
+
+03:22.057 --> 03:26.001
+Remember. Watch help first, then steps, errors and cost.
+
+03:26.201 --> 03:29.267
+Look at P 95, not only at the average.
+
+03:29.467 --> 03:32.657
+And a number that falls to zero is an alarm, too.
