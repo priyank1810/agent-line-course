@@ -63,7 +63,7 @@ const deep = l => {
   const d = DEEPS[l.id], i = LESSONS.indexOf(l), a = LESSONS[i - 1], b = LESSONS[i + 1];
   main.innerHTML = `<header class="band title"><div class="wrap"><h1 tabindex="-1">${l.short} in depth</h1><p>${DEEP[l.id].trim().split('\n')[0]}</p></div></header><div class="band"><div class="wrap split">
     <aside class="rail" aria-label="In this chapter"><b>In this chapter</b>${d.heads.map((h, j) => `<a href="#deep-${l.id}" data-jump="part-${j}">${h}</a>`).join('')}<a href="#deep-${l.id}" data-jump="quiz">Test yourself</a></aside>
-    <article class="deep"><p class="small">${about(l)}. New to this topic? <a href="#lesson-${l.id}">Take the short lesson first</a>.</p>
+    <article class="deep"><p class="small">${about(l)}. New to this topic? <a href="#lesson-${l.id}">Take the short lesson first</a>. The people, companies and numbers under “In real life” and “Worked example” are made up for teaching. Each “True story” really happened, and its source is at the end.</p>
     <details class="toc"><summary>In this chapter</summary>${d.heads.map((h, j) => `<a href="#deep-${l.id}" data-jump="part-${j}">${h}</a>`).join('')}</details>
     ${explainer('deep-' + l.id, l.short + ' in depth')}${series(l, d.clips)}${d.html.replace(/^<p>.*?<\/p>/, '').replace(/<!--clip (\S+)-->/g, (_, id) => clip(d.clips.find(c => c[0] === id)))}<section id="quiz" tabindex="-1"></section>
     <section><h2>Sources and further reading</h2><ul>${d.src.map(([t, u]) => `<li><a href="${u}" target="_blank" rel="noopener">${t}</a></li>`).join('')}</ul></section>
