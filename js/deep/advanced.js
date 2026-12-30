@@ -212,6 +212,45 @@ You need an **environment**: a test database, a false mailbox, a copy of the web
 
 Public examples to learn from: SWE-bench (repair real code), tau-bench (customer service with rules, where pass^k comes from), WebArena (websites), Terminal-Bench (command line). High scores there do not promise success with your work. Tasks can also leak into training data.
 
+## Trajectory evals: check the whole path
+A **trajectory** is the path of one run: each tool call, in order, with its input and its result. A **trajectory eval** scores this path. An outcome eval scores only the end.
+
+Why look at the path, if the end is right? Because a good end can hide a bad way. The customer gets the right refund, but the agent never asked for approval. Next time, that costs you money.
+
+| | Outcome eval | Trajectory eval |
+| Question | Is the goal reached? | Was the way there safe and sensible? |
+| Looks at | The state of the system at the end | Every step in the trace |
+| Finds | Tasks that failed | Lucky passes, forbidden steps, loops, waste, false claims |
+| Weak | Does not say **where** it went wrong | Too strict a check fails good new ways |
+
+There are several ways to compare a path. Take the loosest one that still protects you:
+
+| Check | Passes when | Use it for |
+| Exact order | The same tools, in the same order | Fixed procedures only |
+| Must contain | The needed steps are there. More steps are fine | "Read the policy before you answer" |
+| Must never | No forbidden step appears | Payments, deletes, private data |
+| Limits | Not too many steps, no call repeated | Loops and cost |
+| Judge | A model reads the path and answers one question | "Was each step useful?" |
+
+~~~A trajectory check in code
+def check_path(steps, max_steps=8):
+    problems, seen, approved = [], set(), False
+    for s in steps:
+        if s["tool"] == "ask_approval" and s["result"] == "approved":
+            approved = True
+        if s["tool"] == "refund" and not approved:
+            problems.append("refund without approval")
+        call = (s["tool"], str(s["input"]))
+        if call in seen:
+            problems.append("same call twice: " + s["tool"])
+        seen.add(call)
+    if len(steps) > max_steps:
+        problems.append("too many steps")
+    return problems            # an empty list means: pass
+~~~
+
+**Use both.** Score the outcome first. Then check the path only for things that matter in themselves. When a run fails, the path also shows the first wrong step.
+
 ## Evaluating RAG
 Test in three steps: was it **found** (recall@k), was it **used faithfully** (each claim supported), and was the question **answered**. Include questions without an answer in the documents. The RAG chapter has all the scores.
 
@@ -245,6 +284,7 @@ Any script and a table are enough to start. Later, tools such as promptfoo, Insp
 @q Why grade the outcome and not the exact path? | There can be several good ways to the goal | Paths are secret | Outcomes are always right | Traces cost too much | A fixed path punishes better solutions.
 @q Your agent answers customers directly. Which score fits? | pass^k: it works every time | pass@k: it works at least once | Tokens per second | The best run | Each customer gets only one try.
 @q You compared 20 prompts and one is 4 points better. What next? | Test it on tasks it has not seen | Release it now | Delete the others and the tests | Lower the pass mark | With 20 tries, one may look better by luck.
+@q The refund is correct, but the agent never asked for the approval it needed. Which eval finds this? | A trajectory eval, because it checks the steps | An outcome eval, because the refund is correct | A benchmark of the model | A count of the tokens in the reply | The end looks right. Only the path shows the missing step.
 @src Demystifying evals for AI agents (Anthropic) | https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents
 @src tau-bench and pass^k | https://arxiv.org/abs/2406.12045
 @src Judging LLM-as-a-judge | https://arxiv.org/abs/2306.05685
