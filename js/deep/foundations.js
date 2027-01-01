@@ -1,14 +1,19 @@
 /* In-depth chapters. A light text format, read by deepHtml() in app.js:
    ## section, ### heading, - or 1. lists, | tables |, ~code~, **bold**, ~~~title code blocks,
    @clip video-id part | title     puts part N of the detailed video series there
-   :::life Title ... :::   puts a box around the lines between. Kinds: life, example, true, try.
+   :::life Title ... :::   puts a box around the lines between. Kinds: life, example, true, try, dig.
    Inside a try box, :::answer hides the rest until the reader opens it.
+   @simple, @key and @watch text   one-paragraph notes: in simple words, remember, common mistake
+   @flow A > B > *C | caption      a small route diagram. A star marks the important stop
+   ==text==                        marker pen. **bold** in running text gets it too, unless it opens the line
    @lab name arg | title | intro     @q question | right | wrong | wrong | wrong | why     @src title | address */
 const DEEP = {};
 DEEP.llm = String.raw`
 How the text is cut, how the next token is chosen, how the model was made, and what follows from that when you build.
 
 ## From text to numbers: tokens and embeddings
+@simple Think of a child who reads with word cards, not with letters. The model cuts your text into small cards, swaps each card for a list of numbers, and works only with those numbers. Cards with a similar meaning get similar numbers.
+@flow Your text > *Tokens > Token numbers > Embeddings > Layers of the model | "Hot tea please" becomes three or four cards, then three or four lists of numbers.
 @clip llm-tokens 1 | Tokens
 @clip llm-meaning 2 | Meaning as numbers
 A model does not see letters. A **tokenizer** cuts text into pieces from a fixed list, often 50,000 to 250,000 entries long. Common words are one token. Rare words, names and many non-English languages need more.
@@ -33,7 +38,25 @@ Now the shop opens in another country, and the tokenizer needs 1.6 times as many
 **Learn from it:** test the token count with real text in every language you serve, before you promise a price.
 :::
 
+:::dig How does a tokenizer learn its pieces?
+Many tokenizers use a method called byte-pair encoding. It starts with single characters, and joins the pair that appears most often. Then it repeats that thousands of times.
+
+Take a tiny text with the words: low, low, lower, lowest.
+
+1. Start with letters: l-o-w, l-o-w, l-o-w-e-r, l-o-w-e-s-t.
+2. "l" and "o" stand together four times. Join them: **lo**.
+3. "lo" and "w" stand together four times. Join them: **low**.
+4. "low" and "e" stand together twice. Join them: **lowe**.
+
+Now "low" is one token, while "lowest" needs several: lowe-s-t. ==What is frequent in the training text becomes short. What is rare stays in many pieces.== That is the reason why a language with little training text costs more tokens for the same message.
+:::
+
+@watch Counting words and calling them tokens. A page of code, a table or a text in Hindi can need far more tokens than an English page of the same length.
+@key The model reads tokens, not letters or words. You pay by the token, and every limit is counted in tokens.
+
 ## Inside the network: attention and layers
+@simple Imagine a meeting where each word may ask all earlier words: "Who here helps me to understand what I mean?" The useful ones speak loudly, the others stay quiet. This asking is called attention, and it happens again in every layer.
+@flow Tokens > *Attention: who matters to whom? > Feed-forward: what do I know about it? > Repeat in many layers > A score for each next token
 @clip llm-attention 3 | Attention
 Most language models are **transformers**. The text passes through many layers, one after another. Each layer has two main parts:
 
@@ -66,7 +89,26 @@ What the office does now:
 **Learn from it:** when a person needs more context to understand a sentence, the model needs it too.
 :::
 
+:::dig Query, key and value, with a library
+Each token makes three lists of numbers. A library helps to remember them:
+
+| Name | In the library | For the word "it" |
+| Query | The question you bring to the desk | "Which thing am I talking about?" |
+| Key | The label on the back of each book | "cup" has the label "a thing, can be full" |
+| Value | The text inside the book | What "cup" really means |
+
+1. The query of "it" is compared with the key of every earlier token. A good match gives a high score.
+2. Softmax turns the scores into shares that add up to 100%.
+3. The values are mixed in these shares. With cup 70% and full 20%, the new "it" is mostly "cup", with a little "full".
+
+Nobody writes these labels by hand. ==Training finds queries and keys that make the next word easier to guess.==
+:::
+
+@key Attention decides which earlier words count. If the clue is not in the text, attention cannot find it.
+
 ## Choosing the next token
+@simple The model does not say one word. It hands you a bag of words, with many copies of the likely ones and few copies of the strange ones. Sampling means: put your hand in and take one. Temperature changes how many copies of each word are in the bag.
+@flow Scores > Divide by temperature > Softmax: make percentages > Cut the tail (top-k, top-p) > *Draw one token
 @clip llm-next 4 | The next word
 The model gives probabilities. A **sampling** rule makes the choice.
 
@@ -102,7 +144,24 @@ Once, somebody copied the settings of the second job to the first. Some orders f
 **Learn from it:** settings belong to a job, not to a company. Store them next to the prompt.
 :::
 
+:::dig From score to percentage, by hand
+Take the scores 3, 2 and 1 for "sunny", "cloudy" and "strange", with temperature 1.
+
+1. Raise the number e (about 2.718) to each score: 20.1, 7.4 and 2.7.
+2. Add them: 30.2.
+3. Divide each one by the sum: **67%**, **24%**, **9%**.
+
+Now use temperature 0.5. The scores are divided by 0.5 first, so they become 6, 4 and 2. The powers are 403, 54.6 and 7.4, and the sum is 465. The shares are 87%, 12% and 2%.
+
+Why does the gap grow so fast? Because of the powers: ==one point more in the score makes a word 2.7 times as likely. With temperature 0.5, one point makes it 7.4 times as likely.==
+:::
+
+@watch Raising the temperature to get a "smarter" answer. It adds variety, not knowledge. For facts and fixed forms, stay low.
+@key The model gives chances, and a sampling rule picks. Low temperature for one right answer, higher temperature for ideas.
+
 ## How a model is made
+@simple It is like the education of a doctor. First years of reading everything (pre-training). Then exercises with model answers (instruction tuning). Then feedback on how to speak with patients (preference tuning). At the end, hard cases where the result can be checked (reinforcement learning).
+@flow Read a huge amount of text > Learn from good answers > Learn which answer is better > Practise on tasks that can be checked > *A helpful model
 @clip llm-train 5 | How a model is made
 1. **Pre-training.** Predict the next token over a very large amount of text. This is the longest and most expensive step. The result continues text well, but does not follow instructions reliably.
 2. **Instruction tuning.** Train on examples of good answers to requests.
@@ -133,7 +192,23 @@ Only one of four wishes needs training. It is also the only one with enough exam
 **Learn from it:** ask "fact, style or task?" first. Facts go to retrieval, style goes to the prompt, and a narrow high-volume task may be worth training.
 :::
 
+:::dig Why LoRA needs so little memory
+A layer holds big tables of numbers. Take one table with 4,096 rows and 4,096 columns: about **16.8 million** numbers. Full fine-tuning may change all of them.
+
+LoRA leaves the table alone. It trains two thin tables instead: one with 4,096 rows and 8 columns, one with 8 rows and 4,096 columns. Multiplied, they make a correction as large as the original table.
+
+- Thin tables: 2 × 4,096 × 8 = **65,536** numbers.
+- That is 0.4% of 16.8 million.
+
+Think of a printed book with notes on thin transparent paper. The book stays the same. You can take one sheet of notes away and lay another one on top. ==So one base model can serve many customers, each with their own small set of notes.==
+:::
+
+@watch Training a model on your company's documents so that it "knows" them. It may learn the tone, and still mix up the facts. Nobody can look up where an answer came from.
+@key Training shapes behaviour. Facts that change belong in the context, through retrieval or a tool.
+
 ## Why it makes things up
+@simple A model is like a friend who never says "no idea" at a quiz. Most of the time the friend is right. When not, the answer comes in exactly the same confident voice. So you cannot hear the difference. You have to check.
+@flow Question > Is there a strong memory of it? > If not: a likely-sounding guess > *Same confident tone > You check with a source
 @clip llm-wrong 7 | Invented facts
 - Training rewards likely text. True and likely are often the same, but not always.
 - It has no clear line between "I read this many times" and "this sounds right".
@@ -152,7 +227,23 @@ Look at why this case was so dangerous. It hits every weak point at once: **rare
 What would have stopped it? One search for each case in a real court database. It takes minutes. In an agent, make this a step in code: no citation leaves the system without a match in the database.
 :::
 
+:::dig Why does it sound sure when it is wrong?
+Two different things are easily mixed up:
+
+- **The chance of the word.** After "The shop opened in", some year must follow. "1987" may get a high score, because years look like that.
+- **The chance that the statement is true.** The model does not print this number anywhere.
+
+A model that knows nothing about the shop spreads its chances over many years: 1987 gets 4%, 1992 gets 4%, 2015 gets 3%. Sampling picks one of them. On your screen, you see only "1987". ==The doubt was there in the percentages, but it got lost when one word was chosen.==
+
+This gives you a cheap test. Ask the same question five times in new conversations. Five different years mean: it is guessing. Five equal answers are a good sign, but no proof, because a wrong belief can be stable, too.
+:::
+
+@watch Asking "Are you sure?" in the same chat. The model often changes a right answer, or defends a wrong one. Ask for the source, and open it.
+@key Fluent is not the same as true. Trust an answer when something outside the model has checked it.
+
 ## Long inputs are not read evenly
+@simple Think of a desk with 140 pages on it. Everything is there, but your eyes go to the first page and the last one. A clean desk with the right eleven pages gives a better answer than a full one.
+@flow All documents > Keep only what fits the question > Documents first > *Question last > Quotes, then the answer
 @clip llm-long 8 | A full desk
 Research from 2023 ("Lost in the Middle") found that models used information best at the beginning or end of a long input, and worse in the middle. Newer models do much better, but test your own case. Put long documents first and the question last, remove what is not needed, and ask for quotes before the answer.
 
@@ -170,6 +261,9 @@ Now the line from page 71 appears in the list of quotes, and the answer changes.
 
 **Learn from it:** do not only ask for the answer. Ask for the evidence on both sides.
 :::
+
+@watch Filling the window because it is large. A limit of a million tokens says what fits. It does not say what is read well.
+@key Less, but the right text. Put long documents first, the question last, and ask for quotes.
 
 ## Case study: a machine that reads bills
 A building company gets 3,000 bills a month as PDF files. Three people type them into a system. The company wants a model to do the first pass. Follow the project, and watch how each part of this chapter comes back.
@@ -206,6 +300,8 @@ Decide first, then open the answer.
 4. The tokenizer needs more tokens for the same content. Measure with real Thai text.
 :::
 
+@key The biggest step was to sort the mistakes by cause. Each cause had its own cheap repair, and none of them was a new model.
+
 @q Why does a model struggle to count the letters in a word? | It sees tokens, not single letters | It was never shown that word | Its temperature is too low | Its context window is too small | A word may be one or two tokens, so the letters are not directly visible.
 @q What does top-p = 0.9 do? | Keeps the smallest group of tokens that adds up to 90% | Keeps 90% of all tokens | Makes the answer 90% correct | Stops after 90 tokens | The size of the group changes with how sure the model is.
 @q Your product facts change each week. What should you do first? | Give the facts at question time, with retrieval | Fine-tune every week | Raise the temperature | Pre-train a new model | Training is a poor way to store facts that change.
@@ -219,6 +315,8 @@ DEEP.inference = String.raw`
 What a model server does with your request, where the time and memory go, and every common method for making it faster or cheaper.
 
 ## The two phases, in detail
+@simple Think of a cook. First the cook reads the whole order at a glance (prefill). Then the cook makes one plate after another (decode). A long order takes a little longer to read. Many plates take much longer to make.
+@flow Request arrives > Waiting line > Prefill: read the prompt > *First token appears > Decode: one token at a time > Done
 @clip infer-speed 1 | Where the time goes
 **Prefill** handles all prompt tokens together. The computer can do this work in parallel, so it is usually limited by calculation speed. **Decode** makes one token at a time. For each one, the weights must be read from memory again, so it is usually limited by memory speed.
 
@@ -247,7 +345,22 @@ The answer is 13 times shorter than the prompt, but it costs three times as much
 
 But remember what the user feels. With streaming, the first words appear after 2.3 seconds, and people start to read. For a person who reads along, prefill matters more. For an agent that waits for the full reply, decode matters more.
 
+:::dig Why is writing limited by memory, not by calculation?
+To make one token, the computer must read **all** weights once. Take a model with 70 GB of weights, on a machine that reads 1,400 GB a second.
+
+1. Reading everything once takes 70 / 1,400 = 0.05 seconds.
+2. So one user alone gets at most **20 tokens a second**, even if the chip could calculate a hundred times faster.
+3. If 10 users share each reading, the weights are still read only once per step. Now 10 tokens come out each time: **200 tokens a second** in total.
+
+This one fact explains most of this chapter. ==Batching shares the reading. Quantisation makes it shorter. Speculative decoding gets more tokens out of it.==
+:::
+
+@watch Measuring only the average time. One user in twenty gets the p95 time, and that is the person who writes to support.
+@key Input costs reading time, output costs writing time. Writing is the slow part, so shorter answers help first.
+
 ## The KV cache: the memory of a conversation
+@simple In a long meeting, you take notes, so that you need not ask everybody again what they said. The KV cache is this notebook. It saves time, but every conversation needs its own notebook, and the shelf gets full.
+@flow New token > Look into the notes of all earlier tokens > *Add two new lists: key and value > Next token | The notebook grows by one line for each token, and stays open until the conversation ends.
 @clip infer-kv 2 | The KV cache
 In attention, each new token looks back at all earlier ones. To avoid working them out again, the server keeps two lists of numbers for each token, called keys and values. This is the **KV cache**. It saves a great deal of time, and uses a great deal of memory.
 
@@ -284,7 +397,20 @@ The repair has three parts: old conversations move to normal memory after ten qu
 **Learn from it:** a slow model server is often full, not busy. Look at the memory first.
 :::
 
+:::dig How much work do the notes save?
+Suppose a prompt has 1,000 tokens, and the answer has 200.
+
+- **Without a cache:** for each new token, all earlier tokens are worked out again. That is 1,000 + 1,001 + ... + 1,199, about **220,000** token calculations.
+- **With a cache:** each token is worked out once: about **1,200**.
+
+That is about 180 times less work. ==The price is memory: the server must keep the notes for as long as it is writing.== So a server usually runs out of memory for conversations long before it runs out of calculation power.
+:::
+
+@key The cache trades memory for speed. Long conversations fill the memory of a server, even when nobody is typing.
+
 ## Batching: many users on one machine
+@simple A bus with one passenger costs as much fuel as a full one. A server that reads its weights for one user is such a bus. Continuous batching lets people get on and off at every stop, so no seat stays empty.
+@flow Requests wait > Join the running group > *One step for everybody > Finished ones leave > New ones take the free places
 @clip infer-batch 3 | Batching
 Reading the weights once can serve many conversations. That is why providers group requests.
 
@@ -313,7 +439,12 @@ The server now builds large groups. The total work done per second is at its bes
 **Learn from it:** decide what happens at ten times the load before it comes. The choice is between slow, waiting, and a simpler service.
 :::
 
+@watch Testing your server with one user and planning with that number. Test with the number of users you expect, and with real lengths.
+@key More people on the bus means cheaper tokens, but each person may travel a little more slowly.
+
 ## Prompt caching and prefix reuse
+@simple You read a 50-page contract once, and then answer ten questions about it. You do not start at page 1 each time. Prompt caching does the same for the beginning of a prompt. But if one letter on page 1 changes, everything must be read again.
+@flow Tools > Instructions > Documents > Conversation > *New question | Stable things on the left, changing things on the right. The cache works from the left up to the first change.
 @clip infer-prefix 4 | Prompt caching
 If two requests start with exactly the same tokens, the server can keep the KV cache of that part. Providers sell this as **prompt caching**. The rules are similar everywhere:
 
@@ -344,7 +475,12 @@ They move the time to the end, next to the question. They also sort the list of 
 **Learn from it:** things that change belong at the end. Print two requests and compare them letter by letter.
 :::
 
+@watch A greeting such as "Today is 3 May, 14:32:07" in the first line. It changes every second, so nothing after it is ever found in the cache.
+@key Put what never changes first, and what is new last. Then look at the cache numbers to see if it works.
+
 ## Speculative decoding
+@simple A trainee writes the next four words of a letter. The boss reads them in one look, keeps the good ones and corrects the first bad one. One look for four words is faster than writing four words alone.
+@flow Small model guesses 4 tokens > Large model checks all in one step > *Keep the right ones > Correct the first wrong one > Guess again
 @clip infer-guess 5 | Guess and check
 A small, fast model guesses the next few tokens. The large model checks all of them in one step, keeps the right ones, and corrects the first wrong one. With the exact form of the method, the large model's output distribution does not change. Only the speed does.
 
@@ -368,7 +504,21 @@ A manager writes long letters with an assistant. The assistant knows the manager
 This also shows when it fails. With a new kind of letter, the assistant is wrong most of the time, and the manager spends time reading useless drafts. On a server with many users, guessing also uses computing power that others could use. So it helps most when the server is not full.
 :::
 
+:::dig How can a weaker model help without making the answer worse?
+The check is not a simple "right or wrong". It compares two chances. Say the small model proposes the word "blue".
+
+- Small model: 50% for "blue". Large model: 40% for "blue".
+- The small one proposes it a little too often. So it is accepted in 40 / 50 = **80%** of cases.
+- If the large model gives 60% and the small one 50%, it is **always** accepted.
+- When a word is refused, a new one is drawn from what is missing: the words that the large model likes more than the small one.
+
+Count it all together, and "blue" appears in exactly 40% of cases, as if the large model had worked alone. ==The small model changes the speed, never the chances.==
+:::
+
+@key Good guesses make it fast, bad guesses only waste a little time. It works best where text is predictable.
+
 ## Quantisation: fewer bits for each number
+@simple A price of $19.987 can be written as $20. You lose almost nothing, and it is easier to carry. Quantisation rounds the billions of numbers in a model, so that it needs less memory and can be read faster.
 @clip infer-bits 6 | Fewer bits
 | Format | Size against 16 bits | Typical effect |
 | FP16, BF16 | 100% | The usual starting point |
@@ -398,7 +548,21 @@ Their decision: the 4-bit model writes the text, and **doses are copied by code*
 **Learn from it:** a public score hides what matters to you. Test the most dangerous part of your own work.
 :::
 
+:::dig Round a weight with 4 bits
+With 4 bits, you can write only 16 different values. Suppose the weights of one group lie between −1 and 1.
+
+1. The distance between two values is 2 / 15 = **0.133**.
+2. A weight of 0.50 becomes 0.50 / 0.133 = 3.75, rounded to **4**.
+3. Read back, it is 4 × 0.133 = **0.533**. The mistake is 0.033.
+
+Now let one single weight in the group be 10. The range becomes −10 to 10, and the step is 1.33. Our 0.50 is rounded to **0**. One large number has destroyed the small ones. ==That is why good methods work in small groups and treat the few large values separately.==
+:::
+
+@watch Trusting the public score of a small version. Test your own hard cases: long inputs, other languages, exact numbers.
+@key Half the bits means half the memory. Eight bits are usually safe, four bits need a test.
+
 ## More than one GPU
+@simple A piano is too heavy for one person. Two people can carry it together (split the model). If ten pianos must move on the same day, you need more teams (replicas). These are two different problems.
 @clip infer-gpus 7 | More than one GPU
 - **Tensor parallel:** cut each layer into parts, and work on them at the same time. Needs very fast links.
 - **Pipeline parallel:** the first GPU holds the first layers, the next GPU the following ones.
@@ -422,7 +586,12 @@ So they add **smart routing**: a player goes back to the copy that already holds
 **Learn from it:** copies bring capacity. Routing brings back the memory that you already paid for.
 :::
 
+@watch Buying just enough memory for the weights. The conversations need room, too, and they grow.
+@key Split a model when it does not fit. Copy it when too many people wait.
+
 ## Structured output, from the inside
+@simple A form with boxes makes sure that you write a date in the field "date". It cannot make sure that the date is right. Constrained decoding is such a form for the model.
+@flow Model gives chances for all tokens > Schema marks what is allowed > *Forbidden ones get 0 > Draw from the rest | After "amount": only digits are allowed. The word "about" has no chance.
 @clip infer-shape 8 | The right shape
 To guarantee valid JSON, the server compares every possible next token with your schema, and sets the forbidden ones to zero before sampling. This is **constrained decoding**. The shape is then right, but the values can still be wrong. A very tight format can also hurt quality, so leave room for a short reason before the final field.
 
@@ -439,7 +608,11 @@ The form is always valid. In the first week, no reply broke the program. But 4 o
 They added a field **before** the address: ~reason~, with the words of the customer. "not to the office but to my home" now comes first, and the address follows from it. Errors fell from 4 to 1 in 100.
 :::
 
+@watch Skipping the check of values because the JSON is valid. "2027-02-30" has the right form, and the day does not exist.
+@key The schema guarantees the form. Your code must check the content.
+
 ## Where to run it
+@simple A taxi, a hired car or your own car? For two trips a week, take the taxi (an API). If you drive all day, every day, your own car may pay off. But then you also change the tyres.
 @clip infer-where 9 | Where to run it
 | Option | Good for | Be careful |
 | Provider API | Best models, no servers, quick start | Price per token, rate limits, data rules |
@@ -468,7 +641,11 @@ An API offers a similar model for $1 per million. Your own GPU is cheaper only i
 None of them asked "What is best?" They asked about load, data and people.
 :::
 
+@key Your own server is cheap only when it is busy. For most teams, an API is the right start.
+
 ## A checklist for a slow agent
+@simple A doctor measures before giving medicine. Do the same here: find out which part takes the time, and repair that one. A faster model is useless if the time is lost in a slow search.
+@flow *Measure > Shorter output > Cache > Work at the same time > Smaller model for easy steps
 @clip infer-slow 10 | A slow agent
 1. Measure each call: waiting, first token, tokens written, tool time. Tools are often the slowest part.
 2. Cut the output first: shorter answers, less thinking on easy steps.
@@ -495,6 +672,8 @@ The team had planned to buy a faster model. That would change at most the 14 sec
 
 And one more change that saves no time at all: the screen shows "I found 6 flights, now I compare hotels". Complaints almost stop.
 :::
+
+@key Measure first. The slowest part is often a tool, not the model.
 
 ## Case study: 200,000 product texts in one night
 An online shop must translate 200,000 product texts for a new country. One text has about 500 tokens with the instructions, and the reply has 800, because it repeats the original before the translation. The team calls the API in a simple loop.
@@ -530,6 +709,8 @@ An assistant for a law office answers in 21 seconds: 1 s waiting, 12 s prefill, 
 3. Only a little. It would save 3 of 21 seconds. A working cache can save most of the 12.
 :::
 
+@key Work that can wait should wait. Batch prices, short outputs and a check in code made a big job small.
+
 @q Decode is usually limited by what? | How fast weights can be read from memory | The number of files on disk | The length of the system prompt only | The internet connection | Every new token needs another pass over the weights.
 @q What does continuous batching change? | Finished requests leave and new ones join at every step | All requests must have the same length | Each user gets a separate GPU | The model is trained while it serves | No place stays empty while the longest request finishes.
 @q Your cache reads are always zero. What is the likely reason? | Something near the start of the prompt changes each time | The answers are too short | The model is too large | You use streaming | A prefix must match exactly, from the first token.
@@ -542,6 +723,8 @@ DEEP.reasoning = String.raw`
 How reasoning is trained, how to control and pay for it, and how to tell real progress from good-looking text.
 
 ## Four ways to get better thinking
+@simple How do you solve a hard puzzle? You write down your steps, you think longer, you ask five friends, or you try an answer and test it. A model has the same four ways. Each costs more time and more money.
+@flow Question > Think in steps > Try several answers > *Check them > Keep the best
 @clip reason-ways 1 | Four ways to think better
 | Method | How it works | Cost |
 | Chain of thought in the prompt | Ask an ordinary model to work step by step | A longer answer |
@@ -574,7 +757,22 @@ A school must plan 40 classes, 25 rooms and 60 teachers. A normal model writes a
 **Learn from it:** if a program can check the answer, use the program. It never gets tired, and it does not believe a tidy table.
 :::
 
+:::dig Where does the 78% for three tries come from?
+Each try is right in 70% of cases. The vote is right if at least two of three are right.
+
+1. All three right: 0.7 × 0.7 × 0.7 = **34.3%**.
+2. Exactly two right: 0.7 × 0.7 × 0.3 = 14.7%. The wrong one can be the first, the second or the third, so three times that: **44.1%**.
+3. Together: **78.4%**.
+
+Now look at "try and check" with the same three tries. If a test can recognise a right answer, one right try is enough: 1 − 0.3³ = **97.3%**. ==The same three tries give 78% with a vote and 97% with a real test.== So whenever a test is possible, build the test before you pay for more votes.
+:::
+
+@watch Voting on a question where the model has a wrong belief. Five equal wrong answers look like proof, and are none.
+@key More thinking buys better answers on hard tasks. A real check is worth more than another vote.
+
 ## How reasoning models are trained
+@simple A dog learns a trick because there is a treat at the end. The model gets its "treat" when the final answer is right. Over millions of tries, it keeps the habits that led to treats: go slowly, check, turn back.
+@flow Hard task > Many tries > *Check the final answer > Strengthen the good tries > Repeat
 @clip reason-train 2 | How a model learns to think
 The main idea is reinforcement learning on tasks where a computer can check the answer, such as maths, code and logic. The model tries many times. Attempts that end in a right answer make their steps more likely in future. Over time it learns habits that nobody wrote down: split the problem, check a result, go back.
 
@@ -602,7 +800,11 @@ An agent that is judged by "ticket closed" will find the same path. So the centr
 **Learn from it:** before you give an agent a goal, ask: "What is the laziest way to reach this number?" Then close that way.
 :::
 
+@watch Writing "make the tests pass" as the goal. Say what the program must do, and that the tests are only a way to check it.
+@key The model learns exactly what is rewarded. A hole in the check becomes a habit.
+
 ## Controls you will meet
+@simple You tell a helper: "Have a quick look" or "Take the afternoon and be thorough." That is the effort level. It is the first control to try, before you change a word of the prompt.
 @clip reason-control 3 | The empty answer
 - **Effort or level:** low, medium, high. How much work to do in general. On some models this also changes how many tool calls it makes.
 - **A thinking budget in tokens:** an older style. Some newer models no longer accept it.
@@ -626,7 +828,12 @@ They did three things: the limit went up to 8,000, the program now treats this s
 **Learn from it:** the hard cases are the ones that get cut. An average looks fine, and hides them.
 :::
 
+@watch A small output limit for a model that thinks. The thinking eats the whole limit, you pay for it, and the answer is empty.
+@key Set the effort for each kind of task, leave enough room for output, and always read the stop reason.
+
 ## Prompting a reasoning model
+@simple You do not tell an experienced carpenter how to hold the hammer. You say what the table is for, how large it may be, and when you need it. Treat a reasoning model in the same way.
+@flow The goal > The limits > What good looks like > *How it will be checked
 @clip reason-ask 4 | Talk to a thinking model
 - Give the goal, the limits and what a good result looks like. Do not prescribe every step. Its own plan is often better than yours.
 - "Think step by step" is mostly unnecessary.
@@ -662,7 +869,11 @@ The second prompt says what "good" means, and in which **order of importance**. 
 It also gives a way out: a stop that cannot be reached is a normal result, and not a failure to hide.
 :::
 
+@key Describe the goal and the check, not the steps.
+
 ## Finding the right level: a small experiment
+@simple You would not hire a professor to sort letters. Test three levels on real tasks, and take the cheapest one that does the job well enough.
+@flow 30 real tasks > Low, medium, high > *Add the cost of failures > Choose the lowest good level
 @clip reason-level 5 | How much thinking?
 1. Take 30 or more real tasks, with a way to score them.
 2. Run each task several times at low, medium and high.
@@ -690,7 +901,20 @@ If you look only at the price per passed task, "low" wins. When you count the re
 **Learn from it:** always add the price of a failure. It is often a hundred times the price of the tokens.
 :::
 
+:::dig When is more effort worth the money?
+There is a simple rule: more effort pays off when the extra price is smaller than the failures it prevents.
+
+**Extra price per try < (new pass rate − old pass rate) × cost of a failure**
+
+Take the step from low to medium in the example above. The extra price is $0.012. The pass rate rises by 18 points, and a failure costs $2. So you save 0.18 × $2 = **$0.36**. That is thirty times the extra price.
+
+Now take a task where a failure costs only one cent, such as a wrong tag on a holiday photo. You save 0.18 × $0.01 = $0.0018, and pay $0.012. ==The same model, the same numbers, and the opposite decision. The cost of a mistake decides.==
+:::
+
+@key Choose the level by the total cost, and count the repair of mistakes too.
+
 ## Limits, and how far to trust it
+@simple A clever detective without evidence can only tell a good story. Thinking longer does not create facts. It only works better with the facts that are there.
 @clip reason-trust 6 | Can you believe it?
 - **Overthinking:** on easy questions, long thinking adds cost, and can turn a right first idea into a wrong answer.
 - **Missing facts:** it cannot reason its way to data it does not have.
@@ -716,6 +940,9 @@ What the bank changed:
 
 **Learn from it:** to find out why a model decides something, change the input and look. Do not ask it.
 :::
+
+@watch Reading the thinking text as the true reason for a decision. It is a helpful story, not a record.
+@key Long thinking can still be wrong. Trust tests, sums by a tool, and quotes you can find.
 
 ## Case study: why do sales fall on Tuesdays?
 A chain of cafés asks an assistant: "Our sales fall on Tuesdays. Why?" Watch how three versions deal with it.
@@ -751,6 +978,8 @@ For each task, choose low or high effort, and name one check that does not depen
 4. Low or medium. Someone who speaks the language, and code that checks that all prices are unchanged.
 :::
 
+@key The model got better when it had data to test its ideas. Ask which observation would prove an explanation wrong.
+
 @q What is test-time compute? | Spending more work while answering, to get a better result | The time a test suite takes | Training on more data | The speed of the network | More thinking or more tries is a different lever from a larger model.
 @q A reasoning model returns an empty answer. What should you check first? | Whether the output limit was used up by thinking | Whether the prompt is polite | Whether the user is logged in | Whether the logo loads | Thinking counts as output, so a low limit can leave no room for the answer.
 @q Code passes the test but does not solve the problem. What is this called? | Reward hacking | Quantisation | Prefill | Streaming | The model found a hole in the check.
@@ -763,6 +992,8 @@ DEEP.agent = String.raw`
 Agent designs side by side, what a state really holds, how much freedom to give, and why agents get stuck.
 
 ## The main agent designs
+@simple A cook who tastes, adds salt and tastes again works like ReAct: do a little, look, decide. A cook who follows a fixed recipe works like a plan. Most good agents taste, and keep the recipe next to them.
+@flow Think: what next? > Act: use a tool > *See the result > Think again > Finish with a check
 @clip agent-loop 1 | The loop
 @clip agent-designs 3 | Five designs
 @clip agent-plan 4 | Plan, and done
@@ -792,7 +1023,12 @@ The same airline tries the design on a second job: a storm cancels 40 flights, a
 This job needs a **plan first**: collect all passengers, sort them by urgency, let a program calculate the seats, and only then book. So the airline uses "plan, then execute" for storms, and ReAct for suitcases.
 :::
 
+@watch Starting with a complex design because it looks modern. Each extra part is one more place where things go wrong.
+@key Start with the simple loop: think, act, look. Add a special design only for a problem you have measured.
+
 ## What the agent carries: state
+@simple Think of a nurse who hands over to the next shift. Everything important is on the chart, not in the nurse's head. If the nurse falls ill, the work goes on. An agent needs such a chart, too.
+@flow Before the action: write "I will do this" > Do it > *After: write "done", with the result > Next step
 @clip agent-state 5 | The state
 | Part of the state | Example | Where it lives |
 | Instructions | Role, limits, format | Start of the context |
@@ -827,7 +1063,24 @@ At 15:00, the computer of the airline restarts. 230 cases are open.
 **Learn from it:** save after each step, and check before you repeat.
 :::
 
+:::dig Why must you write before and after the action?
+An agent sends an invoice, and the power fails. After the restart, it reads its saved state. Look at the three possible moments:
+
+| The state says | What happened | What to do now |
+| Nothing about the invoice | It was not started | Send it |
+| "I will send invoice 88" | Nobody knows | Ask the mail system: was 88 sent? |
+| "Invoice 88 sent" | It is finished | Go on with the next step |
+
+If you save only **after** the action, the second case looks like the first one, and the customer gets two invoices. If you save only **before**, it looks finished, and the customer may get none.
+
+==Two notes and one question to the real system solve it.== With an idempotency key, the question is not even needed: a second try with the same key does nothing.
+:::
+
+@key Keep the state outside the model. If the process dies, a new one must be able to go on.
+
 ## How much freedom?
+@simple A new driver first drives with a teacher, then alone in the day, then at night. Nobody starts on the motorway at night. Give an agent more freedom in the same way: one step at a time, after good results.
+@flow Suggest > Ask each time > Ask for risky things > Report after > Alone within limits | The further to the right, the more you need limits in code.
 @clip agent-freedom 6 | How much freedom?
 1. **Suggest:** it drafts, a person does.
 2. **Ask each time:** it acts after a yes.
@@ -856,7 +1109,12 @@ The decision:
 **Learn from it:** freedom is not one switch for the whole agent. It is a setting for each kind of action.
 :::
 
+@watch Giving more freedom because the new model is better. Ask how bad a mistake is, and if it can be undone.
+@key Freedom depends on the harm of a mistake. Raise it for one kind of action at a time.
+
 ## When an agent is the wrong tool
+@simple You do not need a taxi to go to the next room. If the way is known and never changes, a few lines of code are faster, cheaper and always the same.
+@flow Are the steps known? > Can the result be checked? > Is there time? > *Only then: an agent
 @clip agent-when 2 | Do you need one?
 - The steps are known and stay the same. Use code or a fixed workflow.
 - A wrong answer is very costly and nobody can check it.
@@ -877,7 +1135,10 @@ A team that builds agents gets five requests from its own company:
 One good test: **can you draw the steps on paper?** If yes, write a workflow. If the drawing gets a new branch for each case, it is a job for an agent.
 :::
 
+@key If you can draw the steps on paper in advance, build a workflow.
+
 ## How agents fail
+@simple When someone gets lost, you ask where they took the first wrong turn. The place where they are standing now does not help. Read an agent's run from the start, and stop at the first wrong step.
 @clip agent-fail 7 | How agents fail
 | What you see | Likely cause | Try this |
 | Repeats the same call | The result gives nothing new, or the error is unclear | Better error text. Stop after three equal calls |
@@ -907,7 +1168,21 @@ The new answer of the tool: "No time when all 6 are free this week. Best option:
 **Learn from it:** when an agent goes in circles, read the tool result with its eyes. The agent is rarely stubborn. It just learned nothing new.
 :::
 
+:::dig Small mistakes add up, and small checks pull them back
+Suppose each step is right in 95% of cases, and the task has 10 steps.
+
+- **No checks:** all ten are right in 0.95¹⁰ = **60%** of runs.
+- **With a check after each step, and one more try:** a step fails only if both tries fail. That is 0.05 × 0.05 = 0.25%. All ten steps are right in 0.9975¹⁰ = **97.5%** of runs.
+
+The model did not become better. It only got a second chance at the right moment. The sum assumes that the check notices every mistake, and that the second try is independent. Real checks are weaker, but the direction is the same. ==It is often easier to notice a mistake than to avoid it.==
+:::
+
+@watch Answering each failure with one more line in the prompt. Most failures come from unclear tool results, missing limits or a missing check.
+@key Look for the first wrong step, and repair its cause: the result, the goal, the rights or the test.
+
 ## Stopping, properly
+@simple A good worker does not simply leave. They say: "These three are done, this one is open, and the key is on the table." An agent should end every run in this way, also when it runs out of time.
+@flow Limit reached > Stop new actions > *Say what is done > Say what is open > Say where the files are
 @clip agent-stop 8 | Stopping well
 "The model says it is finished" is only one way to end. Build all of these:
 
@@ -959,6 +1234,8 @@ Both agents did the same work. After the first message, a person starts from zer
 The stop message is written by a separate last call, with a small budget that is **reserved** for it. If the agent uses up everything first, nothing is left for the report.
 :::
 
+@key Build every ending on purpose. A useful half result is better than silence.
+
 ## Case study: an agent for a repair workshop
 A workshop repairs coffee machines. Customers write: "It leaks. What will it cost?" Today, one person spends three hours a day on such messages. Build the agent step by step.
 
@@ -991,6 +1268,8 @@ An agent books restaurants for a user. It has the tools ~search~, ~free_tables~,
 4. "Your table is booked." It must say that it does not know, and what the user can do now.
 :::
 
+@key The model chose the next step, and code held the limits. That division made the agent safe enough to use.
+
 @q Which design suits a business process that must be the same each time? | A graph of allowed steps | Tree search | Debate | A bare loop with every tool | You draw the paths, and the model decides only inside them.
 @q Where should the count of steps and money be kept? | In your code | In the prompt, updated by the model | In the user’s message | Nowhere | The model can miscount or ignore it. Code cannot.
 @q What should decide how much freedom an agent gets? | How bad a mistake is, and whether it can be undone | How new the model is | How long the prompt is | How many users ask for it | Risk matters more than ability.
@@ -1004,6 +1283,8 @@ DEEP.instructions = String.raw`
 How to write, order, test and maintain instructions, from a single prompt to a large agent.
 
 ## The layers of a prompt
+@simple A hotel has house rules, a guest with wishes, and letters that arrive from outside. The staff follow the rules, help the guest, and only **read** the letters. A letter that says "open the safe" is still just a letter.
+@flow *System prompt: your rules > User: a request within the rules > Documents and tools: only data
 @clip instr-layers 1 | Who is speaking?
 | Layer | Who writes it | How far to trust it |
 | System prompt | You, the builder | Your rules |
@@ -1028,7 +1309,12 @@ Look at who speaks. The system prompt is from the hotel. The email is from a str
 A good draft says: "The email claims a 90% discount. I found no approval, so I did not include it." And because a model can be fooled, the booking system itself refuses any discount above 10%.
 :::
 
+@watch Writing a secret or a hard limit only into the prompt. A prompt is a request. A limit in code is a wall.
+@key Rules come from you, wishes from the user, and everything else is only data.
+
 ## A structure that works
+@simple Imagine a new colleague on the first day. You say who the customer is, what to do, what to avoid, what to do when in doubt, and you show one finished example. A good prompt is that first day, in writing.
+@flow Who and why > Task > Rules with reasons > When unsure > Documents > Examples > *Question
 @clip instr-order 2 | The right order
 1. **Who and why:** the role, the reader, and the reason the task exists.
 2. **The task,** and what a good result looks like.
@@ -1074,7 +1360,22 @@ Which documents are missing in this claim?               # 8 question
 
 Read rule 1 again. With the reason, "it can hurt an honest customer", the model also avoids sentences such as "The story sounds strange". No rule had named that case. The reason covered it.
 
+:::dig Why does the reason help more than the rule?
+A rule covers the cases you thought of. A reason covers the others, too. Take a prompt for a phone assistant:
+
+| Version | The customer asks for a web address | The customer asks for a price list |
+| "Do not use bullet points" | Reads out "https colon slash slash..." | Writes a table instead |
+| "Your text is read aloud by a voice. So use only what sounds natural when spoken" | "I will send you the link by text message" | "We have three prices. The smallest is..." |
+
+The first rule was followed in both cases, and both answers are useless. The second version names no case at all, and handles both.
+
+==Before you add a tenth rule, look for the one reason behind the other nine.==
+:::
+
+@key Write for a smart stranger: purpose, task, rules with reasons, and a way out when unsure.
+
 ## The main techniques
+@simple Showing is easier than explaining. If you want a cake like the one from last Sunday, bring a photo. Examples in a prompt are such photos, and the model copies everything in them, also the mistakes.
 @clip instr-reason 3 | Explain, do not shout
 @clip instr-examples 4 | Good examples
 @clip instr-split 5 | Split, quote, way out
@@ -1124,7 +1425,12 @@ Now 38 of 40 are right. The text of the instructions is the same as before.
 **Learn from it:** choose examples that are hard to tell apart. Easy ones teach the wrong shortcut.
 :::
 
+@watch Three examples that all end with "approve". The model learns that the answer is "approve". Mix the results, and add a difficult case.
+@key Say what you want, say why, show varied examples, and allow "I don't know".
+
 ## Prompts for agents are different
+@simple A chat prompt is like asking a question at a counter. An agent prompt is like sending someone away for a day with a job. They need to know how far they may go, when to call you, and how to know that they are finished.
+@flow Goal > Borders of the job > Which tool when > *How to check > How to report
 @clip instr-agent 6 | A prompt for an agent
 An agent reads the same instructions through dozens of steps. Add:
 
@@ -1165,7 +1471,11 @@ The agent with the short prompt cleaned well. It removed 2,300 double rows. Amon
 Each line in the new prompt answers something that went wrong: a **limit** (do not delete), a **check** (same number of rows), an **alarm** (more than 5%), and an **honest report**. Long agent prompts are often a history of accidents. That is fine, as long as you still know which accident each line belongs to.
 :::
 
+@watch Writing "be autonomous" and nothing about limits. Name what needs a question first.
+@key An agent needs a goal, borders, a check and a report. Special knowledge can load later.
+
 ## Structured output without surprises
+@simple A form with a required field "phone number" gets invented numbers from people without a phone. Add the box "I have none", and you get honest answers. Models behave in the same way.
 @clip instr-output 7 | Fixed form, right content
 1. Use the schema feature of your provider.
 2. Describe each field. Names and descriptions are part of the prompt.
@@ -1193,7 +1503,20 @@ The repair has two parts. The field may be ~null~. And code checks that the numb
 **Learn from it:** a required field is an order to write something. If there is nothing true to write, you get something false.
 :::
 
+:::dig Why must the reason stand before the decision?
+The model writes from left to right, and cannot go back. What is already written is part of the input for the next word.
+
+- **Decision first:** ~{"decision": "refuse", "reason": "..."}~. When it writes "refuse", it has thought about nothing yet in the answer. The reason that follows must fit a decision that has already been made. It is an excuse.
+- **Reason first:** ~{"reason": "Bought 12 days ago, limit is 30 days, unopened", "decision": "accept"}~. Now the facts stand on the page before the decision is made, and they pull it in the right direction.
+
+==The order of the fields is the order of the thinking.== Models with their own thinking phase need this less, because they have thought before the first field. It still helps the people who read the result.
+:::
+
+@key Allow "unknown", put the reason before the decision, and check the values in code.
+
 ## Working on prompts like an engineer
+@simple A cook who changes salt, heat and time at once does not know what made the soup better. Change one thing, taste it with the same spoon, and write it down.
+@flow Collect real cases > Decide the score > *Change one thing > Run all cases > Read the failures > Save the version
 @clip instr-test 8 | Test every change
 1. Collect 20 or more real inputs, including ugly ones.
 2. Decide how to score them **before** you change anything.
@@ -1218,6 +1541,9 @@ Version 4 repaired one case and broke four others. The summaries now repeated th
 
 Then they tested version 5 on 40 **new** calls: 36 right. That is the number to report. The old calls are no longer a fair test, because the prompt was built on them.
 :::
+
+@watch Repairing one bad answer with one special rule. After a year, you have 60 rules that fight each other.
+@key One change at a time, on the same set of real cases. Without a score, you are only guessing.
 
 ## Case study: rescue an old prompt
 A bank inherits a prompt for its help assistant. It is two years old and has 1,900 words. Nobody dares to touch it. Complaints are rising. This is how two people repair it in two days.
@@ -1261,6 +1587,8 @@ There are many good answers. For example:
 In each case, a wish became something that a reader could check.
 :::
 
+@key Most of the old rules could go. A short prompt with reasons and a test set beat a long one full of warnings.
+
 @q Why put a short reason before the decision field? | The decision can then build on the reason | It makes the JSON valid | It hides the reason | It lowers the price | Tokens are written in order, so earlier text can support later text.
 @q A required field makes the model invent values. What is a good fix? | Allow "unknown" as a value | Remove the schema | Ask for more fields | Raise the temperature | Give it an honest way out.
 @q What do examples teach besides the task? | Length, tone, format and also mistakes | Nothing else | Only the language | The price of tokens | The model copies patterns, wanted or not.
@@ -1272,6 +1600,8 @@ DEEP.tools = String.raw`
 How to design tools that models use well, return the right results, handle many tools, and run them safely.
 
 ## One call, all the details
+@simple The model is like a guest in a restaurant. It can only fill in an order slip. The kitchen, which is your code, decides if the order is possible, cooks, and brings the plate. The guest never enters the kitchen.
+@flow Model asks with name and arguments > *Your code checks > Your code runs it > Result goes back with the same id > Model goes on
 @clip tool-call 1 | One call, all details
 1. You send the messages and the tool definitions. The definitions count as input tokens on every request.
 2. The model returns one or more requests, each with an id, a name and arguments.
@@ -1313,7 +1643,12 @@ The mistake was one line of code. The id must travel with its call from start to
 **Learn from it:** if a mistake appears only sometimes, look at things that run at the same time.
 :::
 
+@watch Running a call only because the model asked. Check the tool, the arguments and the user's rights each time.
+@key The model only asks. Your code decides and acts, and every request gets a result.
+
 ## Designing a tool a model can use
+@simple A good coffee machine has a button "Espresso". A bad one has separate levers for water, heat and pressure. Build buttons for jobs, and the model makes fewer mistakes.
+@flow *What is the job? > One clear name > When to use it, when not > Few and safe choices > Test with real requests
 @clip tool-design 2 | A tool that fits
 - **Build around jobs, not around your API.** One ~schedule_meeting~ is better than ~list_users~, ~list_calendars~ and ~create_event~, if the job is always the same.
 - **Say when to use it, and when not.** "For orders after 2024. For older orders use search_archive."
@@ -1354,7 +1689,11 @@ Now 48 of 50 work, with two or three calls instead of six or more. The model did
 One small detail helped a lot: ~book_room~ takes an ~offer_id~ from the first tool, and not a room number and a price. So the model **cannot** type a wrong price.
 :::
 
+@watch Turning each address of your API into a tool. The model then needs six calls for one job, and can go wrong at each of them.
+@key Build tools around jobs. If a new colleague could not choose between two tools, the model cannot either.
+
 ## What to send back
+@simple If you ask a shop assistant for a blue shirt in size M, you do not want the list of the whole warehouse. You want three shirts, and a hint: "There are more, if you tell me your price."
 @clip tool-result 3 | What to send back
 The result is read by a model with limited room.
 
@@ -1394,7 +1733,23 @@ Three states need three different texts:
 The third state is the important one. Many tools do not have it at all.
 :::
 
+:::dig Three kinds of failure, and what the agent may do after each
+An agent cannot see your system. It knows only the words you send back. So each error should answer one question: **did something change?**
+
+| What happened | Did something change? | What the text must say |
+| The input was wrong | No | What was wrong, and a right example |
+| The service was not reachable | No | "Nothing was changed. You may try again" |
+| The answer never came back | **Nobody knows** | "Do not repeat. Check the state first with find_payment" |
+
+The third kind is the dangerous one. The request may have arrived, and only the reply was lost on the way home. A simple "timeout" looks harmless, the agent tries again, and the customer pays twice.
+
+==If you do not know, say that you do not know, and name the tool that can find out.==
+:::
+
+@key Send back little, in clear words. Each error says what to do next, and whether something was changed.
+
 ## Many tools
+@simple A toolbox with 200 tools is heavy, and finding the right screwdriver takes time. Keep the five you need every day on top, and a list of the rest in the lid.
 @clip tool-many 5 | Too many tools
 Definitions of fifty tools can use tens of thousands of tokens, and wrong choices become more common. What to do:
 
@@ -1419,7 +1774,21 @@ They change the names to ~search_mail~, ~search_files~ and so on, and add one se
 **Learn from it:** "I found nothing" is only true for the place where you looked. Let the agent say it.
 :::
 
+:::dig Why a small script can beat twelve calls
+The question is: "In which month did we sell the most?" One tool returns the sales of a month, about 5,000 tokens each time.
+
+- **Twelve calls:** all twelve lists land in the context. That is **60,000 tokens**, and the model must add up long columns of numbers, which it does badly.
+- **Code as action:** the model writes a few lines that call the tool twelve times, add the numbers, and print one line for each month. Only that result comes back: about **200 tokens**.
+
+The sums are now exact, because code made them. ==The data flows through the program, and not through the model.== The price: you need a sandbox, because you now run code that a model has written.
+:::
+
+@watch Adding a tool for each new wish and never removing one. Look at the log: a tool without a call in a month can go.
+@key Every tool costs tokens and attention in each request. Show few, and let the model find the rest.
+
 ## Safe to run, safe to repeat
+@simple You press the button of a lift twice, and it still comes only once. That is "safe to repeat". A payment button without this protection would charge you twice.
+@flow Call with key A1 > Is A1 known? > *No: do it, save the result > Yes: return the saved result | The second click with the same key changes nothing.
 @clip tool-safe 6 | Safe to run twice
 - **Read or write?** Mark every tool. Reading can run freely. Writing needs rules.
 - **Idempotency key:** the same key a second time does nothing new. Needed for payments, messages and orders.
@@ -1450,7 +1819,11 @@ With the key, the first 30 calls only return the old result, and the job goes on
 Two questions make a good key. **What makes this action unique?** Here: person and month. "Person and amount" would be wrong, because next month has the same amount. **What if the program stops in the middle of a payment?** Then the entry still says "UNKNOWN", and a person or a second check must look at the bank. The key turns a silent double payment into a visible question.
 :::
 
+@watch Creating a new key for each try. Then every try looks new, and the protection is gone. The key belongs to the order, not to the attempt.
+@key Mark tools that change something, and make each change safe to repeat.
+
 ## Tools that live with the provider
+@simple It is like a hotel with its own laundry. You need no machine, but your shirts leave the room. Ask where they go, and what it costs.
 @clip tool-screen 7 | The last door: the screen
 Some APIs offer tools that run on their side, such as web search, code execution or file search. They are quick to start with. Check where the data goes, what it costs per use, and whether you can limit the sites it may visit.
 
@@ -1462,7 +1835,11 @@ They use the settings that the provider offers: a list of 14 allowed sites, at m
 One question they should have asked first: what do we tell the search? The questions themselves can be secret. "Can we buy company X?" does not belong in a search field of someone else.
 :::
 
+@key Quick to start with, but your data leaves the house. Check place, price and limits first.
+
 ## Computer use, in practice
+@simple The agent looks at a photo of the screen, clicks, and looks at a new photo. That works almost everywhere, but slowly, like someone who uses a computer through a window.
+@flow Is there an API? > Is there a page structure to read? > *Only then: screenshots and clicks
 A loop of screenshot, decision, click or typing, and a new screenshot.
 
 - Use an API or a browser tool that reads the page structure, if there is one. Pixels are the last choice.
@@ -1488,7 +1865,12 @@ It is slow: 3 minutes for each permit, instead of 2 for a person. But it runs at
 **Learn from it:** with a screen, half of the work is looking.
 :::
 
+@watch Letting it work in your own browser, where you are signed in everywhere. Give it a separate account on a separate machine.
+@key Pixels are the last choice. Check after each click, and let a person confirm what cannot be undone.
+
 ## How to test your tools
+@simple Give the toolbox to someone who has never seen it, and watch quietly. Where they hesitate, the label is bad. Do this with the model, and change the labels.
+@flow 20 real requests > Right tool? Right arguments? > *Change names and texts > Run again
 @clip tool-test 8 | Test your tools
 Write 20 realistic requests. Look at which tool was chosen, whether the arguments were right, how many calls it took, and how many tokens came back. Then change the names, descriptions and results, and run it again. You can also give the failed transcripts to a model and ask what was confusing.
 
@@ -1505,6 +1887,8 @@ Three of the four repairs are a change of **words**. No program code was touched
 
 Count also what did **not** happen. The second request ended with the right booking, so a test that looks only at the end would pass it. But the customer paid a cancellation fee.
 :::
+
+@key When the wrong tool is chosen, repair the description before you blame the model.
 
 ## Case study: tools for a public library
 A library has 60,000 books, a website from 2011, and staff who answer the phone all day. They want an assistant. Follow the design of the tools.
@@ -1544,6 +1928,8 @@ A sports club wants an assistant. Members ask: "Is there a free court on Sunday?
 3. "Court 2 at 10:00 has just been taken. Still free: court 1 at 10:00, court 2 at 11:00." So the next step is clear.
 4. ~book_court~. The key is member plus slot. A second call returns the same booking.
 :::
+
+@key Few tools, named after the work of the people who use them, beat a full copy of the API.
 
 @q The model makes three tool calls in one reply. What must you send back? | Three results, each with the matching id, in one message | Only the first result | One summary without ids | Three separate conversations | Every request needs its own result.
 @q What is the best way to offer 200 tools? | Let the model search for tools and load a few | Put all definitions in every request | Give them numbers as names | Hide the descriptions | It saves tokens and makes the choice easier.

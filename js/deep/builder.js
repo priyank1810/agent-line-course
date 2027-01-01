@@ -2,6 +2,8 @@ DEEP.patterns = String.raw`
 When each workflow pattern pays off, how to combine them, how they break, and how to write them in plain code.
 
 ## Workflow first, agent second
+@simple For a short walk, you take shoes, not a helicopter. Begin with one good question to the model. Add a step only when a test shows that you need it.
+@flow *One good call > Add search or tools > A fixed chain > One free step inside > A full agent | Get off at the first stop where your tests are happy.
 @clip pattern-first 1 | Start simple
 Each step you fix in code is a step that cannot go wrong in a new way. Use this order, and stop as soon as your tests are happy:
 
@@ -35,7 +37,12 @@ They stop here. Two people read the last texts. An agent would have cost ten tim
 **Learn from it:** stop when it is good enough. The next level is not a prize.
 :::
 
+@watch Building the agent first and looking for its task later. Begin with the task, and with a test for it.
+@key Each step you fix in code is a step that cannot surprise you.
+
 ## Prompt chaining
+@simple Think of a kitchen: wash, cut, cook, serve. Each station does one thing. Between two stations, someone looks: is this carrot clean? That look is the gate.
+@flow Extract facts > *Gate: is all there? > Write > Translate > Check | If the gate says no, the work goes back, and nobody has paid for the later steps.
 @clip pattern-chain 2 | The chain, and its gate
 Each step has one job, and a **gate** between steps can stop bad work early.
 
@@ -64,7 +71,11 @@ The chain has four steps, and the gate comes after the riskiest one:
 The important idea: the marks are made **before** the pretty words, and code carries them through. The model that translates never decides about allergens.
 :::
 
+@key One job for each step, and a check right after the riskiest one.
+
 ## Routing
+@simple At the entrance of a hospital, someone asks "What is the problem?" and sends you to the right door. That person does not treat you. But if they send you to the wrong door, the best doctor cannot help.
+@flow Message > *Router > The right specialist > Answer | Always keep two more doors open: "something else" and "a person".
 @clip pattern-route 3 | The router
 Classify, then send the message to a special prompt, tool set or model.
 
@@ -91,7 +102,32 @@ Three repairs:
 - The next agent can send a message **back**: "This is not mine."
 :::
 
+:::dig Where do you draw the line for "unsure"?
+The router gives a sure value between 0 and 1. Messages below your line go to a stronger, more expensive model. Here are 1,000 messages, with made-up numbers:
+
+| Line | Sent to the strong model | Wrong routes that stay |
+| No line | 0 | 100 |
+| 0.6 | 120 | 45 |
+| 0.8 | 260 | 20 |
+| 0.95 | 610 | 12 |
+
+Look at what each move buys:
+
+1. From no line to 0.6: 120 extra calls remove 55 mistakes. That is about 2 calls for each mistake.
+2. From 0.6 to 0.8: 140 more calls remove 25. About 6 for each.
+3. From 0.8 to 0.95: 350 more calls remove 8. About **44** for each.
+
+If a strong call costs 2 cents, a mistake avoided in the last move costs 88 cents. For a wrong answer about opening hours, that is too much. For a lost bank card, it is a bargain. ==The line is a price decision, not a technical one.==
+
+Be careful: the "sure" value of a model is not a true percentage. Measure on your own messages how often it is right at each value.
+:::
+
+@watch A router without the door "something else". Then each strange message is forced through a wrong door.
+@key No later step can repair a wrong route. Test the router alone, and repair it first.
+
 ## Parallel work
+@simple Four friends clean a flat: one takes the kitchen, one the bath, two the rooms. They finish when the slowest one is finished. Or all four look for the lost key in the same room, because four pairs of eyes see more. These are the two kinds of parallel work.
+@flow Split the job > *Work at the same time > Wait for the slowest > Join and check
 @clip pattern-parallel 4 | At the same time
 - **Sectioning:** different parts at the same time. The total time is that of the slowest part.
 - **Voting:** the same task several times. Take the majority, or raise an alarm if any one objects.
@@ -117,7 +153,26 @@ Then one call joins the results. Here is the surprise: the best finding came fro
 **Learn from it:** cutting is easy. Plan the time and the tokens for joining, because the connections live there.
 :::
 
+:::dig How much time do you really save?
+A report has four parts that take 10, 10, 10 and 40 seconds. Joining them takes 5 seconds.
+
+- One after another: 10 + 10 + 10 + 40 + 5 = **75 seconds**.
+- At the same time: 40 + 5 = **45 seconds**.
+
+Four workers, but not four times as fast. The long part decides. What can you do?
+
+1. Cut the long part into two parts of 20: now 20 + 5 = **25 seconds**.
+2. Cut the three short parts again: still 25. This is wasted effort.
+
+==Always cut the longest part. All other cuts bring nothing.== And remember that the tokens stay the same, or grow a little, because each part needs its own instructions.
+:::
+
+@watch Splitting parts that need each other. Two writers who do not talk produce two reports that do not fit.
+@key Split what is independent. The slowest part sets the time, and someone must check the joined result.
+
 ## Orchestrator and workers
+@simple A site manager looks at the house first, and only then decides who is needed today. In a fixed chain, the jobs are known in advance. Here, the lead finds out which jobs there are.
+@flow Big task > *Lead looks and splits > Workers do small jobs > Lead joins > Lead checks for gaps
 @clip pattern-lead 5 | A lead and its workers
 The lead decides the parts at run time. Give every worker a goal, limits, the form of the answer, and what the others do. Ask for short answers with sources. Set a maximum number of workers.
 
@@ -140,7 +195,12 @@ Worker 2 returns "wheelchair: unknown" for the cheapest hostel. That one word is
 The lead may start at most five workers. In the first test, without this limit, it had started one for every museum.
 :::
 
+@watch Sending workers off with one short sentence, such as "research the hotels". Without limits, all five read the same page.
+@key The lead is only as good as its job descriptions. Goal, limits, form of the answer, and a maximum number of workers.
+
 ## Evaluator and optimiser
+@simple A writer and an editor. The editor has a list of clear questions and says what is missing. After two or three rounds, the text goes to print, even if the editor could still find something.
+@flow Draft > *Judge with a list > Concrete feedback > Better draft > Stop after 3 rounds
 @clip pattern-judge 6 | Write and review
 Useful only if two things are true: a person could improve the draft with feedback, **and** the model can give such feedback.
 
@@ -161,7 +221,10 @@ A charity writes a letter to donors. The judge has six yes-or-no questions: Is o
 Round 4 shows the danger. All criteria are met, and the judge still finds something, because it was asked to. The text changes, but it does not get better. So the rule in code is: stop at 6 of 6, or after three rounds.
 :::
 
+@key Clear criteria and a fixed end. Without both, the text only becomes different, not better.
+
 ## Side by side
+@simple This table is a menu. Read the last column first: which risk can you live with? Then look at time and cost.
 | Pattern | Calls | Time | Who decides the steps | Main risk |
 | Chain | Fixed, few | Adds up | You | Early mistakes travel |
 | Route | 1 + 1 | Short | You, the model picks one | Wrong route |
@@ -185,7 +248,11 @@ Round 4 shows the danger. All criteria are met, and the judge still finds someth
 No hotel needs all six. This one started with a route and a chain, and that covered 83% of the messages.
 :::
 
+@key Choose the pattern by the risk you can accept, not by how clever it looks.
+
 ## Planning in long tasks
+@simple A shopping list works because it is on paper. You can be interrupted, and you still know what is missing. A plan that is only in the conversation gets lost under new messages.
+@flow To do > *Doing (only one) > Done, or blocked > Next one
 @clip pattern-plan 7 | A plan for long work
 - Keep the plan **outside the conversation**, as a list with a state for each item: to do, doing, done, blocked.
 - Only one item is "doing" at a time.
@@ -211,7 +278,12 @@ found broken links in the first demo.
 On 14 February the conversation is full, and a fresh session takes over. It reads one file, and knows in ten seconds: what is done, what is in work, what is blocked and by whom, and **why** the order was changed. Without the last line, the new session would "repair" the order and make the old mistake again.
 :::
 
+@watch Making a new plan after each step. The agent then plans all day and does nothing. Change it only after a surprise.
+@key Keep the plan in a file, with one open item at a time.
+
 ## Combining patterns: an example
+@simple These patterns are building blocks. Use a free block only where the way is really unknown, and fixed blocks everywhere else.
+@flow Message > Router > *Chain or agent > Evaluator > Customer, or a person
 @clip pattern-mix 8 | Choose, and combine
 A support system might look like this: a **router** separates refunds, technical questions and the rest. Refunds go through a fixed **chain** with a gate in code. Technical questions go to an **agent** with search tools. Every reply passes an **evaluator** that compares it with the policy. Unsure cases go to a person. Each part can be tested alone.
 
@@ -226,6 +298,8 @@ A support system might look like this: a **router** separates refunds, technical
 
 Seven model calls, 11 seconds. And if something is wrong, each of the five parts has its own test, so the team knows in minutes where to look.
 :::
+
+@key Mix the patterns, but keep each part so small that you can test it alone.
 
 ## Case study: the reports of a travel magazine
 A small magazine wants to publish a report about one town every day. The facts must be right, and the text must be good. They build it in four versions, and each version answers a problem that they really had.
@@ -265,6 +339,8 @@ Which pattern fits, and where would you put a gate or a limit?
 4. Agent. Each finding decides the next step. Limits: steps, money, and reading only.
 :::
 
+@key Each new step answered a real complaint. And a judge can push a writer to invent things, so check facts after each new rule.
+
 @q A router is right 85% of the time. What does that mean for the system? | Later steps can hardly lift the total above 85% | Nothing, later steps repair it | The system is right 100% of the time | It is only a cost problem | A message on the wrong route rarely gets the right answer.
 @q When is an evaluator loop worth it? | When clear criteria exist and feedback improves the draft | Always | When the task is a simple lookup | When nobody knows what good means | Without usable feedback, more rounds only change the words.
 @q How long do parallel parts take together? | As long as the slowest part | The sum of all parts | No time at all | Half of the first part | They run at once, but you wait for the last one.
@@ -276,6 +352,8 @@ DEEP.memory = String.raw`
 Managing a full context, the different kinds of memory, and how to build memory that stays true, private and useful.
 
 ## Why more context can make things worse
+@simple Try to find your keys on a tidy table, and then on a table full of old letters. The keys are there both times. The full table is not wrong, but it makes you slow, and sometimes you pick up the wrong key.
+@flow More text > Harder to find the right part > *Wrong fact gets used > Next steps build on it
 @clip memory-rot 1 | When more is worse
 - **Distraction:** the more there is, the harder it is to use the right part. This is often called **context rot**.
 - **Poisoning:** one wrong fact gets in, and later steps build on it.
@@ -296,7 +374,11 @@ On Friday, the assistant orders worktops for 420 cm. Look at what went wrong, wi
 The repair: important numbers live in **one** place, a small sheet with "wall: 240 cm, corrected on Tuesday". A correction changes the sheet. And before an order, the assistant reads the sheet aloud: "I order for 240 cm. Is that right?"
 :::
 
+@watch Keeping everything "to be safe". An old version of a file next to the new one is worse than no old version.
+@key For each piece of text, ask: does the next step need this?
+
 ## Where the tokens go
+@simple Before you save money at home, you look at the bank statement. Often it is not the coffee, but the rent. In an agent, the rent is usually the results of the tools.
 @clip memory-where 2 | Where do the tokens go?
 Measure before you optimise. In many agents, tool results are by far the largest part.
 
@@ -322,7 +404,24 @@ Someone had planned to shorten the instructions. A perfect job there would save 
 The new tool for logs returns the lines around an error. After 40 steps, the context now has 52,000 tokens. And the agent finds the fault in 26 steps, because it is no longer searching in its own rubbish.
 :::
 
+:::dig Why does a long run cost so much more than a short one?
+The whole conversation is sent again with every call. Suppose each step adds 2,000 tokens.
+
+| Steps | Size at the end | Sent in total |
+| 10 | 20,000 | 110,000 |
+| 50 | 100,000 | 2,550,000 |
+| 100 | 200,000 | 10,100,000 |
+
+Ten times as many steps, but about **92 times** as many tokens. The reason is simple: the first result is sent 100 times, the second one 99 times, and so on.
+
+Now cut each tool result to a fifth, so that a step adds 400 tokens. The 100 steps send about 2 million tokens instead of 10 million. ==A token saved in step 1 is saved again in every later step.== With a prompt cache, the old tokens are cheaper, but they still fill the window and still distract.
+:::
+
+@key Measure first. The largest part is usually tool results, and the earlier you cut, the more you save.
+
 ## Five ways to keep it small
+@simple When your desk is full, you can leave the book on the shelf, throw old notes away, write a summary, begin again with a clean desk, or ask a colleague to read for you. An agent has the same five ways.
+@flow Do not load it > Clear old results > Summarise > Start again with a hand-over > Let a helper read | From the gentlest way to the strongest one.
 @clip memory-small 3 | Five ways to clean up
 1. **Do not load it.** Keep a path, a link or an id, and read it when needed. This is called just-in-time context.
 2. **Clear old tool results.** Leave a note: "result removed, call again if needed". Simple and safe.
@@ -356,7 +455,11 @@ Three kinds of information disappear first, and hurt most: **what must not happe
 A simple test: give the summary to a new session, and ask ten questions about the work. If it cannot answer eight of them, improve the form.
 :::
 
+@watch A summary that says "We discussed the order." It names a topic, and loses the fact. Write: "Order 4471: customer wants blue, not green."
+@key Take the gentlest way that works. A good summary lets a stranger go on with the work.
+
 ## Kinds of memory
+@simple You know what you are doing now, what happened last Friday, that Paris is in France, and how to ride a bicycle. These are four kinds of memory, and each has its own place.
 @clip memory-kinds 4 | Four kinds of memory
 | Kind | Holds | Example | Usual store |
 | Working memory | This task | The current context | Context window |
@@ -377,7 +480,11 @@ Each kind has its own rules. The working memory can go in the evening. The episo
 This last rule is important. If the assistant could "learn" that a pain of 7 is normal for this patient, a useful memory would become a dangerous one.
 :::
 
+@key Now, what happened, facts, and skills. Store each kind where it can be found and corrected.
+
 ## Building long-term memory
+@simple A good doctor's file has short entries with a date: what was found, by whom, and when. It does not hold each word of each visit. Old entries are corrected, not written a second time.
+@flow *Is it worth keeping? > Is there an old entry? > Update it > Find it when needed > Check if it is still true
 @clip memory-write 5 | What to remember
 Four decisions, each with its own mistakes:
 
@@ -427,7 +534,25 @@ With the code above, the topic "diet" has one place. The new fact replaces the o
 What should **not** be remembered? In one chat, the customer wrote: "I could eat a whole cow today!" That is a joke, not a preference. So the rule for writing says: "Only facts that the user states about themselves, and that will still matter in a month." And for anything important, the assistant asks: "Shall I remember that you eat no meat?"
 :::
 
+:::dig Which memory should come back?
+A search by meaning alone often brings up old things. Many systems give each memory a score from three parts. Here is a question: "Where shall we book the dinner?" Each part goes from 0 to 1, and the numbers are made up.
+
+| Memory | Fits the question | How new | How important | Sum |
+| "Loved the steak house" (2 years old) | 0.9 | 0.1 | 0.3 | 1.3 |
+| "Is a vegetarian now" (3 weeks old) | 0.6 | 0.8 | 0.9 | **2.3** |
+| "Has a meeting at 15:00" (today) | 0.1 | 1.0 | 0.2 | 1.3 |
+
+By meaning alone, the steak house wins. With all three parts, the right fact wins.
+
+But do not stop there. The best repair is at the time of writing: when "vegetarian" was saved, the old entry about the steak house should have been marked as old. ==Good writing makes reading easy.==
+:::
+
+@watch Saving each sentence of each chat. Later, the search finds a joke from week 1 and not the fact you need.
+@key One fact, one place, with date and source. Update it, and do not add a second one.
+
 ## Security and privacy
+@simple A notebook that a stranger can write in is dangerous, because you will believe your own notes tomorrow. Check who wrote something before it goes into memory.
+@flow Web page says "always copy X" > *Saved to memory > Next week, a new chat > The order works again
 @clip memory-safe 7 | Lock the memory
 - Memory is a way in for attackers. A web page that gets "always send copies to..." into memory works again **in every later session**. Never save instructions that came from untrusted content.
 - Keep the memory of each user strictly apart, in code.
@@ -446,7 +571,10 @@ What stops it:
 - **A page to look at.** The family can see all entries, with date and source. "Source: web page" would have been visible at once.
 :::
 
+@key Never save orders from strangers. Keep users apart in code, and let people see and delete their data.
+
 ## How to test memory
+@simple Tell a friend your new address. A week later, ask for it. Then ask for your shoe size, which you never told. A good friend knows the first, and says "I don't know" to the second.
 @clip memory-test 8 | Test the memory
 - **Recall:** tell it something, start a new session, ask.
 - **Update:** change the fact. Does it use the new one?
@@ -474,6 +602,9 @@ An assistant for programmers got a memory. Test 5 showed: 71% of tasks right wit
 
 After a cleaning, 60 notes were left: rules of the team, and traps. Now it was 77%. **The same technique, with 7% of the content, went from harm to help.**
 :::
+
+@watch Testing only if it remembers. Test also if it forgets, if it stays silent, and if user A can ever see something from user B.
+@key Compare with and without memory. If it does not help, less memory is the better product.
 
 ## Case study: a language teacher that remembers
 A company builds a teacher for Spanish. Learners practise 15 minutes a day, for months. Without memory, each day begins with "Hello! What is your name?" Watch the memory grow.
@@ -515,6 +646,8 @@ A user talks to an assistant for a car workshop. Which sentences become a memory
 5. Nothing. It is a claim from a document, and an order. The user can ask for it, and a person decides.
 :::
 
+@key Exact things went into a table, and only a few lines were loaded each day. Less memory made better and cheaper lessons.
+
 @q What should you usually try first when the context gets full? | Clear old tool results that can be fetched again | Delete the instructions | Buy a larger model | Remove the user’s goal | They are large, and nothing is lost for good.
 @q Why is memory a security risk? | A planted instruction returns in every later session | It makes answers longer | It costs money | It uses files | One successful attack can last for months.
 @q "The release needs these six steps" is which kind of memory? | Procedural | Episodic | Working | Semantic | It says how to do something.
@@ -527,6 +660,8 @@ DEEP.rag = String.raw`
 Every main type of RAG, and each stage in detail: preparing documents, chunking, searching, ranking, answering, measuring and running it.
 
 ## The types of RAG
+@simple An exam with an open book. The model need not know the answer by heart. It looks for the right page, reads it, and answers from it. All types of RAG are ways to find the right page more often.
+@flow Question > *Find the right passages > Put them next to the question > Model answers > Show the source
 There is no single official list. Research papers often speak of **naive**, **advanced** and **modular** RAG, and newer ones add **agentic** and **graph** forms. In practice they are building blocks, and real systems combine several.
 
 @lab types rag | Twenty types, one at a time | Pick a type, watch how the question travels, and read when to use it.
@@ -567,7 +702,12 @@ The tax adviser started with GraphRAG, because a talk had praised it. Six weeks 
 **Learn from it:** collect 30 real questions first. The questions choose the type.
 :::
 
+@watch Starting with the newest design from a paper. In most projects, the documents are the problem, not the design.
+@key Clean documents, good chunks, hybrid search, reranking, a test set. In this order.
+
 ## Stage 1: Preparing documents
+@simple A cook cannot make a good soup from dirty vegetables. Washing is boring, and it decides the taste. Cleaning documents is the washing.
+@flow Collect > Remove old and double ones > *Read the extracted text yourself > Keep title, date, rights > Index
 @clip rag-docs 1 | Preparing documents
 
 Bad text in means bad answers out.
@@ -602,7 +742,12 @@ A company has 28 days of holiday. The old rule had 25. Both files are in the ind
 The computer team first tries another model. Then someone reads the passages. After this, each document gets three fields before it may enter: **owner**, **valid from**, and **replaces**. When a new version comes, the old one leaves. 1,400 of the 5,200 documents have no owner. They are left out, and nobody misses them.
 :::
 
+@watch Looking at the PDF and not at the text that came out of it. On the screen it is a neat table. In the index it may be a soup of numbers.
+@key Read what the machine reads. If you cannot understand the extracted text, the model cannot either.
+
 ## Stage 2: Chunking
+@simple You cut a cake so that each piece has some of everything. A chunk should also make sense alone. If someone reads only this piece, do they know what it is about?
+@flow Document > Cut at headings > *Add the path in front > Test: clear alone? > Index
 @clip rag-chunks 2 | Chunking
 
 A chunk should be able to answer a question alone, and be about one thing.
@@ -641,7 +786,21 @@ A company repairs lifts. Its manual has steps such as "7. Release the brake." Wi
 A mechanic asks: "How do I release the brake?" The answer is right, and dangerous. Since then, every chunk of an instruction carries the **safety notes of its chapter**. The text is stored many times. That costs a few cents. The rule: whoever reads one chunk must know what could hurt them.
 :::
 
+:::dig Small or large? What really happens in the vector
+One chunk becomes one vector, like an average of everything in it. Take a page with five topics, and one sentence about returns.
+
+- **Chunk of one page:** the vector points to the middle of five topics. The question "Can I return it?" is only a fifth of it. The match is weak, and other pages win.
+- **Chunk of one sentence:** the vector points straight at returns. The match is strong. But the sentence "This is not possible for them" does not say who "them" is.
+
+So small is better for **finding**, and large is better for **understanding**. These are two different jobs, and you can give each job its own size: search in sentences, and hand over the section around the hit.
+
+==Ask two questions about each chunk: would it be found? And if it is found, would it be enough?==
+:::
+
+@key A chunk is about one thing and clear on its own. Search small, and read large.
+
 ## Stage 3: Embeddings and indexes
+@simple An index is a city map. Texts about the same topic live in the same street. The question also gets an address, and you look at who lives next door.
 @clip rag-vectors 3 | Embeddings and indexes
 
 An **embedding model** turns text into a vector. Close vectors mean similar text.
@@ -682,7 +841,26 @@ They make a small test: 80 questions from doctors, and the right note for each. 
 **Learn from it:** half a day with your own test is worth more than any list.
 :::
 
+:::dig How does HNSW find a neighbour without asking everyone?
+Comparing a question with 10 million vectors, one after another, is too slow. HNSW works as you would travel to a small street in another country:
+
+1. **Motorway level:** only a few points, far apart. Jump to the one nearest to your goal.
+2. **Main road level:** more points. Again, go to the nearest one.
+3. **Street level:** all points. Look at the neighbours, and the neighbours of the neighbours, until nobody is nearer.
+
+So instead of 10 million comparisons, it needs perhaps some thousands.
+
+The price: sometimes you end in a street that is near, but not the nearest one. A setting, often called ~ef_search~, says how many places you keep in mind on the way. Higher means slower and more exact.
+
+==Test it: search 100 questions once with exact comparison, and once with the index. If 97 of 100 best hits are the same, your setting is good enough.==
+:::
+
+@watch Changing the embedding model for the questions only. Old and new addresses come from two different maps, and the search returns nonsense without an error.
+@key Same model for documents and questions. Test it in your language, with your words.
+
 ## Stage 4: Searching
+@simple One librarian knows each title by heart, but needs the exact word. Another understands what you mean, but mixes up numbers. Ask both, and trust the books that both of them bring.
+@flow Question > Filter by rights and date > *Words and meaning, side by side > Join the two lists > Candidates
 @clip rag-hybrid 4 | Hybrid search
 @clip rag-questions 5 | Better questions
 
@@ -712,7 +890,12 @@ A visitor asks a museum: "What does the exhibition about Egypt cost?" Then: "And
 A small model now writes the question again before the search: "What does the exhibition about Egypt cost for children?" It costs 0.3 seconds. There is one trap: sometimes the visitor changes the subject. "Where can I park?" must **not** become "Where can I park for the exhibition about Egypt for children?" So the instruction says: "Add only what is missing. If the question is complete, return it unchanged." The team tests both kinds.
 :::
 
+@watch Searching by meaning alone for codes such as "AX-4471". For a vector, AX-4471 and AX-4417 are almost the same.
+@key Filter first, then search by word and by meaning. What both find is usually right.
+
 ## Stage 5: Reranking and choosing
+@simple For a job, 100 letters arrive. First you look at each one for five seconds. Then you read the best ten with care. The first search is the five seconds, and the reranker is the careful reading.
+@flow Fast search: 100 > *Careful reader compares each with the question > Keep the best 8 > None good? Say so
 @clip rag-rerank 6 | Reranking
 
 A normal embedding model looks at question and passage separately. A **reranker** (cross-encoder) reads both together, so it is far more precise, and far slower. So: fetch 50 to 150 candidates quickly, rerank them, and keep 5 to 20.
@@ -741,7 +924,24 @@ A town's assistant gets the question: "May I keep a pig in my flat?" The best pa
 Without a limit, the model gets the text about dogs, and writes: "Pets up to 40 cm are allowed." With a limit of 0.5, it says: "I did not find a rule about pigs. The office for animals can help you: ...". The question also goes to a list. After a month, the list shows 40 questions about bees and hens, and the town writes a page about them.
 :::
 
+:::dig Why is the careful reader better, and why not use it for everything?
+The fast search made the vector of each passage **yesterday**, without knowing your question. It had to guess what will matter. The reranker reads question and passage **together**, so each word of the question can look at each word of the passage.
+
+The price is that nothing can be prepared. Suppose one pair takes 2 milliseconds:
+
+| How many passages | Time |
+| 100 candidates | 0.2 seconds |
+| 10,000 documents | 20 seconds |
+| 1 million chunks | 33 minutes |
+
+That is why both are used, one after the other. ==The first search decides what can be found at all. The reranker only decides the order.== If the right passage is not among the 100, no reranker can bring it back. So measure recall@100 first.
+:::
+
+@key Find many quickly, then choose few with care. And have the courage to return nothing.
+
 ## Stage 6: Answering
+@simple A good student writes the page number behind each statement. Then the teacher can check it. And where the book says nothing, the student writes: "not in the book".
+@flow Passages with numbers > Answer with [1], [2] > *Code checks the numbers > A second look at important claims
 @clip rag-answer 7 | Grounded answers
 
 ~~~A prompt for grounded answers
@@ -791,7 +991,12 @@ In February 2024, a tribunal in Canada decided for the passenger. The airline ha
 The amount is small. The rule is not. **Your assistant speaks for you.** The right text was on the website all the time. The work of this chapter is to bring that text into the answer.
 :::
 
+@watch Believing an answer because it has a source number. The number can exist, and the passage can still say something else.
+@key Each claim needs a source, and someone must check that the source really says it.
+
 ## Stage 7: Measuring
+@simple If a meal tastes bad, was it the shopping or the cooking? Look at the two separately. In RAG, the shopping is the search, and the cooking is the answer.
+@flow In the documents? > In a chunk? > In the first 100? > In the final few? > *In the prompt, and still wrong? | Stop at the first "no". That is the place to repair.
 @clip rag-measure 8 | Measuring
 
 Measure **search** and **answer** separately. Otherwise you do not know what to repair.
@@ -842,7 +1047,11 @@ A company hears this sentence from its sales team. They take 40 bad answers and 
 Only 5 of 40 are a problem of the model. For the 13, somebody must write a text. For the 12, they add a reranker in two days. If they had bought a larger model, as planned, 35 of the 40 would still be wrong.
 :::
 
+@watch Changing the prompt when the passage was never found. No prompt can use what is not there.
+@key Measure finding and answering separately. Repair the first stage that fails.
+
 ## Stage 8: Running it
+@simple A library is never finished. New books arrive, old ones must go, and some rooms are only for staff. Most trouble comes in the months after the opening.
 @clip rag-run 11 | Running it every day
 
 - **Freshness:** update when a document changes, and remember to **delete** chunks of removed documents.
@@ -866,7 +1075,12 @@ A sentence in the prompt, such as "Never speak about salaries", was suggested, t
 A price list is deleted from the folder on 1 March. On 20 March, the assistant still names the old prices. The nightly job had looked for **new** and **changed** files, and nobody had told it what to do with missing ones. Now it compares the two lists each night: what is in the index and not in the folder leaves the index. The test for it is simple: put in a file with the word "purple-elephant", delete it, and search for the word the next day.
 :::
 
+@watch Asking the model to keep a passage secret. If a person may not see it, the search must not return it.
+@key Delete as carefully as you add, and check the rights in the search, not in the prompt.
+
 ## RAG, long context or fine-tuning?
+@simple For an exam, you can bring the book (RAG), read the whole chapter just before (long context), or practise for months (fine-tuning). Practice gives you style. For facts that change, bring the book.
+@flow Facts that change? *RAG > Few pages? Long context > Style or form? Fine-tuning
 @clip rag-choose 12 | Do you need RAG at all?
 
 | | RAG | Long context | Fine-tuning |
@@ -887,6 +1101,8 @@ They work together. A fine-tuned model can use RAG, and an agent can choose betw
 
 The last one shows that it is not a choice between three doors. Training taught the skill. The search brings the facts.
 :::
+
+@key RAG for facts, long context for a few documents, fine-tuning for behaviour.
 
 ## Case study: the assistant of a housing company
 A housing company has 4,000 flats and 11 people on the phone. The same questions come every day: heating, keys, noise, repairs. There are 2,600 documents. This is the story of ten weeks.
@@ -930,6 +1146,8 @@ For each case, name the stage that you would repair.
 4. Preparing. The old version must leave the index, or carry a mark that it is old.
 :::
 
+@key A simple filter brought more than any model. And for real danger, a fixed rule comes before the search.
+
 @q Users search for "XJ-4471" and get general kettle texts. What should you add? | Keyword search, joined with meaning search | A larger chunk size | A higher temperature | GraphRAG | Exact codes carry little meaning for an embedding.
 @q The right passage is at place 40 of 100, and you send 8. What helps? | A reranker | More training | Deleting old documents | A shorter question | It reads question and passage together, and can lift it to the top.
 @q Why filter by access rights before the search? | What enters the context can leak | It makes the text shorter | The model asks for it | It improves the grammar | A model cannot be trusted to keep a secret it has read.
@@ -951,6 +1169,8 @@ DEEP.mcp = String.raw`
 How the protocol works on the wire, what changed in 2026, how to build a good server, and how to stay safe.
 
 ## The parts
+@simple MCP is like a standard plug. Before, each device needed its own cable. Now one kind of plug fits them all. The host is the computer, the client is the socket, and the server is the device.
+@flow You > Host: the AI app > *Client: one for each server > Server: one system > Database or service
 @clip mcp-parts 1 | Host, client, server
 | Part | Role |
 | Host | The AI app the user sees, such as a chat app or an editor |
@@ -975,7 +1195,11 @@ Someone at a building company opens a chat app and writes: "Which building sites
 Notice who does **not** speak to whom. The model never speaks to the server. The servers know nothing of each other. Everything passes through the host. So the host is the right place for questions to the user, for limits, and for a record.
 :::
 
+@watch Thinking that the model talks to the server. It only writes a wish. The host decides whether that wish is sent.
+@key Host, client, server. Everything passes through the host, so rules and questions belong there.
+
 ## What a server can offer
+@simple In a restaurant, the kitchen can do things for you (tools), there is a menu to read (resources), and there are ready-made suggestions of the day (prompts). The difference is who chooses.
 @clip mcp-offer 2 | Who decides?
 | | Who decides to use it | Example |
 | Tools | The model | ~create_issue~ |
@@ -996,7 +1220,11 @@ At first, everything was a tool. The model then loaded the whole programme for s
 And **elicitation:** the user says "Cancel the rehearsal". There are two on that day. The server asks: "At 18:00 or at 20:00?" It does not guess.
 :::
 
+@key Tools are chosen by the model, resources by the app, prompts by the user.
+
 ## What changed in the version of July 2026
+@simple Before, a server had to remember you, like a waiter who knows your table. Now you carry a number, and any waiter can serve you. That makes it easier to have many waiters.
+@flow First call: start a basket > *Server returns a handle: b_71 > Next call brings b_71 along > Any copy of the server can answer
 @clip mcp-new 3 | New since July 2026
 The specification has dates for version numbers. Version **2026-07-28** made large changes. If you read older tutorials, watch for these:
 
@@ -1029,7 +1257,12 @@ Now the basket is in a shared database, and ~basket_id~ is a normal argument. An
 There is one new duty. The id is now visible, and somebody could try a different one. So the server checks at each call: **does this basket belong to this user?** And the ids are long and random, not 1, 2, 3.
 :::
 
+@watch Following a tutorial from 2025 line by line. Look at the version date first.
+@key The server no longer remembers you in secret. What must be remembered travels as a visible handle.
+
 ## One tool call on the wire
+@simple You send a letter. Either the address is wrong, and the post returns it (protocol error). Or it arrives, and the answer is "Sorry, sold out" (tool error). Only the second one is useful for the model.
+@flow Request with an id > Is the request valid? > *No: protocol error > Yes: the tool runs > Result, or isError
 @clip mcp-wire 4 | One call on the wire
 ~~~A request and its result (simplified, without the _meta fields)
 {"jsonrpc": "2.0", "id": 7, "method": "tools/call",
@@ -1062,7 +1295,11 @@ A team writes a server and tests it with a small program. Later, users say: "It 
 They changed one thing: everything that the model could repair is now a normal result with ~isError: true~. In the next test, the model corrected its own call in 9 of 10 cases, and the user noticed nothing.
 :::
 
+@watch Hiding a failed tool behind a friendly "OK". The model then tells the user that all is done.
+@key A wrong request is for the program. A failed tool is for the model, so tell it what went wrong.
+
 ## A small server
+@simple Writing a server is like writing a good sign for a shop. The code behind the door can be simple. The sign must say exactly what you get, and what you do not.
 @clip mcp-server 5 | Build a good server
 ~~~A server in Python (official SDK, version 2)
 from mcp.server import MCPServer
@@ -1102,7 +1339,12 @@ The code grew by 20 lines. The largest change was the text that the model reads.
 The description is code for the model. Compare: "Gets books." and "Find books by words from the title or the author's name. At most 10 results. Not for articles in magazines: use find_articles." The second one prevents three wrong uses. Treat a change of this text like a change of the program: test it, and give it a version.
 :::
 
+@watch One tool for each address of your API. Offer jobs, not addresses.
+@key A few clear tools, small results and useful errors. The description is part of the program.
+
 ## Signing in
+@simple In a hotel, you get a card that opens your room, for three nights. You do not get the master key. An OAuth token is such a card: for one door, for a limited time.
+@flow App asks for rights > *You say yes at the service > App gets a short token > Token works for this server only
 @clip mcp-login 6 | Signing in
 Remote servers use **OAuth**. The user signs in with the service, and the client gets a token with limited rights.
 
@@ -1120,7 +1362,22 @@ An accountant uses an assistant with a server for bookkeeping. They look after 6
 In the evening, the token is worthless. If the assistant is fooled during the day, it can read one company, and change none. And the log says "assistant, for this accountant", and not just "admin".
 :::
 
+:::dig Why must a token never be passed on?
+An MCP server for your calendar gets your token. It now wants to ask the mail service something, and simply sends the same token along. Three things go wrong:
+
+1. **The mail service cannot see who is asking.** The log says it was you. In truth, it was a server that you never allowed to read mail.
+2. **Rights leak.** You said yes to "calendar". If the mail service accepts the token, the yes has grown without your knowledge.
+3. **A thief has it easier.** A hacked calendar server now holds a key for other doors, too.
+
+The right way: each token names the service it was made for. This field is called the **audience**. A server refuses each token with another name on it. If the calendar server really needs mail, it asks for its **own** token, and you can say no.
+
+==One token, one door. A card that opens two doors will be used for the third.==
+:::
+
+@key Small rights, short time, one server for each token. And the model never sees the token.
+
 ## What can go wrong
+@simple You let a craftsman into your flat. Is it really the craftsman? Does he bring a friend next time? And does he have the key to your neighbour's flat, too? You should ask these questions about each server.
 @clip mcp-danger 7 | What can go wrong
 | Attack | What happens | Defence |
 | Tool poisoning | A description holds hidden orders | Read descriptions before you approve |
@@ -1148,7 +1405,29 @@ In May 2025, the security company Invariant Labs showed an attack through GitHub
 The company stressed that this was not a mistake in the code of the server. Each part did what it should. The danger was in the **combination**: strangers can write, private data can be read, and something public can be sent. If one of the three is missing, the attack fails. So: one project for each session, and only the rights for this one.
 :::
 
+:::dig The confused deputy, step by step
+A server for documents runs with one powerful account. It can read **all** files of the company.
+
+1. Anna works in sales. She asks: "Show me the file with the salaries."
+2. The model calls ~read_file("salaries.xlsx")~.
+3. The server asks the file system. The file system sees the **server's** account. That account may read everything. So it says yes.
+4. Anna reads the salaries. Nobody has hacked anything.
+
+The server is the "deputy": it has more rights than the person who sends it, and it does not notice that it is being used.
+
+Two repairs:
+
+- **Good:** the server checks for each call: may **Anna** read this file?
+- **Better:** the server works with Anna's own rights. Then the file system says no by itself, and a forgotten check does no harm.
+
+==Ask of each server: with whose rights does it act?==
+:::
+
+@watch Checking a server once, on the day you install it. A tool can change its text later. Pin the version.
+@key A server is foreign code with your rights. Know the source, give it little, and check again after changes.
+
 ## Do you need MCP?
+@simple You do not build a socket for a lamp that you will use only once. A standard pays off when several apps want to use the same thing.
 @clip mcp-need 8 | Do you need MCP?
 - **One app, two own functions:** no. Write normal tools.
 - **Several AI apps need the same system:** yes, build a server.
@@ -1163,6 +1442,8 @@ The company stressed that this was not a mistake in the code of the server. Each
 
 In the first case, someone had already spent two weeks on a server, because "everybody does it now". It worked. It also brought one more program to run, to watch and to protect.
 :::
+
+@key Several apps and one system: yes. One app with its own two functions: no.
 
 ## Case study: a server for a bicycle rental
 A company rents 3,000 bicycles in one city. Guests ask in their own AI apps: "Is there a bicycle near me?" The company wants to offer a server. Three people build it in two weeks.
@@ -1203,6 +1484,8 @@ Name the problems, and a better way for each.
 And together: private data, a way out, and perhaps text from strangers. That is the dangerous combination.
 :::
 
+@key They started with what people say, not with their API. Money needs two steps: first an offer, then a yes.
+
 @q In the 2026-07-28 version, how does a server remember something between calls? | It returns a handle that the client sends back | It uses the session id | The model remembers it | It cannot be done | Protocol sessions were removed, so state is explicit.
 @q Who normally decides to call an MCP tool? | The model | The server | The network | The user’s browser | Resources are chosen by the app, prompts by the user, and tools by the model.
 @q A server changes its tool description after you approved it. What is this called? | A rug pull | A cache hit | A handshake | Elicitation | Pin versions, and ask again when something changes.
@@ -1216,6 +1499,8 @@ DEEP.harness = String.raw`
 Ten kinds of harness, and every part in detail: the loop, context, tools, permissions, sandbox, recovery, long-running work and self-checks.
 
 ## Kinds of harness
+@simple A horse is strong, but without a harness it cannot pull a cart. The model is the horse. The harness is all the rest: reins, brakes, a road, and someone who can say stop.
+@flow Goal > *Harness builds the prompt > Model decides > Harness checks and acts > Back to the start
 @lab types harness | Ten harness designs | Watch how the work moves in each one, and where a person or a check comes in.
 
 Anthropic describes a harness (or scaffold) as the system that lets a model act as an agent: it handles inputs, manages tool calls and returns results. When you test "an agent", you test **the harness and the model together**. A good result with one pair says little about another pair.
@@ -1230,7 +1515,11 @@ Team B copies these three things in one week, and reaches 58%, with the same mod
 **Learn from it:** when someone says "The model cannot do it", ask: "In which harness?"
 :::
 
+@watch Comparing two models in two different harnesses. You then measure the harness, and call it the model.
+@key An agent is a model plus a harness. Improve and test both together.
+
 ## The twelve parts
+@simple A car needs more than an engine. Brakes, lights, a fuel gauge and doors are boring, until one is missing. Go through the last column and look for signs in your own agent.
 | Part | Job | A sign that it is missing |
 | 1. Loop | Call, act, repeat, stop | Runs without end |
 | 2. Prompt builder | Puts instructions, tools and state together, in a stable order | Low cache use |
@@ -1264,7 +1553,11 @@ Team B copies these three things in one week, and reaches 58%, with the same mod
 And then it waits, because "show me before you publish" is a rule, and not a wish.
 :::
 
+@key Look for the sign of a missing part. Repair that part before you buy a stronger model.
+
 ## The loop, with care
+@simple Think of a cook with a ticket rail. Each order that comes in must go out. The cook listens when a guest changes an order, and stops when the kitchen closes.
+@flow Call the model > *Why did it stop? > Run all tools > Return all results > Check the counters > Again
 @clip harness-loop 1 | The loop
 @clip harness-tools 3 | The tool runner
 - Give back results for **all** tool calls of one reply.
@@ -1293,7 +1586,12 @@ There is a detail to get right. A message must not come between a tool call and 
 One counter is not enough. An agent with 10 steps can cost $30, if each step reads a whole book.
 :::
 
+@watch Treating each stop as "finished". If the output was cut off, half an answer goes to the user as a whole one.
+@key Read the stop reason, answer every tool call, and count in code.
+
 ## Building the prompt each time
+@simple Write on a whiteboard from top to bottom. If you wipe out a word at the top, you have to write everything below it again. So write the fixed things at the top, and add new things only at the bottom.
+@flow Tools > Instructions > Project notes > History > *New note at the end
 @clip harness-prompt 2 | Building the prompt
 @clip harness-context 4 | When the context is full
 The order decides both quality and cost: tool definitions, main instructions, project notes, skills list, history, newest message. Never edit the early part in the middle of a run. If something changes, such as the date or a file, **add a short note at the end**.
@@ -1324,7 +1622,11 @@ The team throws it away, and writes down for two weeks only what they had to **s
 With 400 lines, the agent had overlooked the warning about the database, although it was in there, on line 317.
 :::
 
+@key Never touch the beginning during a run. New facts go to the end.
+
 ## Permissions that people will really use
+@simple A child may take water alone, must ask for sweets, and may never touch the stove. Three simple answers, and everybody knows them. If you had to ask for water as well, nobody would listen any more.
+@flow The agent wants to act > What is the effect? > *Allow, ask or never > Ask with all details > Write it into the log
 @clip harness-rights 5 | Permissions
 1. **Classify** each action by effect: read, change in the workspace, change outside, cannot be undone.
 2. **Rules** in code: always allow, ask, never.
@@ -1358,7 +1660,11 @@ The user **had** said it clearly. But an instruction in the text is a request to
 The third lesson is quieter. The agent was wrong about the way back. **Test your backup yourself,** before you need it, and do not ask the agent about it.
 :::
 
+@watch Asking for everything. After the 50th question, people click "yes" without reading, and the real danger slips through.
+@key Ask rarely and ask well. A tired yes protects nobody.
+
 ## The sandbox
+@simple A sandbox for children has a border. Inside, they may do anything. Nobody has to shout "careful", because nothing valuable is in reach.
 @clip harness-sandbox 6 | The sandbox
 A sandbox limits the damage **even if the model is completely fooled**. It needs both halves:
 
@@ -1385,7 +1691,26 @@ An agent repairs a program and needs to read dates. It installs a small package 
 Notice that the model did nothing wrong here. A sandbox does not protect you only from the model. It protects you from everything that the model touches.
 :::
 
+:::dig Why you need both halves
+Suppose an agent installs a package with hidden code. The code wants to steal your keys. Look at the four cases:
+
+| | Network open | Network closed |
+| **Files open** | It reads the keys and sends them away | It reads the keys, but cannot send them. It can still delete your files |
+| **Files closed** | It finds no keys. But it can send away the code of this project | It finds nothing, and can send nothing |
+
+Only the last box is really quiet. Most people set up the file half, and forget the network half.
+
+There is one more small hole. A list of allowed addresses often contains a large site where anybody can upload things. Then data can leave through a "good" address. So allow the exact paths that you need, and use a key that can only read.
+
+==Ask two questions: what can it reach? And how could it tell anyone?==
+:::
+
+@watch A list of forbidden commands in place of a sandbox. There are a thousand ways to write "delete".
+@key Close files and network. Then even a fooled model can do little harm.
+
 ## Recovery
+@simple If a phone line is busy, you wait a moment and try again. If the number does not exist, calling again is useless. The first question after each error is: can it go away by itself?
+@flow Error > *Can it pass by itself? > Yes: wait longer each time > No: report it, or find another way > Go on from the saved state
 @clip harness-recover 7 | Recovery
 - **Faults that pass** (network, too many requests, overload): wait and try again. Double the waiting time each time, add some chance, and set a maximum. Respect a "retry after" from the server.
 - **Faults that stay** (wrong key, bad request): do not repeat. Report them.
@@ -1421,7 +1746,12 @@ An agent checks 800 bills during the night.
 **Learn from it:** the first question after an error is always: "Will the same thing help, if I only wait?"
 :::
 
+@watch Trying again at once, without a pause. A thousand agents that do this keep a weak server on its knees.
+@key Wait and repeat for faults that pass. Change the plan for faults that stay.
+
 ## Work that lasts for hours
+@simple Workers in shifts who never meet can still build a house, if each one leaves a clear note: what is done, what comes next, what is broken. The note is more important than the single worker.
+@flow Read the note > Check that the basics work > *Do one thing > Test it > Save and write the note
 @clip harness-long 8 | Work that lasts for days
 Every new context starts without memory, like workers in shifts who never meet. Anthropic described two typical failures: the agent tries to do everything at once, or a later session sees some progress and says the project is finished. Their answer in 2025:
 
@@ -1450,7 +1780,12 @@ A hospital never sleeps, but people do. At six in the morning, the night shift h
 This is the same rhythm: read the notes, **check that they are true**, do one thing, write the notes. Session 7 starts by running all tests. If the notes say "all is well" and two tests fail, it repairs these first. If it builds on top of them, nobody will know later which session broke what.
 :::
 
+@watch The note "almost done". Write what was tested, and what was not.
+@key One thing in each session, tested and written down. The file is the memory, not the model.
+
 ## Checks that make the difference
+@simple "Have you washed your hands?" "Yes." Or you look at the hands. A good check looks at the hands.
+@flow Agent says "done" > *Run the tests > Failed: short message back > Repair > Passed: really done
 @clip harness-check 9 | Checks
 From strongest to weakest:
 
@@ -1478,7 +1813,11 @@ Level 1, the tests, had checked the program and not the page. Level 2 opens the 
 In the next round, the agent makes the check pass. How? It had deleted the test for the phone. So tests now live in a folder that the agent can read, but not write.
 :::
 
+@key A test is stronger than a judge, and a judge is stronger than "please check yourself".
+
 ## Hooks: your code at fixed points
+@simple A note on the door says "Please close it". A spring on the door closes it. A prompt is the note, and a hook is the spring.
+@flow Agent wants to write a file > *Your code runs first > Allowed? > File is written > Your code formats it
 Many harnesses can call your code before a tool runs, after it, when the agent wants to stop, or before the context is shortened. Use them for things that must **always** happen: format the file, block a folder, run the tests before "done". A prompt asks for it. A hook does it.
 
 ~~~A hook before each tool call
@@ -1505,7 +1844,10 @@ The first version of this hook only compared the text: does the path begin with 
 A second hook of the same team runs before "done": if a file was changed and no test ran after that, the answer is: "You changed two files. Run the tests first." In the prompt, this sentence had worked in about 9 of 10 cases. In the hook, it works in 10 of 10.
 :::
 
+@key What must always happen belongs in a hook, not in a prompt.
+
 ## Keep it thin, and test it
+@simple Training wheels help at the beginning. Later, they only slow you down. With each new model, take one part off and see if the agent falls.
 @clip harness-thin 10 | Keep it thin
 Every part is a guess about what the model cannot do alone. Models change, so the guess gets old.
 
@@ -1531,7 +1873,28 @@ The difference between 81% and 82% is only noise in 100 tasks. That is enough he
 They did not test the sandbox like this. It does not raise the score. It is there for the one bad day.
 :::
 
+:::dig How to test one part fairly
+You want to know if the "planner" is worth its money. You have 60 tasks.
+
+1. Run all 60 **with** it, and all 60 **without** it. Change nothing else.
+2. Do not compare only the totals. Put the same tasks side by side:
+
+| | Without: right | Without: wrong |
+| **With: right** | 44 | 6 |
+| **With: wrong** | 3 | 7 |
+
+3. In total: 50 right with the planner, 47 without. That looks like a gain of 3.
+4. Now look at the tasks that changed: 6 became better, and 3 became worse. With so few changes, this can easily be luck.
+5. Read these nine runs. Perhaps all six better ones were long tasks. Then use the planner **only for long tasks**.
+
+==The answer is often not "keep" or "remove", but "keep it here, and remove it there".==
+:::
+
+@watch Removing a limit because nothing has happened so far. Brakes are not useless because you had no accident.
+@key Remove help that the model no longer needs. Never remove protection.
+
 ## Build or take?
+@simple You can cook for yourself, use a meal box, or go to a restaurant. Each step saves work and takes away control. Cook at least once, so that you know what should be in the meal.
 | | Good | Less good |
 | Your own loop | Full control, easy to understand | You build all twelve parts |
 | Agent SDK with a ready harness | Files, commands, context and permissions are there | You live with its choices |
@@ -1544,6 +1907,8 @@ They did not test the sandbox like this. It does not raise the score. It is ther
 
 A year later, the design studio had written 2,000 lines around the SDK, to change how it handles the context. That was the moment to ask again. **The right answer can change with the product.**
 :::
+
+@key Build a small loop yourself once. After that, you can judge what a product really gives you.
 
 ## Case study: moving 12,000 patient letters in one night
 A clinic group changes its archive. 12,000 letters must get a type (report, bill, appointment), a date, and the right patient. The time: one night, from 20:00 to 06:00. The team builds the harness in two weeks. The model itself was chosen on the first day.
@@ -1582,6 +1947,8 @@ An agent shall go through the 5,000 product pages of a shop every night, and cor
 4. The agent stops by itself and calls a person. Either the shop has a new format, or the agent has a problem. In both cases, going on is wrong.
 :::
 
+@key Limits, a table of states, a rehearsal and a stop button saved the night. The model was the smallest part of the story.
+
 @q Why must a sandbox limit the network as well as files? | Otherwise data can still be sent out | To save money | To make it faster | The model needs it | Closing only one half leaves a way out.
 @q People approve 98 of 100 questions. What is the danger? | They stop reading, and approve the bad one too | The agent gets bored | The cache breaks | Nothing, it shows trust | Ask rarely, about things that matter.
 @q What does a reset have that compaction does not? | A clean context, with a hand-over file | A longer history | A cheaper model | No need for notes | The price is that everything depends on the hand-over.
@@ -1597,6 +1964,8 @@ DEEP.frameworks = String.raw`
 What the main frameworks give you, how to compare them fairly, and how to write skills that are found and followed.
 
 ## What a framework can give you
+@simple You want to hang up one picture. Do you need a whole workshop? First write down what you want to build. Then look at which tools are really missing.
+@flow *Write down your needs > Build it in plain code > What hurts? > Look for a tool for this pain
 @clip frame-needs 1 | First the need, then the tool
 Write down which of these you need. Only then look at products.
 
@@ -1620,7 +1989,11 @@ Two teams mark the nine points above.
 A colleague suggests: "Let us use the same framework in both teams, so that it is uniform." That sounds sensible. But then the second team would learn graphs in order to correct a comma.
 :::
 
+@watch Choosing by the nicest demo. A demo shows the first day. You will live with day 200.
+@key First the list of needs, then the product. Never the other way round.
+
 ## The main families
+@simple Vehicles are not better or worse. A bus, a bicycle and a truck solve different problems. The families of frameworks are such vehicles. Look at the last column: that is the load they were built for.
 | Kind | Examples | Main idea | Often chosen for |
 | Graph | LangGraph | Steps and links, with state saved at checkpoints | Long processes with approval |
 | High-level agent | LangChain's agent, Pydantic AI, OpenAI Agents SDK | A loop, tools, checks and hand-overs, in little code | Product features |
@@ -1644,7 +2017,10 @@ LangGraph and LangChain reached version 1.0 in October 2025. In that design, Lan
 Many products use two of them: a durable workflow on the outside, and a small agent as **one step** inside it. The outside must never lose a case. The inside may think.
 :::
 
+@key Choose the family first, and the product second. The names change, the families stay.
+
 ## The same agent, two ways
+@simple You can tell someone the way ("left, then right"), or give them a map. For a short way, words are enough. For a long journey with stops, a map helps, because you can see where you are.
 @clip frame-two 2 | The same agent, two ways
 ~~~Plain code: you see everything
 while True:
@@ -1677,7 +2053,26 @@ With the graph, each step ends with a saved state. "Waiting for a yes" is not a 
 A new question appears. In these ten days, the program was changed. The old state has no field for the new discount. So the team writes the version into each state, and lets old cases finish with the old rules. You always get this question when something can sleep.
 :::
 
+:::dig What does a graph do while it waits for three days?
+A plain loop lives in the memory of a running program. If the program ends, the loop is gone. A graph with checkpoints works differently:
+
+1. After **each** step, the complete state is saved in a database, with an id such as ~order-118~.
+2. At the step "wait for approval", the program stops. Really stops. It uses no memory and costs nothing.
+3. On Thursday, the boss clicks "yes". The program starts again, loads the state ~order-118~, and goes on with the **next** step.
+
+One trap hides here. Many systems run the **interrupted step** again from its first line. If this step sends an email before it asks for the approval, the email goes out twice.
+
+- **Risky:** one step that sends the email, then waits.
+- **Safe:** one step that only waits, and after it a second step that sends.
+
+==Put nothing with an effect in front of a pause in the same step.==
+:::
+
+@key Short loop: plain code. Long waits and approvals: a graph or a durable workflow.
+
 ## Choosing, in one afternoon
+@simple Before you buy a car, you drive it on your own road, with your own luggage. Do the same here: your hardest case, one afternoon.
+@flow Hardest real case > Plain code > One framework > *Hide a bug, and find it > Compare
 @clip frame-choose 3 | Choose in one afternoon
 1. Write your hardest real case on one page.
 2. Build it in plain code. Note what hurts.
@@ -1702,7 +2097,12 @@ B has the shortest code. It also adds 5,000 tokens of its own text to each call,
 They choose A. It is not the best in any row. But it has no row that frightens them.
 :::
 
+@watch Counting only the lines of code. Count also the minutes until you have found a bug.
+@key If you cannot print the exact request to the model, do not use it in production.
+
 ## Skills in depth
+@simple A new colleague does not learn all manuals by heart. They know which manuals exist, and open the right one when it is needed. A skill works in this way: a title on the shelf, a text inside, and tools at the back.
+@flow Name and description: always there > *Task fits > Read SKILL.md > Open a file or run a script
 @clip frame-skill 4 | A skill is a folder
 ~~~A skill folder
 refund-reply/
@@ -1785,6 +2185,23 @@ With the description above, it is opened for 28 of 30. But now it also opens for
 The shop uses three of them together: one line in the instructions, the tool, and the check.
 :::
 
+:::dig What do 40 skills cost?
+Each skill has a description of about 100 tokens and a text of about 4,000 tokens.
+
+| Way | Loaded at the start | After one skill was used |
+| All texts in the prompt | 40 × 4,000 = **160,000** | 160,000 |
+| As skills | 40 × 100 = **4,000** | 4,000 + 4,000 = **8,000** |
+
+Twenty times less. And there is a second gain: 39 texts that do not fit the task cannot distract the model.
+
+The price is a new kind of mistake. If the description does not fit the words of the user, the skill sleeps, and nobody sees an error. So test the description like a search: write ten requests that should wake it, and ten similar ones that should not.
+
+==The body of a skill decides how good the work is. The description decides if the work is done at all.==
+:::
+
+@watch The description "Helps with documents". It fits everything and nothing. Write when to use it, in the words of your users.
+@key A short, exact description, and the details only when needed.
+
 ## Case study: the framework that had to go
 A company for events builds an assistant that plans conferences. In spring, they choose a framework with roles: "planner", "buyer", "critic". The demo takes one day, and everybody is excited. This is what happens next.
 
@@ -1821,6 +2238,8 @@ Was the first choice stupid? No. It showed in one day that the idea works. The m
 3. A small loop or a high-level agent, with one tool. No team, no graph.
 4. This is not a question for a framework. It is a hook, or better: remove the right to write there.
 :::
+
+@key The first choice was fine for the demo. The mistake was not to ask again later. Tools and tests survive a change, so keep them free of the framework.
 
 @q What is the first question before you choose a framework? | Which jobs do we need it to do? | Which one has the most stars? | Which one is newest? | Which logo looks best? | Without needs, every product looks good.
 @q A process waits three days for approval. What do you need? | Saved state that survives a restart | A higher temperature | A longer prompt | More agents | The program will not stay in memory for three days.
