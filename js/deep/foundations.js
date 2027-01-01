@@ -9,7 +9,7 @@
    @lab name arg | title | intro     @q question | right | wrong | wrong | wrong | why     @src title | address */
 const DEEP = {};
 DEEP.llm = String.raw`
-How the text is cut, how the next token is chosen, how the model was made, and what follows from that when you build.
+How the text is cut, what a transformer is, how the next token is chosen, how the model was made, and what follows from that when you build.
 
 ## From text to numbers: tokens and embeddings
 @simple Think of a child who reads with word cards, not with letters. The model cuts your text into small cards, swaps each card for a list of numbers, and works only with those numbers. Cards with a similar meaning get similar numbers.
@@ -53,6 +53,87 @@ Now "low" is one token, while "lowest" needs several: lowe-s-t. ==What is freque
 
 @watch Counting words and calling them tokens. A page of code, a table or a text in Hindi can need far more tokens than an English page of the same length.
 @key The model reads tokens, not letters or words. You pay by the token, and every limit is counted in tokens.
+
+## What is a transformer?
+@simple A transformer is the design of the engine inside almost every modern language model. Think of a reading group. Everybody has the whole page in front of them, and every word can ask all earlier words for help at the same time. After many rounds of asking and thinking, the group agrees on the next word.
+@flow Your text > Tokens as numbers > Add the word order > *Many equal layers: attention, then thinking > A score for each next token > One new token
+A **transformer** is a kind of neural network. It was described in 2017 by researchers at Google, in a paper called "Attention Is All You Need". They built it for translation. Today it is the base of most language models. It is also the **T in GPT**: Generative Pre-trained Transformer.
+
+### What was there before?
+Older language networks (called **RNNs**) read like a person with a small hole in a sheet of paper: one word at a time, from left to right. What they had read was squeezed into one short note, which was passed on from word to word.
+
+| | Older network (RNN) | Transformer |
+| How it reads | One word after another | All words of the input together |
+| From word 1 to word 50 | The information passes through 49 steps, and fades | One direct look |
+| Training | Slow, because each step waits for the one before | Fast, because many words are handled at once |
+| Weak point | Forgets the beginning of long texts | Long texts need much calculation and memory |
+
+The second and third line made the difference. ==Because a transformer can train on many words at once, people could use far more text and far larger models.==
+
+### The five parts
+1. **Embedding.** Each token becomes a list of numbers that carries its meaning.
+2. **Position.** Attention alone does not know the order of the words. "Dog bites man" and "Man bites dog" would look the same. So the place of each token is mixed into the numbers. Many modern models do this by turning the numbers a little for each place (**RoPE**).
+3. **Attention.** Each word collects information from the words that matter to it.
+4. **Feed-forward network.** Each word is worked on alone, with what the model has learned.
+5. **Output.** After the last layer, every token in the list gets a score.
+
+Parts 3 and 4 together are one **layer**. A model repeats such layers, often 30 to 100 times. All layers have the same form, but each one has its own learned numbers. The next section looks inside one of them.
+
+:::example One sentence travels through the model
+The input is "The cup fell because it was". What comes next? The numbers are made up, but the size is realistic for a smaller model.
+
+| Stop | What happens | What we have now |
+| 1. Tokens | The text is cut | 6 tokens |
+| 2. Embedding | Each token is looked up in a table | 6 lists with 4,096 numbers each |
+| 3. Position | The place, 1 to 6, is mixed in | Still 6 lists, now with an order |
+| 4. Early layers | "it" looks back, and finds "cup" | "it" now means "the cup" |
+| 5. Later layers | "was" collects: a cup, it fell, a reason is coming | The last list means "a reason why a cup falls" |
+| 6. Output | Only the **last** list is used for the next word | full 31%, wet 22%, too 9%, ... |
+| 7. Choice | One token is drawn | "full" |
+
+Now "full" is added to the text, and the trip starts again with 7 tokens. The size of the lists never changes on the way. **Only their meaning gets richer, layer by layer.**
+
+**Learn from it:** there is no place in this trip where the model looks up a fact or checks the truth. It only makes the last list better, until a good next word can be read from it.
+:::
+
+### Three families
+| Family | Can look at | Good at | Examples |
+| Encoder | The whole text, in both directions | Understanding: sorting texts, search, embeddings | BERT |
+| Decoder | Only earlier words | Writing, one token after another | GPT, Llama, most chat models |
+| Encoder and decoder | First part reads everything, second part writes | Turning one text into another, such as translation | The model of 2017, T5 |
+
+When people say "LLM" today, they nearly always mean a **decoder**. But you meet encoders in this course, too: many embedding models and rerankers in RAG belong to this family.
+
+:::dig Why may a word not look ahead?
+A decoder learns by guessing the next word. If it could see the next word, it would simply copy it, and learn nothing. So the later words are covered. This cover is called a **mask**.
+
+| This word | May look at |
+| The | The |
+| cup | The, cup |
+| fell | The, cup, fell |
+| because | The, cup, fell, because |
+
+In practice, the score of each covered word is set to minus infinity before softmax. Its share becomes exactly 0%.
+
+The mask has a beautiful side effect. Every word of a sentence is its own exercise: after "The", guess "cup". After "The cup", guess "fell". So a text with 1,000 tokens gives 999 exercises, and ==all of them are worked out in one single pass.== This is the reason why training on huge amounts of text is possible at all.
+:::
+:::dig What keeps 80 layers from falling apart?
+Imagine the game where a sentence is whispered from child to child. After 80 children, nothing is left of it. Suppose each layer kept 90% of the information: 0.9⁸⁰ is about **0.0002**. Two tricks prevent this.
+
+1. **Residual connection: add, do not replace.** A layer does not write a new list. It writes a small correction, and this is **added** to the old list. It is like a document that travels through 80 offices. Nobody copies it again. Each office only puts a note on it, and the original stays readable.
+2. **Normalisation: keep the size under control.** After many additions, some numbers would become huge. So they are brought back to a common size before each part of a layer. It is like the volume control in a recording: nobody may drown out the others.
+
+Written as code, one layer is only two lines:
+
+~~~One transformer layer (pseudocode)
+x = x + attention(normalise(x))        # look at the earlier words
+x = x + feed_forward(normalise(x))     # think about each word alone
+~~~
+
+==The whole model is these two lines, repeated many times, each time with other learned numbers.==
+:::
+@watch Using "transformer", "LLM" and "GPT" as if they were the same. The transformer is the design. An LLM is a large model that is built with it. GPT is one family of such models. There are also transformers for pictures, sound and proteins.
+@key A transformer reads all words together, lets each one look at the words that matter, and repeats this in many layers. In the end, it gives a score to every possible next token.
 
 ## Inside the network: attention and layers
 @simple Imagine a meeting where each word may ask all earlier words: "Who here helps me to understand what I mean?" The useful ones speak loudly, the others stay quiet. This asking is called attention, and it happens again in every layer.
@@ -303,10 +384,14 @@ Decide first, then open the answer.
 @key The biggest step was to sort the mistakes by cause. Each cause had its own cheap repair, and none of them was a new model.
 
 @q Why does a model struggle to count the letters in a word? | It sees tokens, not single letters | It was never shown that word | Its temperature is too low | Its context window is too small | A word may be one or two tokens, so the letters are not directly visible.
+@q What made the transformer better than the older networks that read word by word? | Each word can look directly at all earlier words, and training handles many words at once | It looks up every fact in a database | It reads single letters in place of tokens | It needs no training | Direct looks keep far-away words in reach, and working on many words at once made very large models possible.
 @q What does top-p = 0.9 do? | Keeps the smallest group of tokens that adds up to 90% | Keeps 90% of all tokens | Makes the answer 90% correct | Stops after 90 tokens | The size of the group changes with how sure the model is.
 @q Your product facts change each week. What should you do first? | Give the facts at question time, with retrieval | Fine-tune every week | Raise the temperature | Pre-train a new model | Training is a poor way to store facts that change.
 @q Which is the strongest protection against invented facts? | Checking against a tool or a source | Asking it to be accurate | Using capital letters | A longer greeting | Only a real check can tell likely from true.
 @src Attention Is All You Need (transformers) | https://arxiv.org/abs/1706.03762
+@src BERT, an encoder | https://arxiv.org/abs/1810.04805
+@src T5, an encoder and decoder | https://arxiv.org/abs/1910.10683
+@src RoPE, a way to add the position | https://arxiv.org/abs/2104.09864
 @src Lost in the Middle | https://arxiv.org/abs/2307.03172
 @src LoRA | https://arxiv.org/abs/2106.09685
 @src A court case with invented citations (CBS News) | https://www.cbsnews.com/news/chatgpt-judge-fines-lawyers-who-used-ai/
