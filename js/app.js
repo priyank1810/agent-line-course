@@ -52,33 +52,43 @@ const explainer = (id, name) => { const x = typeof EXPLAINERS !== 'undefined' &&
 const codeBlock = ([title, src]) => `<figure class="code"><figcaption><b>${title}</b><button type="button" class="btn quiet" data-copy>Copy</button></figcaption><pre tabindex="0"><code>${esc(src)}</code></pre></figure>`;
 const pager = hash => { const i = ROUTE.findIndex(r => r.hash === hash), a = ROUTE[i - 1], b = ROUTE[i + 1];
   return `<nav class="pager" aria-label="Previous and next">${a ? `<a href="#${a.hash}"><small>Previous</small>${a.title}</a>` : '<span></span>'}${b ? `<a href="#${b.hash}"><small>Next</small>${b.title}</a>` : '<a href="#progress"><small>Next</small>Your progress</a>'}</nav>`; };
-const rail = hash => `<aside class="rail" aria-label="Course contents">${LEVELS.map(v => `<b>${v.name}</b>${ROUTE.filter(r => r.level === v.id).map(r => `<a href="#${r.hash}" class="${r.done() ? 'done' : ''}" ${r.hash === hash ? 'aria-current="page"' : ''}>${r.title}</a>`).join('')}`).join('')}</aside>`;
+const rail = hash => `<aside class="rail" aria-label="Course contents">${LEVELS.map(v => { const s = ROUTE.filter(r => r.level === v.id); return `<b>${v.name} <small>${s.filter(r => r.done()).length} of ${s.length}</small></b><div class="stops">${s.map(r => `<a href="#${r.hash}" class="${r.kind === 'Project' ? 'proj' : r.kind === 'Assessment' ? 'exam' : ''}${r.done() ? ' done' : ''}" ${r.hash === hash ? 'aria-current="page"' : ''}>${r.title}</a>`).join('')}</div>`; }).join('')}</aside>`;
 const shell = (hash, title, sub, body) => { main.innerHTML = `<header class="band title"><div class="wrap"><h1 tabindex="-1">${title}</h1><p>${sub}</p></div></header><div class="band"><div class="wrap split">${rail(hash)}<article>${body}${pager(hash)}</article></div></div>`; };
 
 /* ---------- in-depth chapters ---------- */
 const DEEPS = Object.fromEntries(LESSONS.map(l => [l.id, readDeep(DEEP[l.id])]));
 const about = l => { const d = DEEPS[l.id], n = d.labs.length; return `${d.heads.length} sections${n ? `, ${n} lab${n > 1 ? 's' : ''}` : ''}, about ${d.words.toLocaleString('en-US')} words`; };
 const deepCall = l => `<a class="deeper" href="#deep-${l.id}"><span><b>In depth: ${l.short}</b>${about(l)}</span><span class="btn">Open the chapter</span></a>`;
+const stopLinks = (l, d) => d.heads.map((h, j) => `<a href="#deep-${l.id}" data-jump="part-${j}"${h.startsWith('Case study') ? ' class="proj"' : ''}>${h}</a>`).join('') + `<a href="#deep-${l.id}" data-jump="quiz" class="exam">Test yourself</a>`;
+/* Scrolls only the sidebar, so that the current stop stays in sight */
+const keepInView = a => { const r = a?.closest('.rail'); if (!r || !r.offsetParent) return; const y = a.getBoundingClientRect().top - r.getBoundingClientRect().top; if (y < 50 || y > r.clientHeight - 70) r.scrollTop += y - r.clientHeight / 2; };
 const deep = l => {
   const d = DEEPS[l.id], i = LESSONS.indexOf(l), a = LESSONS[i - 1], b = LESSONS[i + 1];
   main.innerHTML = `<header class="band title"><div class="wrap"><h1 tabindex="-1">${l.short} in depth</h1><p>${DEEP[l.id].trim().split('\n')[0]}</p></div></header><div class="band"><div class="wrap split">
-    <aside class="rail" aria-label="In this chapter"><b>In this chapter</b>${d.heads.map((h, j) => `<a href="#deep-${l.id}" data-jump="part-${j}">${h}</a>`).join('')}<a href="#deep-${l.id}" data-jump="quiz">Test yourself</a></aside>
-    <article class="deep"><div class="guide"><h2>How to read this chapter</h2><p>Each colour has one job. Short on time? The quick read shows only the simple words, route diagrams, mistakes and points to remember.</p>
+    <aside class="rail" aria-label="In this chapter"><div class="where"><b>In this chapter</b><small data-at></small><i class="track" aria-hidden="true"><i></i></i><div class="seg" role="group" aria-label="Reading length"><button type="button" data-read="full" aria-pressed="true">Full</button><button type="button" data-read="quick" aria-pressed="false">Quick read</button></div></div><div class="stops">${stopLinks(l, d)}</div>
+      <details class="switch"><summary>All chapters</summary>${LEVELS.map(v => `<b>${v.name}</b>${LESSONS.filter(x => x.level === v.id).map(x => `<a href="#deep-${x.id}"${x === l ? ' aria-current="page"' : ''}>${x.short}${(state.deep[x.id] || 0) >= DEEPS[x.id].quiz.length - 1 ? ' <small>passed</small>' : ''}</a>`).join('')}`).join('')}</details></aside>
+    <article class="deep"><details class="toc"><summary><span data-at></span> <b data-name></b></summary><div class="stops">${stopLinks(l, d)}</div></details><div class="guide"><h2>How to read this chapter</h2><p>Each colour has one job. Short on time? The quick read shows only the simple words, route diagrams, mistakes and points to remember.</p>
     <ul class="legend">${[['simple', 'In simple words'], ['key', 'Remember'], ['example', 'Worked example'], ['life', 'In real life'], ['dig', 'Go deeper'], ['watch', 'Common mistake, true story'], ['try', 'Try it yourself']].map(([k, t]) => `<li class="${k}">${t}</li>`).join('')}</ul>
     <div class="seg" role="group" aria-label="Reading length"><button type="button" data-read="full" aria-pressed="true">Full chapter</button><button type="button" data-read="quick" aria-pressed="false">Quick read</button></div></div><p class="small">${about(l)}. New to this topic? <a href="#lesson-${l.id}">Take the short lesson first</a>. The people, companies and numbers under “In real life” and “Worked example” are made up for teaching. Each “True story” really happened, and its source is at the end.</p>
-    <details class="toc"><summary>In this chapter</summary>${d.heads.map((h, j) => `<a href="#deep-${l.id}" data-jump="part-${j}">${h}</a>`).join('')}</details>
     ${explainer('deep-' + l.id, l.short + ' in depth')}${series(l, d.clips)}${d.html.replace(/^<p>.*?<\/p>/, '').replace(/<!--clip (\S+)-->/g, (_, id) => clip(d.clips.find(c => c[0] === id)))}<section id="quiz" tabindex="-1"></section>
     <section><h2>Sources and further reading</h2><ul>${d.src.map(([t, u]) => `<li><a href="${u}" target="_blank" rel="noopener">${t}</a></li>`).join('')}</ul></section>
     <nav class="pager" aria-label="Previous and next">${a ? `<a href="#deep-${a.id}"><small>Previous chapter</small>${a.short}</a>` : '<span></span>'}${b ? `<a href="#deep-${b.id}"><small>Next chapter</small>${b.short}</a>` : '<a href="#deep"><small>Back to</small>All chapters</a>'}</nav></article></div></div>`;
   quiz(document.getElementById('quiz'), 'Test yourself', d.quiz, d.quiz.length - 1, state.deep, l.id, 'pass this chapter');
   const stops = d.labs.map(([n, arg], j) => LABS[n](main.querySelector(`[data-lab="${j}"]`), arg)).filter(f => typeof f === 'function'); 
   /* The rail shows which section is on screen */
-  const links = [...main.querySelectorAll('.rail [data-jump]')], parts = links.map(a => document.getElementById(a.dataset.jump));
-  const spy = () => { const at = parts.findLastIndex(p => p.getBoundingClientRect().top < innerHeight * .35); links.forEach((a, j) => { a.classList.toggle('done', j < at); j === at ? a.setAttribute('aria-current', 'location') : a.removeAttribute('aria-current'); }); };
+  const lists = [...main.querySelectorAll('.stops')].map(x => [...x.children]), parts = lists[0].map(a => document.getElementById(a.dataset.jump)); let was;
+  const spy = () => { const at = parts.findLastIndex(p => p.getBoundingClientRect().top < innerHeight * .35); if (at === was) return; was = at;
+    lists.forEach(links => links.forEach((a, j) => { a.classList.toggle('done', j < at); j === at ? a.setAttribute('aria-current', 'location') : a.removeAttribute('aria-current'); }));
+    main.querySelectorAll('[data-at]').forEach(e => e.textContent = at < 0 ? `${parts.length} stops` : `Stop ${at + 1} of ${parts.length}`); main.querySelector('[data-name]').textContent = at < 0 ? 'In this chapter' : lists[0][at].textContent;
+    main.querySelector('.track i').style.width = `${(at + 1) / parts.length * 100}%`; keepInView(lists[0][at]); };
   addEventListener('scroll', spy, { passive: true }); spy();
   return () => { removeEventListener('scroll', spy); stops.forEach(f => f()); };
 };
-const reading = mode => { main.querySelector('.deep').classList.toggle('quick', mode === 'quick'); main.querySelectorAll('[data-read]').forEach(b => b.setAttribute('aria-pressed', b.dataset.read === mode)); };
+const reading = mode => {
+  /* Keep the reader in the same section when the page gets shorter or longer */
+  const here = [...main.querySelectorAll('.deep > section[id]')].findLast(p => p.getBoundingClientRect().top < innerHeight * .35);
+  main.querySelector('.deep').classList.toggle('quick', mode === 'quick'); if (here) here.scrollIntoView();
+  main.querySelectorAll('[data-read]').forEach(b => b.setAttribute('aria-pressed', b.dataset.read === mode)); };
 const deepIndex = () => { main.innerHTML = `<section class="band"><div class="wrap"><div class="head"><h1 tabindex="-1">In depth</h1><p>One full chapter for each lesson, with a story video, tables, code, sources and interactive labs. They do not count towards the course line.</p></div>${LEVELS.map(v => `<div class="level"><h2>${v.name}</h2><div class="shelf">${LESSONS.filter(l => l.level === v.id).map(l => `<a href="#deep-${l.id}"><h3>${l.short}</h3><p>${DEEP[l.id].trim().split('\n')[0]}</p><small>${about(l)}${state.deep[l.id] === undefined ? '' : `. Best score ${state.deep[l.id]} of ${DEEPS[l.id].quiz.length}`}</small></a>`).join('')}</div></div>`).join('')}</div></section>`; };
 
 const lesson = l => {
@@ -173,11 +183,11 @@ const progress = () => {
 
 /* ---------- shared ---------- */
 const refresh = () => { const d = doneCount(); document.getElementById('meter').innerHTML = `<i style="width:${d / ALL * 100}%"></i>`; document.getElementById('count').textContent = `${d}/${ALL}`;
-  const at = location.hash.slice(1); document.querySelectorAll('.rail a').forEach(a => a.classList.toggle('done', !!ROUTE.find(r => '#' + r.hash === a.getAttribute('href'))?.done()));
+  const at = location.hash.slice(1); document.querySelectorAll('.rail a:not([data-jump])').forEach(a => a.classList.toggle('done', !!ROUTE.find(r => '#' + r.hash === a.getAttribute('href'))?.done()));
   document.querySelectorAll('.top nav a').forEach(a => { const h = a.getAttribute('href').slice(1), on = h === at || (h === 'course' && /^(lesson|exam)-/.test(at)) || (h === 'deep' && at.startsWith('deep-')) || (h === 'projects' && at.startsWith('project-')); on ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'); }); };
 main.addEventListener('click', async e => {
   const c = e.target.closest('[data-copy]'), p = e.target.closest('[data-play]');
-  const j = e.target.closest('[data-jump]'); if (j) { e.preventDefault(); const t = document.getElementById(j.dataset.jump); if (!t.offsetParent && t.closest('.quick')) reading('full'); t.scrollIntoView(); t.focus({ preventScroll: true }); }
+  const j = e.target.closest('[data-jump]'); if (j) { e.preventDefault(); const t = document.getElementById(j.dataset.jump); if (!t.offsetParent && t.closest('.quick')) reading('full'); j.closest('.toc')?.removeAttribute('open'); t.scrollIntoView(); t.focus({ preventScroll: true }); }
   const r = e.target.closest('[data-read]'); if (r) reading(r.dataset.read);
   if (c) { try { await navigator.clipboard.writeText(c.closest('figure').querySelector('code').textContent); c.textContent = 'Copied'; } catch { c.textContent = 'Select and copy'; } setTimeout(() => c.textContent = 'Copy', 1800); }
   if (p) { const v = p.closest('.video'), f = document.createElement('iframe'); f.src = `https://www.youtube-nocookie.com/embed/${v.dataset.v}?autoplay=1`; f.title = v.querySelector('b').textContent; f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; f.referrerPolicy = 'strict-origin-when-cross-origin'; v.before(f); p.remove(); }
@@ -189,6 +199,7 @@ const route = () => {
   stop = l ? lesson(l) : z ? deep(z) : h === 'deep' ? deepIndex() : v ? exam(v) : p ? project(p) : h === 'project-capstone' ? capstone() : h === 'projects' ? projects() : h === 'progress' ? progress() : h === 'course' ? course() : home();
   if (typeof stop !== 'function') stop = null;
   refresh(); if (!first) { scrollTo(0, 0); main.querySelector('h1').focus({ preventScroll: true }); } first = false;
+  keepInView(main.querySelector('.rail .stops [aria-current]'));
 };
 addEventListener('hashchange', route); route();
 }
